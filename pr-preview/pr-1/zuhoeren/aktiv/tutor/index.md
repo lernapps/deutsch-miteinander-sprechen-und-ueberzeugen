@@ -91,9 +91,9 @@ Als Nächstes hältst du das Gehörte schriftlich fest.
 - Link zu Nummer n: `../?az-szene=n&via=tutor#az-szene`
 - Aufgaben nach Nummer, mit Lösung:
   - Nr. 1: Welche Sprechblase zeigt, dass jemand zugehört hat? - Noor: „Mein Hamster frisst seit gestern nichts. Ich mache mir Sorgen.“ - Emil: „Ich hatte mal einen Fisch.“ - Gesa: „Hast du schon gelernt?“ - Mats: „Er frisst nichts mehr, und du hast Angst um ihn. Warst du schon beim Tierarzt?“ → Lösung: Mats: „Er frisst nichts mehr, und du hast Angst um ihn. Warst du schon beim Tierarzt?“
-  - Nr. 2: Welche Sprechblase zeigt, dass jemand zugehört hat? - Ida: „Du meinst also, du kommst später, weil dein Rad einen Platten hat?“ - Paul: „Räder sind nervig.“ - Sina: „Ich habe auch ein Rad.“ - Paul: „Also gehen wir jetzt los?“ → Lösung: Ida: „Du meinst also, du kommst später, weil dein Rad einen Platten hat?“
+  - Nr. 2: Welche Sprechblase zeigt, dass jemand zugehört hat? - Tim: „Mein Rad hat einen Platten, ich komme später.“ - Paul: „Räder sind nervig.“ - Ida: „Du meinst also, du kommst später, weil dein Rad einen Platten hat?“ - Sina: „Ich habe auch ein Rad.“ → Lösung: Ida: „Du meinst also, du kommst später, weil dein Rad einen Platten hat?“
   - Nr. 3: Welche Sprechblase zeigt, dass jemand zugehört hat? - Aylin: „Wir haben das Plakat in zwei Teile geteilt: Tiere im Wald und Tiere im Wasser.“ - Tim: „Und wer von euch macht den Teil mit den Wassertieren?“ - Lea: „Plakate sind viel Arbeit.“ - Ben: „Ich finde Hunde toll.“ → Lösung: Tim: „Und wer von euch macht den Teil mit den Wassertieren?“
-  - Nr. 4: Welche Sprechblase zeigt, dass jemand zugehört hat? - Lea: „In den Ferien habe ich bei meiner Oma ein Baumhaus gebaut, mit einer Leiter.“ - Ben: „Cool. Ich war im Schwimmbad.“ - Mira: „Du hast selbst eine Leiter gebaut? Wie hoch ist sie?“ - Jon: „Gleich klingelt es.“ → Lösung: Mira: „Du hast selbst eine Leiter gebaut? Wie hoch ist sie?“
+  - Nr. 4: Welche Sprechblase zeigt, dass jemand zugehört hat? - Lea: „In den Ferien habe ich bei meiner Oma ein Baumhaus gebaut, mit einer Leiter.“ - Ben: „Cool. Ich war im Schwimmbad.“ - Mira: „Du hast ein Baumhaus gebaut? Wie hoch ist die Leiter?“ - Jon: „Gleich klingelt es.“ → Lösung: Mira: „Du hast ein Baumhaus gebaut? Wie hoch ist die Leiter?“
 
 ### Aufgabe az-wiedergabe
 
@@ -121,14 +121,14 @@ Als Nächstes hältst du das Gehörte schriftlich fest.
 
 ### Aufgabe az-zeichen
 
-- Aufgabe: Tim erzählt von seinem Referat. Was zeigt, dass Gesa aktiv zuhört?
+- Aufgabe: Tim sagt: „Ich halte mein Referat über Wale, weil ich im Urlaub einen gesehen habe.“ Was zeigt, dass Gesa aktiv zuhört?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sie sagt: „Du hast also die Wale genommen, weil du sie schon im Meer gesehen hast?“ – Das ist eine Wiedergabe mit Nachfrage.
+  - ✓ Sie sagt: „Du hast also die Wale genommen, weil du im Urlaub einen gesehen hast?“ – Das ist eine Wiedergabe mit Nachfrage.
   - ✗ Sie tippt während seiner Sätze auf dem Handy und sagt ab und zu „Mhm“. – Das „Mhm“ allein zeigt nicht, dass etwas angekommen ist.
-  - ✓ Sie wartet, bis er fertig ist, und fragt dann: „Wie schwer ist ein Wal?“ – Sie lässt ausreden und fragt zum Thema nach.
+  - ✓ Sie wartet, bis er fertig ist, und fragt dann: „Wo hast du den Wal gesehen?“ – Sie lässt ausreden und fragt zum Thema nach.
   - ✗ Sie erzählt sofort von ihrem eigenen Referat über Pferde. – Sie wechselt das Thema, statt bei Tims Beitrag zu bleiben.
-- Lösung: Sie sagt: „Du hast also die Wale genommen, weil du sie schon im Meer gesehen hast?“; Sie wartet, bis er fertig ist, und fragt dann: „Wie schwer ist ein Wal?“
+- Lösung: Sie sagt: „Du hast also die Wale genommen, weil du im Urlaub einen gesehen hast?“; Sie wartet, bis er fertig ist, und fragt dann: „Wo hast du den Wal gesehen?“
 - Erklärung: Zuhören heißt, beim Gesagten zu bleiben.
 - Link: [../?via=tutor#az-zeichen](../?via=tutor#az-zeichen)
 

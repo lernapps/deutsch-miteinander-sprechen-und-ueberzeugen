@@ -66,7 +66,7 @@ Jon schreibt an die Schulleitung: „Ey, Fahrradständer sind voll wichtig. Weil
 - Aufgabe: Welche Fragen der Checkliste erfüllt Jons Text noch nicht?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Passt die Sprache zu dem, der den Text liest? – „Ey“ und „und so“ passen nicht zu einem Brief an die Schulleitung.
+  - ✓ Passt die Sprache zu dem, der den Text liest? – „Ey“, „weil sonst liegen“ und „und so“ passen nicht zu einem Brief an die Schulleitung.
   - ✓ Fasst der Schluss zusammen oder nennt er einen Wunsch? – „Und so“ sagt weder das eine noch das andere.
   - ✗ Steht meine Meinung klar am Anfang? – Jon sagt im ersten Satz, dass er Ständer wichtig findet.
   - ✓ Hat jedes Argument ein Beispiel? – Er gibt nur eine Begründung. Ein Beispiel fehlt.
@@ -76,7 +76,7 @@ Jon schreibt an die Schulleitung: „Ey, Fahrradständer sind voll wichtig. Weil
 
 ### Aufgabe sn-schluss
 
-- Aufgabe: Welcher Schluss passt zu einer Stellungnahme an die Schulleitung?
+- Aufgabe: Welcher Schluss passt zu Jons Brief über die Fahrradständer an die Schulleitung?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Na dann, das war’s, tschüss. – Das nennt weder eine Zusammenfassung noch einen Wunsch.
@@ -100,7 +100,7 @@ Jon schreibt an die Schulleitung: „Ey, Fahrradständer sind voll wichtig. Weil
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Den Satz länger machen und dreimal „wirklich“ einbauen. – Lauter oder länger ersetzt keine Begründung.
-  - ✓ Einen Grund nennen, der zeigt, wofür die Bänke nützen. – „Weil sie gut sind“ wiederholt nur die Meinung.
+  - ✓ Einen Grund nennen, der zeigt, wofür die Bänke nützen. – „Weil Bänke gut sind“ wiederholt nur die Meinung.
   - ✗ Das Beispiel zuerst schreiben und die Meinung weglassen. – Ohne Meinung weiß niemand, was Mira will.
 - Lösung: Einen Grund nennen, der zeigt, wofür die Bänke nützen.
 - Erklärung: Die Begründung sagt, warum, und wiederholt nicht die Meinung.
@@ -116,6 +116,6 @@ Jon schreibt an die Schulleitung: „Ey, Fahrradständer sind voll wichtig. Weil
   - P3 (Inhalt) Wörter wie „außerdem“ und „deshalb“ verbinden die Teile. Quelle: [/stellungnahme/aufbau/#regel](../../../stellungnahme/aufbau/#regel)
   - P4 (Inhalt) Mein Schluss fasst zusammen oder nennt einen Wunsch. Quelle: [/stellungnahme/aufbau/#regel](../../../stellungnahme/aufbau/#regel)
   - P5 (Form) Meine Sprache passt zu den Lesenden.
-- Musterantwort: Liebe Frau Weber, sollen wir morgens eine Lesezeit bekommen? Ich bin dafür. Ein Grund ist, dass dann alle ruhig werden, zum Beispiel nach der Pause auf dem Flur. Außerdem liest man jeden Tag ein Stück weiter, so kommt auch ein dickes Buch voran. Deshalb wünsche ich mir zehn Minuten Lesen am Morgen.
+- Musterantwort: Liebe Frau Weber, sollen wir morgens eine Lesezeit bekommen? Ich bin dafür. Ein Grund ist, dass man dann ruhig in den Unterricht startet. Letzten Montag haben wir zehn Minuten gelesen, danach war es in Mathe sofort still. Außerdem kommt man jeden Tag ein Stück weiter. Mira hat so in zwei Wochen ihren Krimi geschafft. Deshalb wünsche ich mir zehn Minuten Lesen am Morgen.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#sn-text](../?via=tutor#sn-text)

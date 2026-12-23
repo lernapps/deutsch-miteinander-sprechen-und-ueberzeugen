@@ -51,6 +51,8 @@ Beim Zuhören Stichwörter notieren und das Wichtigste festhalten.
 
 Beim Mitschreiben hältst du den Baustein des anderen in Stichwörtern fest. Die W-Fragen helfen dir, nichts Wichtiges zu vergessen.
 
+Beispiel: „Am Freitag fährt unsere Klasse ins Museum, weil wir in Bio die Dinos durchnehmen. Treffpunkt ist um acht Uhr am Bahnhof.“
+
 Das W-Fragen-Raster:
 - Frage | Notiz im Beispiel
 - Wer? | Klasse
@@ -67,7 +69,7 @@ Stichwörter statt Sätze, Abkürzungen (Fr, z. B., ca.) und Pfeile (→ für �
 
 Lies den Text einmal. Dann verbirg ihn und schreib mit, was du noch weißt. Erst dann beantworte die Fragen.
 
-Interaktiv: Guten Morgen! Am Dienstag macht die Klasse 5 b einen Ausflug in den Tierpark. Wir treffen uns um Viertel vor neun am Haupteingang der Schule. Der Bus fährt genau um neun. Bringt eine Trinkflasche und feste Schuhe mit. Geld für Eis ist nicht nötig, das Eis gibt es von der Klassenkasse. Wir sind um halb drei zurück, weil die Führung bei den Wölfen erst mittags beginnt.
+Interaktiv: Guten Morgen! Am Dienstag macht unsere Klasse einen Ausflug in den Tierpark. Wir treffen uns um Viertel vor neun am Haupteingang der Schule. Der Bus fährt genau um neun. Bringt eine Trinkflasche und feste Schuhe mit. Geld für Eis ist nicht nötig, das Eis gibt es von der Klassenkasse. Wir sind um halb drei zurück, weil die Führung bei den Wölfen erst mittags beginnt.
 
 - Aufgabe `ms-raster` (unten)
 
@@ -128,7 +130,7 @@ Du kannst jetzt zuhören und festhalten. Im nächsten Kapitel baust du deine eig
 - Aufgabe: Bitte jemanden, dir diesen Text vorzulesen, oder lies ihn einmal und verbirg ihn mit der Hand: „Das Sportfest ist am 12. Juni auf der Wiese hinter der Halle. Jede Klasse bringt zwei Seile mit. Bei Regen findet es in der Halle statt.“ Schreib mit Stichwörtern mit.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Ich habe Wann, Wo und Was mitgebracht werden soll notiert. Quelle: [/zuhoeren/mitschreiben/#regel](../../../zuhoeren/mitschreiben/#regel)
+  - P1 (Inhalt) Ich habe notiert, wann und wo das Fest ist und was man mitbringen soll. Quelle: [/zuhoeren/mitschreiben/#regel](../../../zuhoeren/mitschreiben/#regel)
   - P2 (Inhalt) Ich habe an den Fall „Regen“ gedacht. Quelle: [/zuhoeren/mitschreiben/#regel](../../../zuhoeren/mitschreiben/#regel)
   - P3 (Form) Ich habe Stichwörter statt ganzer Sätze geschrieben.
 - Musterantwort: 12.6., Wiese hinter Halle · je Klasse 2 Seile · Regen → Halle
