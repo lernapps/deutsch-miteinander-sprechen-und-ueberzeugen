@@ -49,7 +49,7 @@ Beim Zuhören Stichwörter notieren und das Wichtigste festhalten.
 
 ### Stichwörter und W-Fragen
 
-Beim Mitschreiben hältst du den Baustein des anderen in Stichwörtern fest. Die W-Fragen helfen dir, nichts Wichtiges zu vergessen. Nicht alles ist wichtig: „Guten Morgen!“ notierst du nicht.
+Beim Mitschreiben hältst du den Baustein des anderen in Stichwörtern fest. Die W-Fragen helfen dir, nichts Wichtiges zu vergessen. Nicht alles ist wichtig: „Schön, dass ihr alle da seid“ notierst du nicht.
 
 Beispiel: „Am Freitag fährt unsere Klasse ins Museum, weil wir in Bio die Dinos durchnehmen. Treffpunkt ist um acht Uhr am Bahnhof.“
 

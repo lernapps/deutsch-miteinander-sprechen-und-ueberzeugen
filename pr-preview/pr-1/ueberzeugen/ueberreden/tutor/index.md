@@ -62,7 +62,7 @@ Fünf Arten der Überredung:
 - Alle machen das | Alle in der Klasse dürfen das.
 - Behauptung ohne Grund | Das ist einfach das Beste.
 
-Die **Waage** hilft beim Entscheiden. Links liegen die Gründe dafür (**Pro**), rechts die Gründe dagegen
+Die **Waage** hilft beim Entscheiden. In die eine Schale kommen die Gründe dafür (**Pro**), in die andere die Gründe dagegen
 (**Contra**). „Ein Garten macht Arbeit“ ist zum Beispiel Contra. Wo mehr liegt, dahin neigt sie sich. Zählen allein reicht aber nicht: Ein wichtiger Grund kann schwerer wiegen als zwei kleine. In der Übung zählt jeder Grund gleich.
 
 **Merke: Merke**
