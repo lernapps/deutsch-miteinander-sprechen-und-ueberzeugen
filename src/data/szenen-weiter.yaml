@@ -1,0 +1,66 @@
+# Konfliktszenen: welcher nächste Satz hilft, und warum. Für diese App geschrieben (CC BY 4.0). Der erste Satz und der
+# erste Grund sind jeweils richtig; die Komponente mischt sie.
+- id: beet
+  frage: "Im Schulgarten: Ida will Erdbeeren, Tim will Kürbis in dasselbe Beet."
+  hinweis: "Frag: Hilft dieser Satz, das Problem zu lösen, oder macht er den Streit größer?"
+  zeilen:
+    - { wer: Ida, text: "Das Beet ist für Erdbeeren!" }
+    - { wer: Tim, text: "Nein, Kürbisse sind viel cooler." }
+    - { wer: Frau Kern, text: "Sagt einmal, warum euch das wichtig ist." }
+    - { wer: Ida, text: "Ich will etwas, das wir in der Pause essen können." }
+  saetze:
+    - "Ich will vor allem im Herbst etwas Großes ernten. Geht eine Hälfte für Erdbeeren und eine für Kürbis?"
+    - "Du verstehst einfach nichts von Gärten."
+    - "Dann nimm halt das ganze Beet, mir ist es egal."
+  gruende:
+    - "Er nennt das eigene Anliegen und sucht eine Lösung für beide."
+    - "Er beendet den Streit schnell, weil jemand nachgibt."
+    - "Er zeigt, wer von beiden besser Bescheid weiß."
+- id: tablet
+  frage: "Zu Hause: Zwei Geschwister wollen zur selben Zeit das Tablet."
+  hinweis: "Frag: Lernt der andere aus dem Satz, was du brauchst?"
+  zeilen:
+    - { wer: Mats, text: "Ich habe das Tablet zuerst gehabt." }
+    - { wer: Sina, text: "Du hast es schon eine halbe Stunde!" }
+    - { wer: Mats, text: "Ich brauche es für mein Referat." }
+    - { wer: Sina, text: "Ich will vor dem Essen noch mit Oma telefonieren." }
+  saetze:
+    - "Wann muss dein Referat fertig sein? Ich telefoniere um fünf, du kannst es bis dahin haben."
+    - "Immer musst du alles bestimmen."
+    - "Ich nehme es jetzt einfach, dann ist Ruhe."
+  gruende:
+    - "Er fragt nach dem Anliegen und macht einen Vorschlag für beide."
+    - "Er sagt dem anderen endlich einmal die Wahrheit."
+    - "Er sorgt dafür, dass niemand mehr diskutieren muss."
+- id: gruppe
+  frage: "Gruppenarbeit: Jon ärgert sich, weil Lea allein weitergemacht hat."
+  hinweis: "Frag: Klärt der Satz, was passiert ist, oder verteilt er Schuld?"
+  zeilen:
+    - { wer: Jon, text: "Du hast das Plakat einfach ohne uns fertig gemacht." }
+    - { wer: Lea, text: "Ihr habt ja nichts getan." }
+    - { wer: Jon, text: "Ich war am Dienstag krank." }
+    - { wer: Lea, text: "Das wusste ich nicht. Ich hatte Angst, wir schaffen es nicht." }
+  saetze:
+    - "Dann lass uns jetzt aufteilen, wer welchen Teil noch ergänzt."
+    - "Trotzdem war das total unfair von dir."
+    - "Gut, dann mache ich beim nächsten Mal auch alles allein."
+  gruende:
+    - "Er greift das neue Wissen auf und macht den nächsten Schritt gemeinsam."
+    - "Er zeigt Lea, dass sie falsch gehandelt hat."
+    - "Er sorgt dafür, dass beide gleich viel falsch machen."
+- id: fussball
+  frage: "Pause: Die Klasse 5b und die Klasse 5a wollen auf das Feld."
+  hinweis: "Frag: Haben am Ende beide Gruppen etwas davon?"
+  zeilen:
+    - { wer: Emil, text: "Wir waren zuerst da!" }
+    - { wer: Aylin, text: "Ihr habt gestern schon gespielt." }
+    - { wer: Emil, text: "Wir wollen für das Turnier üben." }
+    - { wer: Aylin, text: "Und wir haben nur heute Zeit." }
+  saetze:
+    - "Wie wäre es: Heute spielt ihr, und wir üben morgen und am Freitag. Passt das?"
+    - "Ihr seid doch sowieso schlechter als wir."
+    - "Dann spielt eben niemand, und das Feld bleibt leer."
+  gruende:
+    - "Er berücksichtigt beide Anliegen und fragt, ob die anderen zustimmen."
+    - "Er entscheidet, wer mehr Anspruch auf das Feld hat."
+    - "Er sorgt für Gleichheit, weil dann alle verlieren."

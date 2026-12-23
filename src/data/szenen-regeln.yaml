@@ -1,0 +1,62 @@
+# Gespräche mit je einem Regelbruch. Für diese App geschrieben (CC BY 4.0). Die Zeile mit dem Bruch steht an
+# wechselnder Stelle; jede Szene hat vier Zeilen.
+- id: aquarium
+  frage: "Klassenrat: Wo wird eine Gesprächsregel verletzt?"
+  zeile: 3
+  regel: ausreden
+  hinweis: Achte darauf, ob jemand erst zu Ende gesprochen hat.
+  zeilen:
+    - { wer: Ida, text: "Ich finde, ein Aquarium wäre toll, weil man dabei ruhig wird." }
+    - { wer: Ben, text: "Stimmt. Und wer füttert die Fische in den Ferien? Das sollten wir klären, weil –" }
+    - { wer: Mira, text: "Ich will endlich eins, ist doch egal!" }
+    - { wer: Frau Kern, text: "Halt, Ben war noch nicht fertig." }
+- id: ausflug
+  frage: "Die Klasse plant den Wandertag: Wo wird eine Gesprächsregel verletzt?"
+  zeile: 2
+  regel: thema
+  hinweis: Geht jeder Satz noch um den Wandertag?
+  zeilen:
+    - { wer: Jon, text: "Ich schlage vor, wir wandern zur Burg." }
+    - { wer: Lea, text: "Übrigens, hast du mein neues Fahrrad gesehen? Es ist grün." }
+    - { wer: Noor, text: "Zur Burg sind es sechs Kilometer. Schaffen wir das?" }
+    - { wer: Jon, text: "Wenn wir um acht losgehen, sind wir mittags da." }
+- id: sportfest
+  frage: "Gespräch über das Sportfest: Wo wird eine Gesprächsregel verletzt?"
+  zeile: 4
+  regel: auslachen
+  hinweis: Wie geht die Gruppe mit dem um, was Tim sagt?
+  zeilen:
+    - { wer: Lehrer Aziz, text: "Wer möchte beim Sackhüpfen mitmachen?" }
+    - { wer: Tim, text: "Ich würde gern, aber ich hüpfe noch nicht so gut." }
+    - { wer: Aylin, text: "Wir können zusammen üben." }
+    - { wer: Paul, text: "Haha, Tim hüpft wie ein nasser Sack!" }
+- id: hausaufgabe
+  frage: "Partnerarbeit: Wo wird eine Gesprächsregel verletzt?"
+  zeile: 1
+  regel: freundlich
+  hinweis: Klingt jeder Satz so, dass man weiterreden mag?
+  zeilen:
+    - { wer: Emil, text: "Das ist die dümmste Idee, die ich je gehört habe." }
+    - { wer: Sina, text: "Dann sag, wie du es machen würdest." }
+    - { wer: Emil, text: "Ich würde das Plakat zuerst gliedern." }
+    - { wer: Sina, text: "Gut, dann fangen wir damit an." }
+- id: chor
+  frage: "Die Klasse wählt ein Lied: Wo wird eine Gesprächsregel verletzt?"
+  zeile: 2
+  regel: anknuepfen
+  hinweis: Nimmt jeder auf, was vorher gesagt wurde?
+  zeilen:
+    - { wer: Mats, text: "Ich bin für das Lied vom Meer, weil es leicht zu singen ist." }
+    - { wer: Gesa, text: "Ich will das Lied vom Zirkus." }
+    - { wer: Lehrerin Roth, text: "Was sagst du zu Mats' Grund?" }
+    - { wer: Gesa, text: "Das Zirkuslied ist auch leicht, und es hat eine lustige Strophe." }
+- id: meldung
+  frage: "Klassengespräch: Wo wird eine Gesprächsregel verletzt?"
+  zeile: 3
+  regel: melden
+  hinweis: Wer bekommt das Wort, und wie?
+  zeilen:
+    - { wer: Frau Kern, text: "Was wünscht ihr euch für den Pausenhof? Erst Ida." }
+    - { wer: Ida, text: "Ich wünsche mir eine Bank im Schatten." }
+    - { wer: Ben, text: "TORE! Wir brauchen Tore! Ich rufe das jetzt, sonst komme ich nie dran!" }
+    - { wer: Frau Kern, text: "Ben, du kommst gleich dran." }

@@ -1,0 +1,10 @@
+# Texte der Gesprächsszene. Ein Datensatz.
+- regelFrage: Welche Regel wird verletzt?
+  satzFrage: Welcher Satz kommt jetzt am besten?
+  grundFrage: Warum hilft er?
+  gewaehlt: gewählt
+  unbeantwortet: Wähle alles aus. Dann kannst du prüfen.
+  falschZeile: "Diese Sprechblase ist es nicht. {hinweis}"
+  falschRegel: "Die Stelle stimmt. Die Regel nicht: Schau genau, was {wer} tut. Frag: Was passiert im Gespräch, wenn das alle so machen?"
+  falschSatz: "Dieser Satz hilft noch nicht. {hinweis}"
+  falschGrund: "Der Satz passt. Aber die Begründung nicht: Überleg, was der Satz beim anderen auslöst."

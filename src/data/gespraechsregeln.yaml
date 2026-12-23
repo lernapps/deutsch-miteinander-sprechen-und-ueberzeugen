@@ -1,0 +1,13 @@
+# Die sechs Gesprächsregeln, in der Reihenfolge der Seite.
+- id: ausreden
+  name: Andere ausreden lassen
+- id: melden
+  name: Sich melden und warten
+- id: thema
+  name: Beim Thema bleiben
+- id: anknuepfen
+  name: An das Gesagte anknüpfen
+- id: auslachen
+  name: Niemanden auslachen
+- id: freundlich
+  name: Freundlich bleiben
