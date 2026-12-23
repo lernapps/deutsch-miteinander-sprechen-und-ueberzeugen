@@ -1,0 +1,121 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Aktiv zuhören
+description: Nachfragen und das Gehörte in eigenen Worten wiedergeben.
+competencies: [aktiv-zuhoeren]
+scope: |
+  Aktiv zuhören heißt: ansehen, nicken, ausreden lassen, gezielt nachfragen und das Gehörte in eigenen Worten
+  wiedergeben. Eine gute Wiedergabe lässt nichts Wichtiges weg und erfindet nichts dazu, zum Beispiel „Du meinst also,
+  dass …“. Eine gute Nachfrage bezieht sich auf das Gesagte und will mehr wissen.
+blocks:
+  - type: section
+    id: einstieg
+    title: Wer hört zu?
+    blocks:
+      - type: vue-component
+        id: az-szene
+        component: Gespraechsszene
+        props:
+          modus: finden
+          szenen: { data: szenen-zuhoeren }
+          texte: { data: szenen-texte }
+        examples:
+          accepted:
+            - seed: 1
+              answer: { "zeile": 4 }
+          rejected:
+            - seed: 1
+              answer: { "zeile": 1 }
+  - type: section
+    id: regel
+    title: So hörst du zu
+    blocks:
+      - type: text
+        text: Wer zuhört, baut den Baustein des anderen in eigenen Worten nach. Dann merkt man, ob alles richtig angekommen ist.
+      - type: table
+        caption: Zeichen des aktiven Zuhörens
+        header: [Du tust, Es zeigt]
+        rows:
+          - [Ansehen und nicken, Ich bin bei dir.]
+          - [Ausreden lassen, Dein Gedanke ist mir wichtig.]
+          - [Gezielt nachfragen, Ich will es genau wissen.]
+          - [In eigenen Worten wiedergeben, "Prüf, ob ich dich richtig verstanden habe."]
+      - type: definition
+        term: Wiedergabe
+        explanation: "Das Gehörte in eigenen Worten sagen, zum Beispiel „Du meinst also, dass …“, ohne etwas wegzulassen oder dazuzuerfinden."
+      - type: example
+        title: Gut und nicht gut
+        blocks:
+          - type: text
+            text: |
+              Ida: „Ich komme nicht zum Fußball, weil ich meine Schuhe vergessen habe.“
+
+              **Gut:** „Du spielst also nicht mit, weil dir die Schuhe fehlen?“
+
+              **Nicht gut:** „Du hast also keine Lust.“ Das hat Ida nie gesagt.
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: single-choice
+        id: az-wiedergabe
+        text: "Ben sagt: „Ich finde den Ausflug gut, aber nur, wenn wir um drei zurück sind, weil ich Klavier habe.“ Welche Wiedergabe stimmt?"
+        options:
+          - text: "Du findest den Ausflug gut und hast Klavier."
+            correct: false
+            info: "Die Bedingung „nur, wenn wir um drei zurück sind“ fehlt. Ohne sie klingt Ben voll dafür."
+          - text: "Du kommst nur mit, wenn ihr bis drei zurück seid, denn du hast Klavier."
+            correct: true
+            info: Bedingung und Grund sind beide dabei.
+          - text: "Du willst wegen Klavier lieber nicht mitfahren."
+            correct: false
+            info: "Das hat Ben nicht gesagt. Er findet den Ausflug gut."
+        explanation: Eine gute Wiedergabe lässt nichts Wichtiges weg und erfindet nichts dazu.
+      - type: single-choice
+        id: az-nachfrage
+        text: "Mira sagt: „Bei mir zu Hause hat sich etwas geändert, deshalb bin ich morgens so müde.“ Welche Nachfrage passt am besten?"
+        options:
+          - text: "Magst du Schule am Morgen?"
+            correct: false
+            info: Die Frage hat nichts mit dem Gesagten zu tun.
+          - text: "Bist du sicher, dass du müde bist?"
+            correct: false
+            info: Das zweifelt an, was Mira sagt. So fragt man nicht, um zu verstehen.
+          - text: "Magst du erzählen, was sich geändert hat?"
+            correct: true
+            info: Sie knüpft an und überlässt Mira, wie viel sie sagt.
+        explanation: Eine gezielte Nachfrage greift genau das auf, was noch unklar ist.
+      - type: multiple-choice
+        id: az-zeichen
+        text: "Tim erzählt von seinem Referat. Was zeigt, dass Gesa aktiv zuhört?"
+        options:
+          - text: "Sie sagt: „Du hast also die Wale genommen, weil du sie schon im Meer gesehen hast?“"
+            correct: true
+            info: Das ist eine Wiedergabe mit Nachfrage.
+          - text: "Sie tippt während seiner Sätze auf dem Handy und sagt ab und zu „Mhm“."
+            correct: false
+            info: Das „Mhm“ allein zeigt nicht, dass etwas angekommen ist.
+          - text: "Sie wartet, bis er fertig ist, und fragt dann: „Wie schwer ist ein Wal?“"
+            correct: true
+            info: Sie lässt ausreden und fragt zum Thema nach.
+          - text: "Sie erzählt sofort von ihrem eigenen Referat über Pferde."
+            correct: false
+            info: Sie wechselt das Thema, statt bei Tims Beitrag zu bleiben.
+        explanation: Zuhören heißt, beim Gesagten zu bleiben.
+      - type: open-task
+        id: az-eigene
+        task: |
+          Jon sagt: „Ich will nicht, dass wir immer dasselbe spielen. Ich kenne das Spiel schon, und beim letzten Mal
+          hat keiner auf meine Idee gehört.“ Gib Jon in eigenen Worten wieder und frage einmal nach. Sag es laut oder
+          schreib es auf.
+        points:
+          - text: Meine Wiedergabe nennt beide Gründe, ohne etwas dazuzuerfinden.
+            source: /zuhoeren/aktiv/#regel
+          - text: Meine Nachfrage bezieht sich auf etwas, das Jon gesagt hat.
+            source: /zuhoeren/aktiv/#regel
+          - text: Ich habe eigene Worte benutzt und in ganzen Sätzen gesprochen oder geschrieben.
+            kind: form
+        solution: |
+          „Du hast keine Lust mehr auf dasselbe Spiel, und du hast das Gefühl, dass deine Idee beim letzten Mal
+          untergegangen ist. Was für ein Spiel hattest du vorgeschlagen?“
+      - type: text
+        text: Als Nächstes hältst du das Gehörte schriftlich fest.

@@ -1,0 +1,159 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: So ist sie gebaut
+description: Die Teile einer Stellungnahme und die vier Stationen des Schreibfahrplans.
+competencies: [schriftlich-stellung-nehmen]
+scope: |
+  Eine Stellungnahme hat eine Einleitung mit der Streitfrage, die eigene Meinung, zwei oder drei Argumente mit
+  Begründung und Beispiel und einen Schluss, der zusammenfasst oder einen Wunsch nennt. Verbindungswörter wie
+  „außerdem“, „ein weiterer Grund ist“ und „deshalb“ verbinden die Teile. Der Schreibfahrplan hat vier Stationen: Ziel
+  und Adressat, Plan, Schreiben, Überarbeiten.
+blocks:
+  - type: section
+    id: einstieg
+    title: Vier Stationen
+    blocks:
+      - type: text
+        text: Eine Stellungnahme ist deine Meinung zum Nachlesen. Du kennst schon Meinung, Begründung und Beispiel. Jetzt kommt das Schreiben dazu.
+      - type: vue-component
+        id: sa-fahrplan
+        component: SchreibfahrplanAnzeige
+        props:
+          auftrag:
+            anlass: Die Klasse darf wünschen, was auf den Schulhof kommt.
+            adressat: die Schulleitung
+            schreibform: Stellungnahme
+          texte:
+            anlass: Anlass
+            adressat: Adressat
+            schreibform: Schreibform
+            duBistHier: Du bist hier
+            stationen:
+              - { nr: 1, name: Ziel und Adressat, frage: "Für wen schreibe ich, und wozu?" }
+              - { nr: 2, name: Plan, frage: "Welche Argumente brauche ich, und in welcher Reihenfolge?" }
+              - { nr: 3, name: Schreiben, frage: "Wie sage ich meinen Plan in Sätzen?" }
+              - { nr: 4, name: Überarbeiten, frage: "Erfüllt mein Text jede Frage der Checkliste?" }
+          station: 2
+          planHinweis: "Dein Plan: der Argumentbaukasten weiter unten"
+        nojs: |
+          Auftrag: Die Klasse darf wünschen, was auf den Schulhof kommt. Adressat: die Schulleitung.
+          Stationen: 1 Ziel und Adressat, 2 Plan, 3 Schreiben, 4 Überarbeiten.
+  - type: section
+    id: regel
+    title: Die Teile
+    blocks:
+      - type: table
+        caption: So baust du deinen Text
+        header: [Teil, Was steht da?]
+        rowHeaders: true
+        rows:
+          - [Einleitung, Worum geht es? Die Streitfrage.]
+          - [Meinung, Was findest du?]
+          - [Argumente, "Zwei oder drei, je mit Begründung und Beispiel."]
+          - [Schluss, Zusammenfassung oder Wunsch.]
+      - type: note
+        title: Wörter, die verbinden
+        blocks:
+          - type: text
+            text: "Außerdem, ein weiterer Grund ist, zum Beispiel, weil, deshalb."
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: matching
+        id: sa-teile
+        text: Zu welchem Teil gehört der Satz?
+        pairs:
+          - left: "Sollen wir auf dem Schulhof eine Bank bekommen?"
+            right: Einleitung
+          - left: "Ich finde, wir brauchen eine."
+            right: Meinung
+          - left: "Man kann sich in der Pause ausruhen, zum Beispiel nach dem Sport."
+            right: Argument
+          - left: "Deshalb wünsche ich mir eine Bank vor den Sommerferien."
+            right: Schluss
+        explanation: Die Frage öffnet, die Meinung folgt, die Argumente stützen, der Schluss rundet ab.
+      - type: ordering
+        id: sa-reihenfolge
+        text: Bring die Sätze in die richtige Reihenfolge.
+        items:
+          - Sollte unsere Klasse eine Lesezeit am Morgen bekommen?
+          - Ich bin dafür.
+          - "Denn dann werden alle ruhig, zum Beispiel nach dem Sprinten über den Flur."
+          - "Außerdem liest man dann jeden Tag ein Stück, so wie Mira in ihrem Krimi."
+          - Deshalb wünsche ich mir zehn Minuten Lesen am Morgen.
+        explanation: Streitfrage, Meinung, Argument, noch ein Argument, Schluss mit Wunsch.
+      - type: vue-component
+        id: sa-zuordnen
+        component: Schreibfahrplan
+        props:
+          schreibformen: { data: schreibformen }
+          anzahl: 5
+          texte:
+            aufgabe: An welche Station des Schreibfahrplans gehört jede Karte?
+            anlass: Anlass
+            adressat: Adressat
+            schreibform: Schreibform
+            stationen:
+              - { nr: 1, name: Ziel und Adressat, frage: "Für wen schreibe ich, und wozu?" }
+              - { nr: 2, name: Plan, frage: "Welche Argumente brauche ich, und in welcher Reihenfolge?" }
+              - { nr: 3, name: Schreiben, frage: "Wie sage ich meinen Plan in Sätzen?" }
+              - { nr: 4, name: Überarbeiten, frage: "Erfüllt mein Text jede Frage der Checkliste?" }
+            vorrat: Karten
+            station: "Station {nr}, {name}, {n} Karten"
+            leer: hier ablegen
+            gelegt: "„{karte}“ liegt jetzt an Station {ziel}"
+            zurueck: "„{karte}“ liegt wieder bei den Karten"
+            falsch: "„{karte}“ passt nicht zu Station {gewaehltNr}, {gewaehltName}. Frag dich, wann du diesen Schritt machst: bevor du planst, beim Planen, beim Schreiben oder danach beim Prüfen?"
+            unbeantwortet: Leg jede Karte an eine Station. Dann kannst du prüfen.
+        examples:
+          accepted:
+            - seed: 1
+              answer: { "st-k1": 1, "st-k5": 2, "st-k3": 2, "st-k10": 4, "st-k7": 3 }
+          rejected:
+            - seed: 1
+              answer: { "st-k1": 2, "st-k5": 2, "st-k3": 2, "st-k10": 4, "st-k7": 3 }
+      - type: single-choice
+        id: sa-wort
+        text: "„Ich bin für einen Klassengarten. Man lernt dabei etwas über Pflanzen. … übernimmt jeder einmal das Gießen.“ Welches Wort passt?"
+        options:
+          - text: Deshalb
+            correct: false
+            info: "„Deshalb“ nennt eine Folge. Das Gießen folgt aber nicht aus dem Lernen."
+          - text: Trotzdem
+            correct: false
+            info: "„Trotzdem“ stellt etwas dagegen. Der zweite Satz spricht aber auch für den Garten."
+          - text: Außerdem
+            correct: true
+            info: "„Außerdem“ fügt einen weiteren Grund hinzu."
+        explanation: Verbindungswörter zeigen, wie zwei Sätze zusammenhängen.
+      - type: vue-component
+        id: sa-stecken
+        component: Argumentbaukasten
+        props:
+          modus: stecken
+          mitStoerer: true
+          streitfragen: { data: streitfragen }
+          texte: { data: baukasten-texte }
+        examples:
+          accepted:
+            - seed: 1
+              answer: { "these": "these-pro", "begruendung": "sofa-pro1-b", "beispiel": "sofa-pro1-e" }
+          rejected:
+            - seed: 1
+              answer: { "these": "these-pro", "begruendung": "sofa-pro1-e", "beispiel": "sofa-pro1-b" }
+      - type: open-task
+        id: sa-plan
+        task: |
+          Plane eine Stellungnahme an die Schulleitung: Soll auf dem Schulhof ein Kletterbaum stehen? Notiere in Stichwörtern Meinung, zwei
+          Argumente mit Beispiel und einen Schluss.
+        points:
+          - text: Meine Meinung ist eindeutig.
+            source: /stellungnahme/aufbau/#regel
+          - text: Jedes Argument hat eine Begründung und ein Beispiel.
+            source: /stellungnahme/aufbau/#regel
+          - text: Mein Schluss nennt einen Wunsch oder fasst zusammen.
+            source: /stellungnahme/aufbau/#regel
+        solution: |
+          Meinung: dafür. Argument 1: Bewegung in der Pause, z. B. nach langem Sitzen klettern. Argument 2: Kinder
+          spielen zusammen, z. B. erfindet man Spiele um den Baum. Schluss: Wunsch nach einem Baum mit weichem Boden
+          darunter.

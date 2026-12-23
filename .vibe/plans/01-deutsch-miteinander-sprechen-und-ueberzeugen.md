@@ -185,14 +185,15 @@ page, which a link. -->
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [x] Argumentbaukasten (K-10: stecken, waage, pruefen, sortieren) mit Streitfragen und Test; Seite meinung/begruenden als Musterseite
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
-- [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
-- [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
-- [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
+- [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
+- [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
+- [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
-- [ ] Seite ueberzeugen/ueberreden mit Störern und Waage
-- [ ] Gespraechsszene mit Test; Seiten gespraech/regeln und konflikte/loesen
-- [ ] Seiten zuhoeren/aktiv und zuhoeren/mitschreiben mit Hoertext
-- [ ] Schreibfahrplan kopieren (K-01, PR #7); Seiten stellungnahme/aufbau und stellungnahme/schreiben
+      Creator: Orchestrator: „Ja, bau die übrigen Seiten nach diesem Muster.“ Offene Aufgabe auf eine Frage aus dem Alltag ändern, „Teil finden“ noch einmal prüfen lassen.
+- [x] Seite ueberzeugen/ueberreden mit Störern und Waage
+- [x] Gespraechsszene mit Test; Seiten gespraech/regeln und konflikte/loesen
+- [x] Seiten zuhoeren/aktiv und zuhoeren/mitschreiben mit Hoertext
+- [x] Schreibfahrplan kopieren (K-01, PR #7); Seiten stellungnahme/aufbau und stellungnahme/schreiben
 <!-- tasks: pages (4 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.

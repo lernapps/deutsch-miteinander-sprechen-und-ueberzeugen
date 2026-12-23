@@ -1,0 +1,123 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Deine Stellungnahme
+description: Eine eigene Stellungnahme schreiben und mit der Checkliste überarbeiten.
+competencies: [schriftlich-stellung-nehmen]
+scope: |
+  Die Kinder schreiben eine Stellungnahme und überarbeiten sie mit der Checkliste: Meinung klar am Anfang, jedes Argument
+  mit Begründung und Beispiel, Wörter verbinden die Teile, der Schluss fasst zusammen oder nennt einen Wunsch, die
+  Sprache passt zu den Lesenden. Die App prüft den eigenen Text nicht; das Kind vergleicht ihn selbst.
+blocks:
+  - type: section
+    id: einstieg
+    title: Schreiben und prüfen
+    blocks:
+      - type: vue-component
+        id: sn-fahrplan
+        component: SchreibfahrplanAnzeige
+        props:
+          auftrag:
+            anlass: In der Klasse wird gefragt, ob es eine Lesezeit am Morgen geben soll.
+            adressat: deine Klassenlehrerin oder deinen Klassenlehrer
+            schreibform: Stellungnahme
+          texte:
+            anlass: Anlass
+            adressat: Adressat
+            schreibform: Schreibform
+            duBistHier: Du bist hier
+            stationen:
+              - { nr: 1, name: Ziel und Adressat, frage: "Für wen schreibe ich, und wozu?" }
+              - { nr: 2, name: Plan, frage: "Welche Argumente brauche ich, und in welcher Reihenfolge?" }
+              - { nr: 3, name: Schreiben, frage: "Wie sage ich meinen Plan in Sätzen?" }
+              - { nr: 4, name: Überarbeiten, frage: "Erfüllt mein Text jede Frage der Checkliste?" }
+          station: 3
+          checkliste:
+            - Steht meine Meinung klar am Anfang?
+            - Hat jedes Argument eine Begründung und ein Beispiel?
+            - Verbinden Wörter die Teile?
+            - Fasst der Schluss zusammen oder nennt er einen Wunsch?
+            - Passt die Sprache zu dem, der den Text liest?
+        nojs: |
+          Checkliste: Steht meine Meinung klar am Anfang? Hat jedes Argument eine Begründung und ein Beispiel? Verbinden
+          Wörter die Teile? Fasst der Schluss zusammen oder nennt er einen Wunsch? Passt die Sprache zu dem, der den Text liest?
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: text
+        text: "Jon schreibt an die Schulleitung: „Ey, Fahrradständer sind voll wichtig. Weil sonst liegen die Räder rum. Und so.“"
+      - type: multiple-choice
+        id: sn-pruefen
+        text: Welche Fragen der Checkliste erfüllt Jons Text noch nicht?
+        options:
+          - text: Passt die Sprache zu dem, der den Text liest?
+            correct: true
+            info: "„Ey“ und „und so“ passen nicht zu einem Brief an die Schulleitung."
+          - text: Fasst der Schluss zusammen oder nennt er einen Wunsch?
+            correct: true
+            info: "„Und so“ sagt weder das eine noch das andere."
+          - text: Steht meine Meinung klar am Anfang?
+            correct: false
+            info: Jon sagt im ersten Satz, dass er Ständer wichtig findet.
+          - text: Hat jedes Argument ein Beispiel?
+            correct: true
+            info: Er gibt nur eine Begründung. Ein Beispiel fehlt.
+        explanation: Prüf Frage für Frage. Eine Stellungnahme ist erst fertig, wenn jede erfüllt ist.
+      - type: single-choice
+        id: sn-schluss
+        text: Welcher Schluss passt zu einer Stellungnahme an die Schulleitung?
+        options:
+          - text: "Na dann, das war’s, tschüss."
+            correct: false
+            info: Das nennt weder eine Zusammenfassung noch einen Wunsch.
+          - text: "Deshalb wünsche ich mir, dass wir im Frühjahr neue Ständer bekommen."
+            correct: true
+            info: Ein klarer Wunsch in höflicher Sprache.
+          - text: "Außerdem sind rote Räder die schönsten."
+            correct: false
+            info: Das ist ein neuer Gedanke, der nicht zur Meinung passt.
+        explanation: Ein Schluss fasst zusammen oder nennt einen Wunsch.
+      - type: matching
+        id: sn-hoeflich
+        text: Mach aus der lockeren Sprache eine Sprache für die Schulleitung.
+        pairs:
+          - left: Voll blöd ist das.
+            right: Ich halte das für ein Problem.
+          - left: Gebt uns das endlich.
+            right: Ich würde mich freuen, wenn wir das bekämen.
+          - left: Ist doch klar.
+            right: Dafür spricht folgender Grund.
+        explanation: Wer etwas erreichen will, schreibt höflich und genau.
+      - type: single-choice
+        id: sn-begruendung
+        text: "Mira schreibt: „Wir brauchen mehr Bänke, weil Bänke gut sind.“ Was rätst du?"
+        options:
+          - text: "Einen Grund nennen, der zeigt, wofür die Bänke nützen."
+            correct: true
+            info: "„Weil sie gut sind“ wiederholt nur die Meinung."
+          - text: "Den Satz länger machen und dreimal „wirklich“ einbauen."
+            correct: false
+            info: Lauter oder länger ersetzt keine Begründung.
+          - text: "Das Beispiel zuerst schreiben und die Meinung weglassen."
+            correct: false
+            info: Ohne Meinung weiß niemand, was Mira will.
+        explanation: Die Begründung sagt, warum, und wiederholt nicht die Meinung.
+      - type: open-task
+        id: sn-text
+        task: |
+          Schreib deine Stellungnahme an deine Klassenlehrerin oder deinen Klassenlehrer: Soll es eine Lesezeit am Morgen geben? Prüf sie dann
+          mit der Checkliste und verbessere sie.
+        points:
+          - text: Meine Meinung steht klar am Anfang.
+            source: /stellungnahme/aufbau/#regel
+          - text: Jedes Argument hat eine Begründung und ein Beispiel.
+            source: /meinung/begruenden/#regel
+          - text: Wörter wie „außerdem“ und „deshalb“ verbinden die Teile.
+            source: /stellungnahme/aufbau/#regel
+          - text: Mein Schluss fasst zusammen oder nennt einen Wunsch.
+            source: /stellungnahme/aufbau/#regel
+          - text: Meine Sprache passt zu den Lesenden.
+            kind: form
+        solution: |
+          Liebe Frau Weber, sollen wir morgens eine Lesezeit bekommen? Ich bin dafür. Ein Grund ist, dass dann alle
+          ruhig werden, zum Beispiel nach der Pause auf dem Flur. Außerdem liest man jeden Tag ein Stück weiter, so
+          kommt auch ein dickes Buch voran. Deshalb wünsche ich mir zehn Minuten Lesen am Morgen.

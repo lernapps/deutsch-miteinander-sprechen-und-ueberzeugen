@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Schriftlich Stellung nehmen
+summary: Deine Meinung mit Argumenten aufschreiben, so dass jemand sie gern liest.
+pages: [aufbau, schreiben]

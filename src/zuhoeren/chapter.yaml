@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Zuhören und mitschreiben
+summary: Aktiv zuhören heißt nachfragen und wiedergeben. Mitschreiben heißt, das Wichtigste in Stichwörtern festhalten.
+pages: [aktiv, mitschreiben]

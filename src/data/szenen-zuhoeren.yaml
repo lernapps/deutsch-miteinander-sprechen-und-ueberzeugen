@@ -1,0 +1,37 @@
+# Gespräche: Wo zeigt sich Zuhören? Für diese App geschrieben (CC BY 4.0). Vier Zeilen je Szene.
+- id: ferien
+  frage: "Welche Sprechblase zeigt, dass jemand zugehört hat?"
+  zeile: 3
+  hinweis: Zuhören zeigt sich daran, dass jemand den Inhalt aufnimmt und nachfragt oder wiedergibt.
+  zeilen:
+    - { wer: Lea, text: "In den Ferien habe ich bei meiner Oma ein Baumhaus gebaut, mit einer Leiter." }
+    - { wer: Ben, text: "Cool. Ich war im Schwimmbad." }
+    - { wer: Mira, text: "Du hast selbst eine Leiter gebaut? Wie hoch ist sie?" }
+    - { wer: Jon, text: "Gleich klingelt es." }
+- id: rad
+  frage: "Welche Sprechblase zeigt, dass jemand zugehört hat?"
+  zeile: 1
+  hinweis: Nimmt die Sprechblase auf, was Tim gesagt hat?
+  zeilen:
+    - { wer: Ida, text: "Du meinst also, du kommst später, weil dein Rad einen Platten hat?" }
+    - { wer: Paul, text: "Räder sind nervig." }
+    - { wer: Sina, text: "Ich habe auch ein Rad." }
+    - { wer: Paul, text: "Also gehen wir jetzt los?" }
+- id: hamster
+  frage: "Welche Sprechblase zeigt, dass jemand zugehört hat?"
+  zeile: 4
+  hinweis: Passt die Antwort zu dem, was erzählt wurde?
+  zeilen:
+    - { wer: Noor, text: "Mein Hamster frisst seit gestern nichts. Ich mache mir Sorgen." }
+    - { wer: Emil, text: "Ich hatte mal einen Fisch." }
+    - { wer: Gesa, text: "Hast du schon gelernt?" }
+    - { wer: Mats, text: "Er frisst nichts mehr, und du hast Angst um ihn. Warst du schon beim Tierarzt?" }
+- id: vortrag
+  frage: "Welche Sprechblase zeigt, dass jemand zugehört hat?"
+  zeile: 2
+  hinweis: Fragt die Sprechblase etwas, das aus dem Gesagten folgt?
+  zeilen:
+    - { wer: Aylin, text: "Wir haben das Plakat in zwei Teile geteilt: Tiere im Wald und Tiere im Wasser." }
+    - { wer: Tim, text: "Und wer von euch macht den Teil mit den Wassertieren?" }
+    - { wer: Lea, text: "Plakate sind viel Arbeit." }
+    - { wer: Ben, text: "Ich finde Hunde toll." }
