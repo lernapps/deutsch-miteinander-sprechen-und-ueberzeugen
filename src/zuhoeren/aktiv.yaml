@@ -52,6 +52,8 @@ blocks:
               **Gut:** „Du spielst also nicht mit, weil dir die Schuhe fehlen?“
 
               **Nicht gut:** „Du hast also keine Lust.“ Das hat Ida nie gesagt.
+
+              **Gute Nachfrage:** „Welche Schuhe brauchst du denn?“ **Keine:** „Warum bist du immer so vergesslich?“
   - type: section
     id: uebung
     title: Übungen
@@ -60,16 +62,16 @@ blocks:
         id: az-wiedergabe
         text: "Ben sagt: „Ich finde den Ausflug gut, aber nur, wenn wir um drei zurück sind, weil ich Klavier habe.“ Welche Wiedergabe stimmt?"
         options:
-          - text: "Du findest den Ausflug gut und hast Klavier."
+          - text: "Du findest den Ausflug gut und musst danach noch zum Klavier."
             correct: false
-            info: "Die Bedingung „nur, wenn wir um drei zurück sind“ fehlt. Ohne sie klingt Ben voll dafür."
-          - text: "Du kommst nur mit, wenn ihr bis drei zurück seid, denn du hast Klavier."
+            info: "Die Bedingung „nur, wenn wir um drei zurück sind“ fehlt."
+          - text: "Du findest den Ausflug gut, wenn wir bis drei zurück sind, weil du Klavier hast."
             correct: true
-            info: Bedingung und Grund sind beide dabei.
-          - text: "Du willst wegen Klavier lieber nicht mitfahren."
+            info: "Meinung, Bedingung und Grund sind dabei."
+          - text: "Du willst lieber nicht mit auf den Ausflug, weil du um drei Klavier hast."
             correct: false
             info: "Das hat Ben nicht gesagt. Er findet den Ausflug gut."
-        explanation: Eine gute Wiedergabe lässt nichts Wichtiges weg und erfindet nichts dazu.
+        explanation: "Eine gute Wiedergabe lässt nichts Wichtiges weg und erfindet nichts dazu."
       - type: single-choice
         id: az-nachfrage
         text: "Mira sagt: „Bei mir zu Hause hat sich etwas geändert, deshalb bin ich morgens so müde.“ Welche Nachfrage passt am besten?"

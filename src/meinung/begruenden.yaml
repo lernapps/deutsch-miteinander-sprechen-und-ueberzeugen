@@ -17,12 +17,12 @@ blocks:
         id: mb-warum
         text: "Leo sagt im Klassenrat: „Unsere Klasse braucht ein Aquarium.“ Ben fragt: „Warum?“ Was antwortet Leo, wenn er Ben überzeugen will?"
         options:
-          - text: Weil ein Aquarium einfach in ein Klassenzimmer gehört.
-            correct: false
-            info: Das behauptet nur noch einmal, dass es hingehört. Ein Grund fehlt.
           - text: Weil man Fische beobachten und dabei ruhig werden kann.
             correct: true
             info: Das sagt, was ein Aquarium bringt. Ben kann prüfen, ob das stimmt.
+          - text: Weil ein Aquarium einfach in ein Klassenzimmer gehört.
+            correct: false
+            info: Das behauptet nur noch einmal, dass es hingehört. Ein Grund fehlt.
           - text: Weil mein Onkel auch eins hat.
             correct: false
             info: "Auch mit „weil“ ist das kein guter Grund: Dass der Onkel eins hat, sagt nicht, warum die Klasse eins braucht."
@@ -59,8 +59,8 @@ blocks:
         blocks:
           - type: text
             text: |
-              Ein **Beispiel** erzählt nur einen Fall, es ersetzt keine Begründung. Und eine Begründung muss zu deiner
-              Meinung passen: Wer **dafür** ist, sagt nicht, was dagegen spricht.
+              Ein **Beispiel** ersetzt keine Begründung. Nur die Meinung zu wiederholen, ist auch keine: „… weil Lesen einfach
+              gut ist.“ Und wer **dafür** ist, nennt keinen Grund dagegen.
   - type: section
     id: uebung
     title: Übungen
@@ -114,16 +114,30 @@ blocks:
         id: mb-verbinden
         text: "„Die Bücherei sollte länger offen sein, … viele erst nach dem Sport Zeit haben. … hat mein Bruder um vier noch Training.“ Welche Wörter passen?"
         options:
+          - text: "weil / Zum Beispiel"
+            correct: true
+            info: "„weil“ leitet die Begründung ein, „Zum Beispiel“ das Beispiel."
           - text: "zum Beispiel / Weil"
             correct: false
             info: "Vor der Begründung steht „weil“, vor dem Beispiel „zum Beispiel“. Hier sind sie vertauscht."
           - text: "weil / Dagegen"
             correct: false
             info: "„Dagegen“ kündigt ein Argument der anderen Seite an. Der Bruder stützt aber die Meinung."
-          - text: "weil / Zum Beispiel"
-            correct: true
-            info: "„weil“ leitet die Begründung ein, „Zum Beispiel“ das Beispiel."
         explanation: Der Teilsatz mit „weil“ sagt, warum. Danach folgt ein Beispiel.
+      - type: single-choice
+        id: mb-denn
+        text: "„Wir brauchen mehr Bänke, … viele Kinder haben in der Pause keinen Platz.“ Welches Wort passt?"
+        options:
+          - text: "weil"
+            correct: false
+            info: "Nach „weil“ steht das Verb am Ende: „weil viele Kinder keinen Platz haben“."
+          - text: "trotzdem"
+            correct: false
+            info: "„trotzdem“ leitet keine Begründung ein."
+          - text: "denn"
+            correct: true
+            info: "Nach „denn“ bleibt das Verb an zweiter Stelle."
+        explanation: "„weil“ und „denn“ begründen beide, aber mit verschiedener Wortstellung."
       - type: vue-component
         id: mb-pruefen
         component: Argumentbaukasten

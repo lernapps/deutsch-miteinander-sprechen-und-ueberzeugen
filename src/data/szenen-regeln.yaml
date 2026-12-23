@@ -9,7 +9,7 @@
   zeilen:
     - { wer: Ida, text: "Ich finde, ein Aquarium wäre toll, weil man dabei ruhig wird." }
     - { wer: Ben, text: "Stimmt. Und wer füttert die Fische in den Ferien? Das sollten wir klären, weil –" }
-    - { wer: Mira, text: "Ich will endlich eins, ist doch egal!" }
+    - { wer: Mira, text: "Ich finde, wir nehmen Guppys, die sind bunt!" }
     - { wer: Frau Kern, text: "Halt, Ben war noch nicht fertig." }
 - id: ausflug
   frage: "Die Klasse plant den Wandertag: Wo wird eine Gesprächsregel verletzt?"

@@ -17,15 +17,15 @@ blocks:
         id: kf-start
         text: "Ben hat Noors Buch mit nach Hause genommen. Welcher Satz macht einen Streit am ehesten kleiner?"
         options:
-          - text: "Ich habe mein Buch gesucht, weil ich heute lesen wollte."
-            correct: true
-            info: Der Satz sagt, was bei Noor los ist. Darauf kann Ben eingehen.
           - text: "Du nimmst dir einfach, was du willst."
             correct: false
             info: Das ist ein Vorwurf. Wer angegriffen wird, verteidigt sich.
           - text: "Jeder weiß, dass du unzuverlässig bist."
             correct: false
             info: "„Jeder weiß“ greift Ben noch stärker an."
+          - text: "Ich habe mein Buch gesucht, weil ich heute lesen wollte."
+            correct: true
+            info: Der Satz sagt, was bei Noor los ist. Darauf kann Ben eingehen.
         explanation: Wer sagt, was bei ihm los ist, greift nicht an.
   - type: section
     id: ich
@@ -43,11 +43,25 @@ blocks:
         rows:
           - ["Du bist so laut!", "Ich kann nicht lesen, weil es zu laut ist."]
           - ["Ich finde, du bist gemein.", "Ich bin traurig, wenn ich nicht mitspielen darf."]
+      - type: text
+        text: |
+          **Eine Lösung für beide** gibt jedem das, was er braucht. Lea will lesen, Jon will rennen.
+
+          - **Gut:** „Ich lese auf der Bank am Zaun, ihr rennt auf der Wiese.“
+          - **Nachgeben:** „Dann lese ich eben nicht.“ Lea verliert.
+          - **Bestimmen oder losen:** Was beide brauchen, bleibt ungehört.
+
+          Frag dich: **Bekommt jeder, was er braucht?**
       - type: note
         title: Fünf Schritte zur Klärung
         blocks:
           - type: text
-            text: Zur Ruhe kommen, jeder schildert seine Sicht, Anliegen nennen, Lösungen sammeln und eine wählen, die beide annehmen.
+            text: |
+              1. Zur Ruhe kommen: „Warte kurz.“
+              2. Sicht schildern: „Ich habe gesehen, …“
+              3. Anliegen nennen: „Ich brauche …“
+              4. Vorschläge sammeln: „Wir könnten …“
+              5. Wählen: „Passt das für dich?“
   - type: section
     id: uebung
     title: Übungen
@@ -68,14 +82,16 @@ blocks:
               answer: { "zeile": 1 }
       - type: matching
         id: kf-anliegen
-        text: "Lea und Jon streiten in der Pause. Was steckt hinter den Sätzen?"
+        text: "Die Pause war kurz: Vorher hatten alle zwei Stunden Mathe, und morgen ist ein Test. Was steckt hinter den Sätzen?"
         pairs:
-          - left: "Lea: „Immer dieses Geschrei!“"
-            right: Sie braucht einen stillen Platz.
-          - left: "Jon: „Du willst uns alles verbieten!“"
-            right: Er will sich nach dem Stillsitzen bewegen.
-          - left: "Frau Kern: „So geht das nicht weiter.“"
-            right: Sie möchte, dass beide ihre Pause nutzen können.
+          - left: "„Immer dieses Geschrei!“"
+            right: Ich will in Ruhe noch einmal lernen.
+          - left: "„Du willst uns alles verbieten!“"
+            right: Ich will mich nach dem langen Sitzen bewegen.
+          - left: "„So geht das nicht weiter.“"
+            right: Alle sollen ihre Pause nutzen können.
+          - left: "„Nie fragt mich jemand!“"
+            right: Ich will mitentscheiden.
         explanation: Hinter einem Vorwurf steckt meist ein Anliegen. Erst wer es hört, findet eine Lösung.
       - type: ordering
         id: kf-schritte
@@ -104,19 +120,20 @@ blocks:
       - type: open-task
         id: kf-umschreiben
         task: |
-          Mira sagt: „Du machst beim Basteln immer alles kaputt!“ Forme daraus eine Ich-Botschaft und schlage eine
-          Lösung vor, die beide annehmen können.
+          Mira baut am Basteltisch einen Papierturm. Tim schneidet am selben Tisch einen großen Bogen und stößt den Turm
+          zweimal um. Mira sagt: „Du machst immer alles kaputt!“ Forme daraus eine Ich-Botschaft und schlage eine Lösung
+          vor, die beide annehmen können.
         points:
           - text: Mein Satz beginnt mit dem, was bei Mira los ist, und sagt warum.
             source: /konflikte/loesen/#ich
-          - text: Der Satz beschimpft den anderen nicht, auch nicht mit „Ich finde, du …“.
+          - text: Der Satz beschimpft Tim nicht, auch nicht mit „Ich finde, du …“.
             source: /konflikte/loesen/#ich
-          - text: Die Lösung berücksichtigt, was beide brauchen.
+          - text: "Die Lösung berücksichtigt beide: Miras Turm bleibt stehen, und Tim hat Platz zum Schneiden."
             source: /konflikte/loesen/#ich
           - text: Ich habe den Satz laut gesprochen oder in ganzen Sätzen aufgeschrieben.
             kind: form
         solution: |
-          „Ich bin enttäuscht, wenn mein Turm umfällt, weil ich lange daran gebaut habe. Können wir ihn auf den
-          Nebentisch stellen, solange du schneidest?“
+          „Ich bin enttäuscht, wenn mein Turm umfällt, weil ich lange daran gebaut habe. Kannst du am freien Tisch
+          schneiden? Dort hast du Platz für deinen Bogen.“
       - type: text
         text: Jetzt kannst du einen Streit sachlich angehen. Im nächsten Kapitel schreibst du deine Meinung auf.

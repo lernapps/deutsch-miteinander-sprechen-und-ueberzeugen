@@ -85,13 +85,17 @@ blocks:
         text: Was passiert, wenn jemand so handelt? Ordne die Folge zu.
         pairs:
           - left: Paul kichert, als Tim von seiner Angst beim Schwimmen erzählt.
-            right: Tim sagt beim nächsten Mal nichts mehr.
+            right: Ein Kind erzählt beim nächsten Mal nichts mehr.
           - left: Lea erzählt beim Thema Wandertag von ihrem Fahrrad.
             right: Die Klasse entscheidet in dieser Stunde nichts.
           - left: Jon ruft seine Idee dazwischen, obwohl er nicht dran ist.
-            right: Leisere Kinder kommen gar nicht zu Wort.
+            right: Leisere kommen gar nicht zu Wort.
           - left: Mira fängt an zu reden, während Ben noch seinen Grund erklärt.
-            right: Bens Grund bleibt unfertig.
+            right: Ein Gedanke bleibt halb fertig.
+          - left: Gesa sagt nur ihre eigene Idee und geht auf niemanden ein.
+            right: Alle reden aneinander vorbei.
+          - left: Emil nennt Sinas Vorschlag dumm.
+            right: Man streitet über den Ton statt über die Sache.
         explanation: Zu jeder Regel gehört eine Folge. Wer die Folge kennt, weiß auch, warum die Regel gut ist.
       - type: single-choice
         id: gr-anknuepfen
@@ -110,8 +114,8 @@ blocks:
       - type: open-task
         id: gr-umschreiben
         task: |
-          Schreib diese Szene so um, dass sie gelingt, oder sprich sie mit jemandem. Emil: „Dein Plan ist Quatsch.“
-          Sina: „Dann eben nicht!“ Emil: „Gut, ich mach alles allein.“
+          Schreib diese Szene so um, dass sie gelingt, oder sprich sie mit jemandem. Jon: „Wir spielen Völkerball.“
+          Aylin: „Immer bestimmst du alles!“ Jon: „Dann spiel halt allein.“
         points:
           - text: Niemand beleidigt die Idee, sondern sagt, was daran nicht klappt.
             source: /gespraech/regeln/#regel
@@ -122,9 +126,9 @@ blocks:
           - text: Meine Sätze sind vollständig und höflich.
             kind: form
         solution: |
-          Emil: „Ich glaube, dein Plan dauert zu lange, weil wir nur eine Stunde haben.“
-          Sina: „Stimmt, die Zeit ist knapp. Welchen Teil würdest du kürzen?“
-          Emil: „Lass uns das Malen kürzen und zuerst gemeinsam gliedern.“
-          Sina: „Gut, so machen wir es.“
+          Jon: „Ich schlage Völkerball vor, weil viele mitspielen können.“
+          Aylin: „Viele mitspielen finde ich gut. Mir tun aber die harten Bälle weh. Geht auch ein weicher?“
+          Jon: „Gut, wir nehmen den weichen Ball. Spielst du mit?“
+          Aylin: „Ja, so machen wir es.“
       - type: text
         text: Als Nächstes übst du, richtig zuzuhören.

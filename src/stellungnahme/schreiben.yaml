@@ -40,9 +40,54 @@ blocks:
           Checkliste: Steht meine Meinung klar am Anfang? Hat jedes Argument eine Begründung und ein Beispiel? Verbinden
           Wörter die Teile? Fasst der Schluss zusammen oder nennt er einen Wunsch? Passt die Sprache zu dem, der den Text liest?
   - type: section
+    id: regel
+    title: Sprache für die Leser
+    blocks:
+      - type: text
+        text: "An eine Freundin schreibst du: „Voll blöd!“ An die Schulleitung: „Ich halte das für ein Problem.“ Frag dich: Würde ich das so laut zur Schulleiterin sagen?"
+  - type: section
     id: uebung
     title: Übungen
     blocks:
+      - type: matching
+        id: sn-hoeflich
+        text: Mach aus der lockeren Sprache eine Sprache für die Schulleitung.
+        pairs:
+          - left: Voll blöd ist das.
+            right: Ich halte das für ein Problem.
+          - left: Gebt uns das endlich.
+            right: Ich würde mich freuen, wenn wir das bekämen.
+          - left: Ist doch klar.
+            right: Dafür spricht folgender Grund.
+        explanation: Wer etwas erreichen will, schreibt höflich und genau.
+      - type: single-choice
+        id: sn-begruendung
+        text: "Mira schreibt: „Wir brauchen mehr Bänke, weil Bänke gut sind.“ Was rätst du?"
+        options:
+          - text: "Den Satz länger machen und dreimal „wirklich“ einbauen."
+            correct: false
+            info: Lauter oder länger ersetzt keine Begründung.
+          - text: "Das Beispiel zuerst schreiben und die Meinung weglassen."
+            correct: false
+            info: Ohne Meinung weiß niemand, was Mira will.
+          - text: "Einen Grund nennen, der zeigt, wofür die Bänke nützen."
+            correct: true
+            info: "„Weil Bänke gut sind“ wiederholt nur die Meinung."
+        explanation: Die Begründung sagt, warum, und wiederholt nicht die Meinung.
+      - type: single-choice
+        id: sn-schluss
+        text: "Jon schreibt an die Schulleitung über Fahrradständer. Welcher Schluss passt?"
+        options:
+          - text: "Außerdem rosten die Räder, wenn sie im Regen auf dem Boden liegen."
+            correct: false
+            info: "Das ist ein neues Argument, kein Schluss."
+          - text: "Deshalb wünsche ich mir, dass wir im Frühjahr neue Ständer bekommen."
+            correct: true
+            info: "Ein klarer Wunsch in höflicher Sprache."
+          - text: "Vielen Dank, dass Sie sich die Zeit genommen haben, meinen Brief zu lesen."
+            correct: false
+            info: "Höflich, aber ohne Zusammenfassung und ohne Wunsch."
+        explanation: "Ein Schluss fasst zusammen oder nennt einen Wunsch."
       - type: text
         text: "Jon schreibt an die Schulleitung: „Ey, Fahrradständer sind voll wichtig. Weil sonst liegen die Räder rum. Und so.“"
       - type: multiple-choice
@@ -62,45 +107,28 @@ blocks:
             correct: true
             info: Er gibt nur eine Begründung. Ein Beispiel fehlt.
         explanation: Prüf Frage für Frage. Eine Stellungnahme ist erst fertig, wenn jede erfüllt ist.
-      - type: single-choice
-        id: sn-schluss
-        text: Welcher Schluss passt zu Jons Brief über die Fahrradständer an die Schulleitung?
+      - type: text
+        text: "Lea schreibt an ihren Klassenlehrer: „Sollen wir eine Pflanzecke bekommen? Pflanzen machen den Raum gemütlich. Als meine Tante welche aufstellte, saß ich gern bei ihr. Man lernt auch, sich zu kümmern. Ich bin dafür. Ich wünsche mir eine Ecke am Fenster.“"
+      - type: multiple-choice
+        id: sn-ganz
+        text: "Was soll Lea verbessern?"
         options:
-          - text: "Na dann, das war’s, tschüss."
-            correct: false
-            info: Das nennt weder eine Zusammenfassung noch einen Wunsch.
-          - text: "Außerdem sind rote Räder die schönsten."
-            correct: false
-            info: Das ist ein neuer Gedanke, der nicht zur Meinung passt.
-          - text: "Deshalb wünsche ich mir, dass wir im Frühjahr neue Ständer bekommen."
+          - text: "Die Meinung nach vorn stellen."
             correct: true
-            info: Ein klarer Wunsch in höflicher Sprache.
-        explanation: Ein Schluss fasst zusammen oder nennt einen Wunsch.
-      - type: matching
-        id: sn-hoeflich
-        text: Mach aus der lockeren Sprache eine Sprache für die Schulleitung.
-        pairs:
-          - left: Voll blöd ist das.
-            right: Ich halte das für ein Problem.
-          - left: Gebt uns das endlich.
-            right: Ich würde mich freuen, wenn wir das bekämen.
-          - left: Ist doch klar.
-            right: Dafür spricht folgender Grund.
-        explanation: Wer etwas erreichen will, schreibt höflich und genau.
-      - type: single-choice
-        id: sn-begruendung
-        text: "Mira schreibt: „Wir brauchen mehr Bänke, weil Bänke gut sind.“ Was rätst du?"
-        options:
-          - text: "Den Satz länger machen und dreimal „wirklich“ einbauen."
-            correct: false
-            info: Lauter oder länger ersetzt keine Begründung.
-          - text: "Einen Grund nennen, der zeigt, wofür die Bänke nützen."
+            info: "Sie steht erst fast am Ende."
+          - text: "Beim zweiten Argument ein Beispiel ergänzen."
             correct: true
-            info: "„Weil Bänke gut sind“ wiederholt nur die Meinung."
-          - text: "Das Beispiel zuerst schreiben und die Meinung weglassen."
+            info: "„Man lernt auch, sich zu kümmern“ hat keines."
+          - text: "Die Argumente mit Wörtern wie „außerdem“ verbinden."
+            correct: true
+            info: "Die Sätze stehen ohne Verbindung nebeneinander."
+          - text: "Einen Wunsch an den Schluss setzen."
             correct: false
-            info: Ohne Meinung weiß niemand, was Mira will.
-        explanation: Die Begründung sagt, warum, und wiederholt nicht die Meinung.
+            info: "Der Wunsch steht schon da."
+          - text: "Höflicher schreiben."
+            correct: false
+            info: "Die Sprache passt zum Klassenlehrer."
+        explanation: "Prüf den ganzen Text Frage für Frage."
       - type: open-task
         id: sn-text
         task: |
