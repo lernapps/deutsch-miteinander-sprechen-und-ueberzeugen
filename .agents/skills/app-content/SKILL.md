@@ -39,6 +39,9 @@ Argumentationsbaukasten. One name per thing; no grade level in any text.
   `src/data/streitfragen.yaml`.
 - `Gespraechsszene`: tap a bubble, then a rule; data `src/data/szenen-*.yaml`.
 - `Schreibfahrplan`, `SchreibfahrplanAnzeige` (K-01, copied from lernapps/deutsch-maerchen-fabeln-sagen).
+  Modes `finden` (tap the bubble, then optionally the rule; `szenen-regeln`, `szenen-ich`, `szenen-zuhoeren`) and
+  `weiter` (next sentence and reason, the first of each list is right; `szenen-weiter`).
+- `Schreibfahrplan` data: `src/data/schreibformen.yaml`.
 - `Hoertext`: shows and hides a text on a button; no timer, no audio.
 - Built-in blocks: `single-choice` always with 3 options and the right one in varying places; `multiple-choice`,
   `matching`, `ordering`, `true-false`, `open-task`.
@@ -61,4 +64,7 @@ Scenes, texts and questions are invented for this app (CC BY 4.0). No real perso
 
 ## Rules learned from mistakes
 
-None yet.
+- Theses carry no "Ja"/"Nein"; each pair of example sentences must fit only its own reason (`pruefen` has one solution).
+- The runtime shows single-choice options in a fixed order per question id. `src/components/Zufall.test.ts` counts the
+  shown place of the right option; after adding a question, run it and reorder options in the YAML if it fails.
+- A new file in `src/data/` must be used by a page, or the build fails.
