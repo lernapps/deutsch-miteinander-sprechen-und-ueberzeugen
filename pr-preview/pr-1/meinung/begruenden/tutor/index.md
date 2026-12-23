@@ -219,13 +219,13 @@ Jetzt kannst du ein Argument bauen. Später lernst du Sätze kennen, die wie Gr�
 
 ### Aufgabe mb-eigene
 
-- Aufgabe: Im Klassenrat: „Sollen wir die Hausaufgabenzeit auf den Vormittag legen?“ Sag deine Meinung laut oder schreib sie auf: These, Begründung, Beispiel.
+- Aufgabe: Im Klassenrat: „Soll es in der Pause ein Handyverbot geben?“ Sag deine Meinung laut oder schreib sie auf: These, Begründung, Beispiel.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Meine These sagt klar, ob ich dafür oder dagegen bin. Quelle: [/meinung/begruenden/#regel](../../../meinung/begruenden/#regel)
-  - P2 (Inhalt) Meine Begründung antwortet auf „Warum?“ und passt zu meiner Seite. Quelle: [/meinung/begruenden/#regel](../../../meinung/begruenden/#regel)
-  - P3 (Inhalt) Mein Beispiel zeigt an einem Fall, dass genau diese Begründung stimmt. Quelle: [/meinung/begruenden/#uebung](../../../meinung/begruenden/#uebung)
+  - P2 (Inhalt) Meine Begründung antwortet auf „Warum?“ und passt zu meiner Meinung. Quelle: [/meinung/begruenden/#regel](../../../meinung/begruenden/#regel)
+  - P3 (Inhalt) Mein Beispiel zeigt an etwas Erlebtem, dass genau diese Begründung stimmt. Quelle: [/meinung/begruenden/#uebung](../../../meinung/begruenden/#uebung)
   - P4 (Form) Ich habe die Teile mit Wörtern wie „weil“ oder „zum Beispiel“ verbunden.
-- Musterantwort: Zum Beispiel: „Ich bin dagegen. Denn am Nachmittag habe ich Zeit, in Ruhe nachzudenken. Gestern habe ich zum Beispiel eine halbe Stunde an einer Matheaufgabe geknobelt, bis ich sie verstanden hatte.“ Oder: „Ich bin dafür, weil zu Hause oft Lärm ist. Bei uns läuft zum Beispiel am Nachmittag immer die Waschmaschine.“
+- Musterantwort: Zum Beispiel: „Ich bin für ein Handyverbot, weil man dann mehr miteinander redet. Seit mein Handy in der Pause im Ranzen bleibt, habe ich zwei Kinder aus der Parallelklasse kennengelernt.“ Oder: „Ich bin dagegen, weil man manchmal zu Hause Bescheid geben muss. Letzte Woche fiel die letzte Stunde aus, und ich konnte Papa anrufen.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#mb-eigene](../?via=tutor#mb-eigene)
