@@ -4,6 +4,7 @@
   frage: "Klassenrat: Wo wird eine Gesprächsregel verletzt?"
   zeile: 3
   regel: ausreden
+  auch: melden
   hinweis: Achte darauf, ob jemand erst zu Ende gesprochen hat.
   zeilen:
     - { wer: Ida, text: "Ich finde, ein Aquarium wäre toll, weil man dabei ruhig wird." }
@@ -14,6 +15,7 @@
   frage: "Die Klasse plant den Wandertag: Wo wird eine Gesprächsregel verletzt?"
   zeile: 2
   regel: thema
+  auch: anknuepfen
   hinweis: Geht jeder Satz noch um den Wandertag?
   zeilen:
     - { wer: Jon, text: "Ich schlage vor, wir wandern zur Burg." }

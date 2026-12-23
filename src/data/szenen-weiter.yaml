@@ -49,7 +49,7 @@
     - "Er zeigt Lea, dass sie falsch gehandelt hat."
     - "Er sorgt dafür, dass beide gleich viel falsch machen."
 - id: fussball
-  frage: "Pause: Die Klasse 5b und die Klasse 5a wollen auf das Feld."
+  frage: "Pause: Zwei Klassen wollen auf das Feld."
   hinweis: "Frag: Haben am Ende beide Gruppen etwas davon?"
   zeilen:
     - { wer: Emil, text: "Wir waren zuerst da!" }

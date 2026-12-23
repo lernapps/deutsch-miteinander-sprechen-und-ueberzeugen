@@ -6,17 +6,17 @@
   zeilen:
     - { wer: Lea, text: "In den Ferien habe ich bei meiner Oma ein Baumhaus gebaut, mit einer Leiter." }
     - { wer: Ben, text: "Cool. Ich war im Schwimmbad." }
-    - { wer: Mira, text: "Du hast selbst eine Leiter gebaut? Wie hoch ist sie?" }
+    - { wer: Mira, text: "Du hast ein Baumhaus gebaut? Wie hoch ist die Leiter?" }
     - { wer: Jon, text: "Gleich klingelt es." }
 - id: rad
   frage: "Welche Sprechblase zeigt, dass jemand zugehört hat?"
-  zeile: 1
+  zeile: 3
   hinweis: Nimmt die Sprechblase auf, was Tim gesagt hat?
   zeilen:
-    - { wer: Ida, text: "Du meinst also, du kommst später, weil dein Rad einen Platten hat?" }
+    - { wer: Tim, text: "Mein Rad hat einen Platten, ich komme später." }
     - { wer: Paul, text: "Räder sind nervig." }
+    - { wer: Ida, text: "Du meinst also, du kommst später, weil dein Rad einen Platten hat?" }
     - { wer: Sina, text: "Ich habe auch ein Rad." }
-    - { wer: Paul, text: "Also gehen wir jetzt los?" }
 - id: hamster
   frage: "Welche Sprechblase zeigt, dass jemand zugehört hat?"
   zeile: 4

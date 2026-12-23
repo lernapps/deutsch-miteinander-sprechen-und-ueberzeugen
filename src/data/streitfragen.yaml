@@ -147,7 +147,7 @@
       argumentId: keins
       art: behauptung-ohne-grund
 - id: trampolin
-  frage: Soll das Lehrerzimmer ein Trampolin bekommen?
+  frage: Braucht das Lehrerzimmer ein Trampolin?
   pro: Das Lehrerzimmer braucht ein Trampolin.
   contra: Das Lehrerzimmer braucht kein Trampolin.
   bausteine:
@@ -220,7 +220,7 @@
       argumentId: keins
       art: behauptung-ohne-grund
 - id: zeltlager
-  frage: Soll unsere Klasse ins Zeltlager fahren?
+  frage: Sollte unsere Klasse ins Zeltlager fahren?
   pro: Unsere Klasse sollte ins Zeltlager fahren.
   contra: Unsere Klasse sollte nicht ins Zeltlager fahren.
   bausteine:
@@ -326,7 +326,7 @@
       argumentId: sofa-contra1
       gewicht: 1
     - id: sofa-contra1-e
-      text: Für ein neues Regal ist nur noch die Leseecke frei, in die auch das Sofa soll.
+      text: Als letzte Woche das neue Regal kam, passte es nur noch in die Leseecke, wo das Sofa hin soll.
       typ: beispiel
       seite: contra
       argumentId: sofa-contra1
@@ -450,7 +450,7 @@
       argumentId: hochbeet-pro1
       gewicht: 1
     - id: hochbeet-pro1-e
-      text: Seit ihr beim Bücken der Rücken wehtut, pflanzt die Gärtnerin von nebenan in Kisten auf Tischhöhe.
+      text: Seit der Gärtnerin von nebenan beim Bücken der Rücken wehtut, pflanzt sie in Kisten auf Tischhöhe.
       typ: beispiel
       seite: pro
       argumentId: hochbeet-pro1

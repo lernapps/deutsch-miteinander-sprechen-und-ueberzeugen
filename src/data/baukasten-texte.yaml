@@ -4,7 +4,7 @@
   aufgabeSteckenContra: "Frage: „{frage}“ Du bist dagegen. Tippe einen Baustein an, dann ein Feld. Ein volles Feld leerst du durch Antippen. Bausteine bleiben übrig, und es gibt mehr als eine Lösung."
   aufgabeWaage: "Frage: „{frage}“ Leg jeden Grund auf die Waage: Spricht er dafür (Pro) oder dagegen (Contra)?"
   aufgabePruefen: "Ein Teil dieses Arguments passt nicht zu den anderen. Welcher?"
-  aufgabeSortieren: "Frage: „{frage}“ Was ist jeder Satz? Die Sätze kommen von beiden Seiten, und jede Art kommt zweimal vor."
+  aufgabeSortieren: "Frage: „{frage}“ Was ist jeder Satz? Jede Art kommt zweimal vor."
   vorrat: Bausteine
   argument: Dein Argument
   leer: "(leer)"

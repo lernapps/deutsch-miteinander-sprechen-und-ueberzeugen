@@ -86,15 +86,15 @@ blocks:
         explanation: Eine gezielte Nachfrage greift genau das auf, was noch unklar ist.
       - type: multiple-choice
         id: az-zeichen
-        text: "Tim erzählt von seinem Referat. Was zeigt, dass Gesa aktiv zuhört?"
+        text: "Tim sagt: „Ich halte mein Referat über Wale, weil ich im Urlaub einen gesehen habe.“ Was zeigt, dass Gesa aktiv zuhört?"
         options:
-          - text: "Sie sagt: „Du hast also die Wale genommen, weil du sie schon im Meer gesehen hast?“"
+          - text: "Sie sagt: „Du hast also die Wale genommen, weil du im Urlaub einen gesehen hast?“"
             correct: true
             info: Das ist eine Wiedergabe mit Nachfrage.
           - text: "Sie tippt während seiner Sätze auf dem Handy und sagt ab und zu „Mhm“."
             correct: false
             info: Das „Mhm“ allein zeigt nicht, dass etwas angekommen ist.
-          - text: "Sie wartet, bis er fertig ist, und fragt dann: „Wie schwer ist ein Wal?“"
+          - text: "Sie wartet, bis er fertig ist, und fragt dann: „Wo hast du den Wal gesehen?“"
             correct: true
             info: Sie lässt ausreden und fragt zum Thema nach.
           - text: "Sie erzählt sofort von ihrem eigenen Referat über Pferde."

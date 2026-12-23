@@ -17,7 +17,7 @@ blocks:
         props:
           auftrag:
             anlass: In der Klasse wird gefragt, ob es eine Lesezeit am Morgen geben soll.
-            adressat: deine Klassenlehrerin oder deinen Klassenlehrer
+            adressat: deine Klassenlehrerin oder dein Klassenlehrer
             schreibform: Stellungnahme
           texte:
             anlass: Anlass
@@ -51,7 +51,7 @@ blocks:
         options:
           - text: Passt die Sprache zu dem, der den Text liest?
             correct: true
-            info: "„Ey“ und „und so“ passen nicht zu einem Brief an die Schulleitung."
+            info: "„Ey“, „weil sonst liegen“ und „und so“ passen nicht zu einem Brief an die Schulleitung."
           - text: Fasst der Schluss zusammen oder nennt er einen Wunsch?
             correct: true
             info: "„Und so“ sagt weder das eine noch das andere."
@@ -64,7 +64,7 @@ blocks:
         explanation: Prüf Frage für Frage. Eine Stellungnahme ist erst fertig, wenn jede erfüllt ist.
       - type: single-choice
         id: sn-schluss
-        text: Welcher Schluss passt zu einer Stellungnahme an die Schulleitung?
+        text: Welcher Schluss passt zu Jons Brief über die Fahrradständer an die Schulleitung?
         options:
           - text: "Na dann, das war’s, tschüss."
             correct: false
@@ -96,7 +96,7 @@ blocks:
             info: Lauter oder länger ersetzt keine Begründung.
           - text: "Einen Grund nennen, der zeigt, wofür die Bänke nützen."
             correct: true
-            info: "„Weil sie gut sind“ wiederholt nur die Meinung."
+            info: "„Weil Bänke gut sind“ wiederholt nur die Meinung."
           - text: "Das Beispiel zuerst schreiben und die Meinung weglassen."
             correct: false
             info: Ohne Meinung weiß niemand, was Mira will.
@@ -118,6 +118,7 @@ blocks:
           - text: Meine Sprache passt zu den Lesenden.
             kind: form
         solution: |
-          Liebe Frau Weber, sollen wir morgens eine Lesezeit bekommen? Ich bin dafür. Ein Grund ist, dass dann alle
-          ruhig werden, zum Beispiel nach der Pause auf dem Flur. Außerdem liest man jeden Tag ein Stück weiter, so
-          kommt auch ein dickes Buch voran. Deshalb wünsche ich mir zehn Minuten Lesen am Morgen.
+          Liebe Frau Weber, sollen wir morgens eine Lesezeit bekommen? Ich bin dafür. Ein Grund ist, dass man dann ruhig
+          in den Unterricht startet. Letzten Montag haben wir zehn Minuten gelesen, danach war es in Mathe sofort still.
+          Außerdem kommt man jeden Tag ein Stück weiter. Mira hat so in zwei Wochen ihren Krimi geschafft. Deshalb
+          wünsche ich mir zehn Minuten Lesen am Morgen.

@@ -167,8 +167,16 @@ export function generate(seed: number, props: Props): Task {
     );
     const pro = begr.filter((b) => b.seite === "pro");
     const contra = begr.filter((b) => b.seite === "contra");
-    const n = 1 + Math.floor(next() * 2);
-    const karten = mischen([...pro.slice(0, n), ...contra.slice(0, 3 - n + 1)], next);
+    // beide Seiten können überwiegen
+    const [p, c] = waehle(
+      [
+        [2, 1],
+        [1, 2],
+        [2, 2],
+      ] as const,
+      next,
+    );
+    const karten = mischen([...pro.slice(0, p), ...contra.slice(0, c)], next);
     return { modus: "waage", frage: f.id, karten };
   }
 

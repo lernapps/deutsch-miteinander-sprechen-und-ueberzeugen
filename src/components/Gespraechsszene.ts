@@ -19,6 +19,8 @@ export interface Szene {
   zeile?: number;
   /** finden: die Regel, um die es geht. @verbatim */
   regel?: string;
+  /** finden: eine zweite Regel, die auch gilt. @verbatim */
+  auch?: string;
   /** Hinweis bei falscher Sprechblase, ohne die Lösung. */
   hinweis: string;
   /** weiter: drei Sätze, der erste ist richtig. */
@@ -58,6 +60,7 @@ export interface Task {
   szene: string;
   zeile?: number;
   regel?: string;
+  auch?: string;
   /** weiter: die Reihenfolge der Sätze und Begründungen (Indizes in die Daten). */
   saetze?: number[];
   gruende?: number[];
@@ -81,7 +84,10 @@ export function generate(seed: number, props: Props): Task {
     return { modus: "weiter", szene: s.id, saetze: indizes(s.saetze!.length), gruende: indizes(s.gruende!.length) };
   }
   const task: Task = { modus: "finden", szene: s.id, zeile: s.zeile! };
-  if (props.regeln !== undefined && s.regel !== undefined) task.regel = s.regel;
+  if (props.regeln !== undefined && s.regel !== undefined) {
+    task.regel = s.regel;
+    if (s.auch !== undefined) task.auch = s.auch;
+  }
   return task;
 }
 
@@ -93,8 +99,11 @@ const vollstaendig = (task: Task, a: Answer) =>
 export function check(task: Task, answer: Answer | undefined): boolean {
   if (answer === undefined || answer === null || !vollstaendig(task, answer)) return false;
   if (task.modus === "weiter") return answer.satz === 0 && answer.grund === 0;
-  return answer.zeile === task.zeile && (task.regel === undefined || answer.regel === task.regel);
+  return answer.zeile === task.zeile && passt(task, answer.regel);
 }
+
+const passt = (task: Task, regel: string | undefined) =>
+  task.regel === undefined || regel === task.regel || (regel !== undefined && regel === task.auch);
 
 export function solution(task: Task): Answer {
   if (task.modus === "weiter") return { satz: 0, grund: 0 };
@@ -115,7 +124,7 @@ export function reason(task: Task, answer: Answer | undefined, props: Props, _la
     return answer.grund !== 0 ? t.falschGrund : undefined;
   }
   if (answer.zeile !== task.zeile) return fuellen(t.falschZeile, { hinweis: s.hinweis });
-  if (task.regel !== undefined && answer.regel !== task.regel) {
+  if (!passt(task, answer.regel)) {
     return fuellen(t.falschRegel, { wer: s.zeilen[task.zeile! - 1]!.wer });
   }
   return undefined;

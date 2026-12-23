@@ -19,14 +19,14 @@ blocks:
         options:
           - text: "Ich habe mein Buch gesucht, weil ich heute lesen wollte."
             correct: true
-            info: Der Satz sagt, was bei dir los ist. Darauf kann Ben eingehen.
+            info: Der Satz sagt, was bei Noor los ist. Darauf kann Ben eingehen.
           - text: "Du nimmst dir einfach, was du willst."
             correct: false
             info: Das ist ein Vorwurf. Wer angegriffen wird, verteidigt sich.
           - text: "Jeder weiß, dass du unzuverlässig bist."
             correct: false
-            info: "„Jeder weiß“ macht Ben noch kleiner und den Streit größer."
-        explanation: Wer von sich spricht, greift nicht an.
+            info: "„Jeder weiß“ macht Ben schlecht und den Streit größer."
+        explanation: Wer sagt, was bei ihm los ist, greift nicht an.
   - type: section
     id: ich
     title: Ich-Botschaft
@@ -68,7 +68,7 @@ blocks:
               answer: { "zeile": 1 }
       - type: matching
         id: kf-anliegen
-        text: "Die Klasse streitet: Lea möchte in der Pause Ruhe zum Lesen, Jon möchte laut Fangen spielen. Was steckt dahinter?"
+        text: "Lea und Jon streiten in der Pause. Was steckt hinter den Sätzen?"
         pairs:
           - left: "Lea: „Immer dieses Geschrei!“"
             right: Sie braucht einen stillen Platz.

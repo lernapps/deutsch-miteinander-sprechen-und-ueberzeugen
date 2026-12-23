@@ -48,6 +48,10 @@ blocks:
           - [Versprechen, "Du bekommst auch mein Eis."]
           - [Alle machen das, "Alle in der Klasse dürfen das."]
           - [Behauptung ohne Grund, "Das ist einfach das Beste."]
+      - type: text
+        text: |
+          Die **Waage** hilft beim Entscheiden. Links liegen die Gründe dafür (**Pro**), rechts die Gründe dagegen
+          (**Contra**). „Ein Garten macht Arbeit“ ist zum Beispiel Contra. Wo mehr liegt, dahin neigt sie sich.
       - type: note
         title: Merke
         blocks:
@@ -96,16 +100,16 @@ blocks:
         examples:
           accepted:
             - seed: 1
-              answer: { "sofa-pro1": "pro", "sofa-contra1": "contra", "sofa-contra2": "contra" }
+              answer: { "sofa-pro1": "pro", "sofa-contra2": "contra", "sofa-pro2": "pro" }
           rejected:
             - seed: 1
-              answer: { "sofa-pro1": "contra", "sofa-contra1": "contra", "sofa-contra2": "contra" }
+              answer: { "sofa-pro1": "contra", "sofa-contra2": "contra", "sofa-pro2": "pro" }
       - type: multiple-choice
         id: ue-brief
         text: |
           Jonas schreibt an seine Eltern: „Ich möchte im Verein Fußball spielen. Alle meine Freunde sind auch dort. Ich
           bewege mich dann zweimal in der Woche. Ihr seid doch die besten Eltern, sagt Ja. Neulich war ich nach dem
-          Training so müde, dass ich sofort einschlief.“ Welche Sätze überreden nur?
+          Probetraining so müde, dass ich sofort einschlief.“ Welche Sätze überreden nur?
         options:
           - text: "Alle meine Freunde sind auch dort."
             correct: true
@@ -116,7 +120,7 @@ blocks:
           - text: "Ihr seid doch die besten Eltern, sagt Ja."
             correct: true
             info: Das ist Schmeichelei.
-          - text: "Neulich war ich nach dem Training so müde, dass ich sofort einschlief."
+          - text: "Neulich war ich nach dem Probetraining so müde, dass ich sofort einschlief."
             correct: false
             info: Das ist ein Beispiel. Es zeigt, dass Jonas sich beim Training auspowert.
         explanation: In einem Text kann beides stecken. Nimm die Überredung heraus, dann bleiben Gründe übrig.

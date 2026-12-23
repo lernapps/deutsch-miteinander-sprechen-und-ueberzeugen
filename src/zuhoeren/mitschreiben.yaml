@@ -30,6 +30,8 @@ blocks:
     blocks:
       - type: text
         text: Beim Mitschreiben hältst du den Baustein des anderen in Stichwörtern fest. Die W-Fragen helfen dir, nichts Wichtiges zu vergessen.
+      - type: text
+        text: "Beispiel: „Am Freitag fährt unsere Klasse ins Museum, weil wir in Bio die Dinos durchnehmen. Treffpunkt ist um acht Uhr am Bahnhof.“"
       - type: table
         caption: Das W-Fragen-Raster
         header: [Frage, Notiz im Beispiel]
@@ -56,7 +58,7 @@ blocks:
         component: Hoertext
         props:
           zeilen:
-            - "Guten Morgen! Am Dienstag macht die Klasse 5 b einen Ausflug in den Tierpark."
+            - "Guten Morgen! Am Dienstag macht unsere Klasse einen Ausflug in den Tierpark."
             - "Wir treffen uns um Viertel vor neun am Haupteingang der Schule. Der Bus fährt genau um neun."
             - "Bringt eine Trinkflasche und feste Schuhe mit. Geld für Eis ist nicht nötig, das Eis gibt es von der Klassenkasse."
             - "Wir sind um halb drei zurück, weil die Führung bei den Wölfen erst mittags beginnt."
@@ -65,7 +67,7 @@ blocks:
             verbergen: Text verbergen
             verborgen: Der Text ist verborgen. Schreib jetzt mit, was du noch weißt.
         nojs: |
-          Guten Morgen! Am Dienstag macht die Klasse 5 b einen Ausflug in den Tierpark. Wir treffen uns um Viertel vor neun am Haupteingang der Schule. Der Bus fährt genau um neun. Bringt eine Trinkflasche und feste Schuhe mit. Geld für Eis ist nicht nötig, das Eis gibt es von der Klassenkasse. Wir sind um halb drei zurück, weil die Führung bei den Wölfen erst mittags beginnt.
+          Guten Morgen! Am Dienstag macht unsere Klasse einen Ausflug in den Tierpark. Wir treffen uns um Viertel vor neun am Haupteingang der Schule. Der Bus fährt genau um neun. Bringt eine Trinkflasche und feste Schuhe mit. Geld für Eis ist nicht nötig, das Eis gibt es von der Klassenkasse. Wir sind um halb drei zurück, weil die Führung bei den Wölfen erst mittags beginnt.
       - type: matching
         id: ms-raster
         text: Ordne jeder W-Frage die Notiz zu, die sie beantwortet.
@@ -114,7 +116,7 @@ blocks:
           auf der Wiese hinter der Halle. Jede Klasse bringt zwei Seile mit. Bei Regen findet es in der Halle statt.“ Schreib mit
           Stichwörtern mit.
         points:
-          - text: Ich habe Wann, Wo und Was mitgebracht werden soll notiert.
+          - text: Ich habe notiert, wann und wo das Fest ist und was man mitbringen soll.
             source: /zuhoeren/mitschreiben/#regel
           - text: Ich habe an den Fall „Regen“ gedacht.
             source: /zuhoeren/mitschreiben/#regel

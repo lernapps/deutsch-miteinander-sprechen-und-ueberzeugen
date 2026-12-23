@@ -15,6 +15,8 @@ const props = defineProps<{
     zeile?: number;
     /** @verbatim */
     regel?: string;
+    /** @verbatim */
+    auch?: string;
     hinweis: string;
     saetze?: string[];
     gruende?: string[];

@@ -33,7 +33,7 @@ blocks:
               - { nr: 3, name: Schreiben, frage: "Wie sage ich meinen Plan in Sätzen?" }
               - { nr: 4, name: Überarbeiten, frage: "Erfüllt mein Text jede Frage der Checkliste?" }
           station: 2
-          planHinweis: "Dein Plan: der Argumentbaukasten weiter unten"
+          planHinweis: "Dein Plan: der Argumentationsbaukasten weiter unten"
         nojs: |
           Auftrag: Die Klasse darf wünschen, was auf den Schulhof kommt. Adressat: die Schulleitung.
           Stationen: 1 Ziel und Adressat, 2 Plan, 3 Schreiben, 4 Überarbeiten.
@@ -67,7 +67,7 @@ blocks:
             right: Einleitung
           - left: "Ich finde, wir brauchen eine."
             right: Meinung
-          - left: "Man kann sich in der Pause ausruhen, zum Beispiel nach dem Sport."
+          - left: "Auf einer Bank kann man sich ausruhen. Gestern saß ich nach dem Sport auf dem kalten Boden."
             right: Argument
           - left: "Deshalb wünsche ich mir eine Bank vor den Sommerferien."
             right: Schluss
@@ -78,8 +78,8 @@ blocks:
         items:
           - Sollte unsere Klasse eine Lesezeit am Morgen bekommen?
           - Ich bin dafür.
-          - "Denn dann werden alle ruhig, zum Beispiel nach dem Sprinten über den Flur."
-          - "Außerdem liest man dann jeden Tag ein Stück, so wie Mira in ihrem Krimi."
+          - "Ein Grund ist, dass man ruhig in den Unterricht startet. Als wir Montag lasen, war es danach still."
+          - "Außerdem kommt man jeden Tag ein Stück weiter. Mira hat so in zwei Wochen ihren Krimi geschafft."
           - Deshalb wünsche ich mir zehn Minuten Lesen am Morgen.
         explanation: Streitfrage, Meinung, Argument, noch ein Argument, Schluss mit Wunsch.
       - type: vue-component
@@ -108,23 +108,23 @@ blocks:
         examples:
           accepted:
             - seed: 1
-              answer: { "st-k1": 1, "st-k5": 2, "st-k3": 2, "st-k10": 4, "st-k7": 3 }
+              answer: { "st-k1": 1, "st-k5": 2, "st-k3": 2, "st-k10": 4, "st-k8": 3 }
           rejected:
             - seed: 1
-              answer: { "st-k1": 2, "st-k5": 2, "st-k3": 2, "st-k10": 4, "st-k7": 3 }
+              answer: { "st-k1": 2, "st-k5": 2, "st-k3": 2, "st-k10": 4, "st-k8": 3 }
       - type: single-choice
         id: sa-wort
-        text: "„Ich bin für einen Klassengarten. Man lernt dabei etwas über Pflanzen. … übernimmt jeder einmal das Gießen.“ Welches Wort passt?"
+        text: "„Ich bin für einen Klassengarten. Man lernt dabei etwas über Pflanzen. … sieht der Schulhof damit schöner aus.“ Welches Wort passt?"
         options:
           - text: Außerdem
             correct: true
             info: "„Außerdem“ fügt einen weiteren Grund hinzu."
           - text: Deshalb
             correct: false
-            info: "„Deshalb“ nennt eine Folge. Das Gießen folgt aber nicht aus dem Lernen."
+            info: "„Deshalb“ nennt eine Folge. Der schönere Hof folgt aber nicht aus dem Lernen."
           - text: Trotzdem
             correct: false
-            info: "„Trotzdem“ stellt etwas dagegen. Der zweite Satz spricht aber auch für den Garten."
+            info: "„Trotzdem“ stellt etwas dagegen. Der schönere Hof spricht aber auch für den Garten."
         explanation: Verbindungswörter zeigen, wie zwei Sätze zusammenhängen.
       - type: vue-component
         id: sa-stecken
@@ -154,6 +154,6 @@ blocks:
           - text: Mein Schluss nennt einen Wunsch oder fasst zusammen.
             source: /stellungnahme/aufbau/#regel
         solution: |
-          Meinung: dafür. Argument 1: Bewegung in der Pause, z. B. nach langem Sitzen klettern. Argument 2: Kinder
-          spielen zusammen, z. B. erfindet man Spiele um den Baum. Schluss: Wunsch nach einem Baum mit weichem Boden
-          darunter.
+          Meinung: dafür. Argument 1: Bewegung in der Pause, Beispiel: gestern nach Mathe saßen alle steif auf der Mauer.
+          Argument 2: gemeinsames Spielen, Beispiel: an der Kletterwand im Park warten wir aufeinander und helfen uns.
+          Schluss: Wunsch nach einem Baum mit weichem Boden darunter.
