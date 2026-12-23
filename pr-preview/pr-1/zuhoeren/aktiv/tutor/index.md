@@ -112,9 +112,9 @@ Als Nächstes hältst du das Gehörte schriftlich fest.
 - Aufgabe: Mira sagt: „Bei mir zu Hause hat sich etwas geändert, deshalb bin ich morgens so müde.“ Welche Nachfrage passt am besten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Magst du erzählen, was sich geändert hat? – Sie knüpft an und überlässt Mira, wie viel sie sagt.
   - ✗ Magst du Schule am Morgen? – Die Frage hat nichts mit dem Gesagten zu tun.
   - ✗ Bist du sicher, dass du müde bist? – Das zweifelt an, was Mira sagt. So fragt man nicht, um zu verstehen.
-  - ✓ Magst du erzählen, was sich geändert hat? – Sie knüpft an und überlässt Mira, wie viel sie sagt.
 - Lösung: Magst du erzählen, was sich geändert hat?
 - Erklärung: Eine gezielte Nachfrage greift genau das auf, was noch unklar ist.
 - Link: [../?via=tutor#az-nachfrage](../?via=tutor#az-nachfrage)

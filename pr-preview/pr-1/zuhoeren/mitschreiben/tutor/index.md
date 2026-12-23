@@ -84,8 +84,8 @@ Du kannst jetzt zuhören und festhalten. Im nächsten Kapitel baust du deine eig
 - Aufgabe: Die Lehrerin sagt: „Der Ausflug ins Museum ist am Freitag, Treffpunkt um acht Uhr am Bahnhof.“ Welche Notiz reicht?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Der Ausflug ins Museum ist am Freitag, Treffpunkt um acht Uhr am Bahnhof. – Das ist der ganze Satz. Wer so schreibt, verpasst den nächsten.
   - ✓ Fr, 8 Uhr, Bahnhof → Museum – Wann, wo und wohin stehen da, in wenigen Zeichen.
+  - ✗ Der Ausflug ins Museum ist am Freitag, Treffpunkt um acht Uhr am Bahnhof. – Das ist der ganze Satz. Wer so schreibt, verpasst den nächsten.
   - ✗ Museum, bald, früh – „bald“ und „früh“ sagen nicht, wann. Die Notiz hilft dir nicht.
 - Lösung: Fr, 8 Uhr, Bahnhof → Museum
 - Erklärung: Notiere so wenig wie möglich und so genau wie nötig.
@@ -116,8 +116,8 @@ Du kannst jetzt zuhören und festhalten. Im nächsten Kapitel baust du deine eig
 - Aufgabe: Die Lehrerin sagt: „Am Ende des Monats müssen alle das Buch gelesen und eine Frage dazu mitgebracht haben.“ Welche Notiz ist die beste?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Monatsende: Buch lesen + 1 Frage – Wann, was und wie viele Fragen stehen da.
   - ✗ Buch, lesen, dann reden – Der Termin und die Frage fehlen.
+  - ✓ Monatsende: Buch lesen + 1 Frage – Wann, was und wie viele Fragen stehen da.
   - ✗ Am Ende des Monats müssen alle das Buch gelesen haben – Das ist fast der ganze Satz, und die Frage fehlt trotzdem.
 - Lösung: Monatsende: Buch lesen + 1 Frage
 - Erklärung: Stichwörter, Zeichen wie + und der Termin reichen.

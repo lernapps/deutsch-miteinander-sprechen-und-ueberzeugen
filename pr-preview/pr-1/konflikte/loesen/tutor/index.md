@@ -81,8 +81,8 @@ Jetzt kannst du einen Streit sachlich angehen. Im nächsten Kapitel schreibst du
 - Aufgabe: Ben hat Noors Buch mit nach Hause genommen. Welcher Satz macht einen Streit am ehesten kleiner?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Du nimmst dir einfach, was du willst. – Das ist ein Vorwurf. Wer angegriffen wird, verteidigt sich.
   - ✓ Ich habe mein Buch gesucht, weil ich heute lesen wollte. – Der Satz sagt, was bei dir los ist. Darauf kann Ben eingehen.
+  - ✗ Du nimmst dir einfach, was du willst. – Das ist ein Vorwurf. Wer angegriffen wird, verteidigt sich.
   - ✗ Jeder weiß, dass du unzuverlässig bist. – „Jeder weiß“ macht Ben noch kleiner und den Streit größer.
 - Lösung: Ich habe mein Buch gesucht, weil ich heute lesen wollte.
 - Erklärung: Wer von sich spricht, greift nicht an.

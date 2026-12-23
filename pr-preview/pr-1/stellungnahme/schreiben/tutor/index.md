@@ -80,8 +80,8 @@ Jon schreibt an die Schulleitung: „Ey, Fahrradständer sind voll wichtig. Weil
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Na dann, das war’s, tschüss. – Das nennt weder eine Zusammenfassung noch einen Wunsch.
-  - ✓ Deshalb wünsche ich mir, dass wir im Frühjahr neue Ständer bekommen. – Ein klarer Wunsch in höflicher Sprache.
   - ✗ Außerdem sind rote Räder die schönsten. – Das ist ein neuer Gedanke, der nicht zur Meinung passt.
+  - ✓ Deshalb wünsche ich mir, dass wir im Frühjahr neue Ständer bekommen. – Ein klarer Wunsch in höflicher Sprache.
 - Lösung: Deshalb wünsche ich mir, dass wir im Frühjahr neue Ständer bekommen.
 - Erklärung: Ein Schluss fasst zusammen oder nennt einen Wunsch.
 - Link: [../?via=tutor#sn-schluss](../?via=tutor#sn-schluss)
@@ -99,8 +99,8 @@ Jon schreibt an die Schulleitung: „Ey, Fahrradständer sind voll wichtig. Weil
 - Aufgabe: Mira schreibt: „Wir brauchen mehr Bänke, weil Bänke gut sind.“ Was rätst du?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Einen Grund nennen, der zeigt, wofür die Bänke nützen. – „Weil sie gut sind“ wiederholt nur die Meinung.
   - ✗ Den Satz länger machen und dreimal „wirklich“ einbauen. – Lauter oder länger ersetzt keine Begründung.
+  - ✓ Einen Grund nennen, der zeigt, wofür die Bänke nützen. – „Weil sie gut sind“ wiederholt nur die Meinung.
   - ✗ Das Beispiel zuerst schreiben und die Meinung weglassen. – Ohne Meinung weiß niemand, was Mira will.
 - Lösung: Einen Grund nennen, der zeigt, wofür die Bänke nützen.
 - Erklärung: Die Begründung sagt, warum, und wiederholt nicht die Meinung.

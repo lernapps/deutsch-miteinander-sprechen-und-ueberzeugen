@@ -86,8 +86,8 @@ sein.
 - Aufgabe: Jana möchte länger aufbleiben. Welcher Satz bringt die Eltern am ehesten zum Nachdenken?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Wenn ich nicht darf, rede ich heute nicht mehr mit euch. – Das ist Druck. Die Eltern erfahren nicht, warum das gut wäre.
   - ✓ Am Samstag kann ich ausschlafen, weil keine Schule ist. – Die Eltern können prüfen, ob das stimmt und reicht.
+  - ✗ Wenn ich nicht darf, rede ich heute nicht mehr mit euch. – Das ist Druck. Die Eltern erfahren nicht, warum das gut wäre.
   - ✗ Ihr seid doch die nettesten Eltern der ganzen Straße. – Das schmeichelt. Am Schlaf ändert es nichts.
 - Lösung: Am Samstag kann ich ausschlafen, weil keine Schule ist.
 - Erklärung: Wer überzeugt, gibt dem anderen etwas zum Prüfen.

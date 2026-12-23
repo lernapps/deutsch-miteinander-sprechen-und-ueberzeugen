@@ -90,8 +90,8 @@ Als Nächstes übst du, richtig zuzuhören.
 - Aufgabe: Im Klassenrat reden fünf Kinder gleichzeitig über den Ausflug. Nach zehn Minuten ist noch nichts entschieden. Was fehlt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Alle sollten noch lauter reden, damit man sie hört. – Lauter werden hilft niemandem. Wenn alle laut sind, versteht man noch weniger.
   - ✓ Eine Regel, wer wann spricht und dass alle zuhören. – Wenn nur einer spricht und die anderen zuhören, kann man aufeinander antworten.
+  - ✗ Alle sollten noch lauter reden, damit man sie hört. – Lauter werden hilft niemandem. Wenn alle laut sind, versteht man noch weniger.
   - ✗ Ein Thema mit weniger Möglichkeiten zum Streiten. – Das Thema ist nicht das Problem. Auch ein einfaches Thema geht so unter.
 - Lösung: Eine Regel, wer wann spricht und dass alle zuhören.
 - Erklärung: Gesprächsregeln sorgen dafür, dass jeder Gedanke gehört wird.
@@ -128,8 +128,8 @@ Als Nächstes übst du, richtig zuzuhören.
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Ich war gestern beim Zahnarzt, der hatte auch Comics. – Das greift ein Wort auf, führt aber vom Vorschlag weg.
-  - ✗ Die Bücherei ist doch immer offen, ich finde das gut. – Der Satz lobt nur und antwortet nicht auf Sinas Grund.
   - ✓ Neue Comics locken. Aber wann haben wir dafür Zeit? – Er nimmt Sinas Grund auf und bringt eine neue Frage zum Thema.
+  - ✗ Die Bücherei ist doch immer offen, ich finde das gut. – Der Satz lobt nur und antwortet nicht auf Sinas Grund.
 - Lösung: Neue Comics locken. Aber wann haben wir dafür Zeit?
 - Erklärung: Anknüpfen heißt, den Gedanken des anderen aufzunehmen und weiterzuführen.
 - Link: [../?via=tutor#gr-anknuepfen](../?via=tutor#gr-anknuepfen)

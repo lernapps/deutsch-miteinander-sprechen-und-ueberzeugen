@@ -134,9 +134,9 @@ Außerdem, ein weiterer Grund ist, zum Beispiel, weil, deshalb.
 - Aufgabe: „Ich bin für einen Klassengarten. Man lernt dabei etwas über Pflanzen. … übernimmt jeder einmal das Gießen.“ Welches Wort passt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Außerdem – „Außerdem“ fügt einen weiteren Grund hinzu.
   - ✗ Deshalb – „Deshalb“ nennt eine Folge. Das Gießen folgt aber nicht aus dem Lernen.
   - ✗ Trotzdem – „Trotzdem“ stellt etwas dagegen. Der zweite Satz spricht aber auch für den Garten.
-  - ✓ Außerdem – „Außerdem“ fügt einen weiteren Grund hinzu.
 - Lösung: Außerdem
 - Erklärung: Verbindungswörter zeigen, wie zwei Sätze zusammenhängen.
 - Link: [../?via=tutor#sa-wort](../?via=tutor#sa-wort)
