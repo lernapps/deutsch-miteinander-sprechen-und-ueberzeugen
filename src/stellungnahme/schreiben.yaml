@@ -69,12 +69,12 @@ blocks:
           - text: "Na dann, das war’s, tschüss."
             correct: false
             info: Das nennt weder eine Zusammenfassung noch einen Wunsch.
-          - text: "Deshalb wünsche ich mir, dass wir im Frühjahr neue Ständer bekommen."
-            correct: true
-            info: Ein klarer Wunsch in höflicher Sprache.
           - text: "Außerdem sind rote Räder die schönsten."
             correct: false
             info: Das ist ein neuer Gedanke, der nicht zur Meinung passt.
+          - text: "Deshalb wünsche ich mir, dass wir im Frühjahr neue Ständer bekommen."
+            correct: true
+            info: Ein klarer Wunsch in höflicher Sprache.
         explanation: Ein Schluss fasst zusammen oder nennt einen Wunsch.
       - type: matching
         id: sn-hoeflich
@@ -91,12 +91,12 @@ blocks:
         id: sn-begruendung
         text: "Mira schreibt: „Wir brauchen mehr Bänke, weil Bänke gut sind.“ Was rätst du?"
         options:
-          - text: "Einen Grund nennen, der zeigt, wofür die Bänke nützen."
-            correct: true
-            info: "„Weil sie gut sind“ wiederholt nur die Meinung."
           - text: "Den Satz länger machen und dreimal „wirklich“ einbauen."
             correct: false
             info: Lauter oder länger ersetzt keine Begründung.
+          - text: "Einen Grund nennen, der zeigt, wofür die Bänke nützen."
+            correct: true
+            info: "„Weil sie gut sind“ wiederholt nur die Meinung."
           - text: "Das Beispiel zuerst schreiben und die Meinung weglassen."
             correct: false
             info: Ohne Meinung weiß niemand, was Mira will.

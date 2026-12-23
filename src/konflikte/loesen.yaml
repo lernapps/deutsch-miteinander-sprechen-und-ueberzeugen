@@ -17,12 +17,12 @@ blocks:
         id: kf-start
         text: "Ben hat Noors Buch mit nach Hause genommen. Welcher Satz macht einen Streit am ehesten kleiner?"
         options:
-          - text: "Du nimmst dir einfach, was du willst."
-            correct: false
-            info: Das ist ein Vorwurf. Wer angegriffen wird, verteidigt sich.
           - text: "Ich habe mein Buch gesucht, weil ich heute lesen wollte."
             correct: true
             info: Der Satz sagt, was bei dir los ist. Darauf kann Ben eingehen.
+          - text: "Du nimmst dir einfach, was du willst."
+            correct: false
+            info: Das ist ein Vorwurf. Wer angegriffen wird, verteidigt sich.
           - text: "Jeder weiß, dass du unzuverlässig bist."
             correct: false
             info: "„Jeder weiß“ macht Ben noch kleiner und den Streit größer."

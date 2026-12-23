@@ -74,15 +74,15 @@ blocks:
         id: az-nachfrage
         text: "Mira sagt: „Bei mir zu Hause hat sich etwas geändert, deshalb bin ich morgens so müde.“ Welche Nachfrage passt am besten?"
         options:
+          - text: "Magst du erzählen, was sich geändert hat?"
+            correct: true
+            info: Sie knüpft an und überlässt Mira, wie viel sie sagt.
           - text: "Magst du Schule am Morgen?"
             correct: false
             info: Die Frage hat nichts mit dem Gesagten zu tun.
           - text: "Bist du sicher, dass du müde bist?"
             correct: false
             info: Das zweifelt an, was Mira sagt. So fragt man nicht, um zu verstehen.
-          - text: "Magst du erzählen, was sich geändert hat?"
-            correct: true
-            info: Sie knüpft an und überlässt Mira, wie viel sie sagt.
         explanation: Eine gezielte Nachfrage greift genau das auf, was noch unklar ist.
       - type: multiple-choice
         id: az-zeichen

@@ -17,12 +17,12 @@ blocks:
         id: gr-start
         text: "Im Klassenrat reden fünf Kinder gleichzeitig über den Ausflug. Nach zehn Minuten ist noch nichts entschieden. Was fehlt?"
         options:
-          - text: Alle sollten noch lauter reden, damit man sie hört.
-            correct: false
-            info: Lauter werden hilft niemandem. Wenn alle laut sind, versteht man noch weniger.
           - text: Eine Regel, wer wann spricht und dass alle zuhören.
             correct: true
             info: Wenn nur einer spricht und die anderen zuhören, kann man aufeinander antworten.
+          - text: Alle sollten noch lauter reden, damit man sie hört.
+            correct: false
+            info: Lauter werden hilft niemandem. Wenn alle laut sind, versteht man noch weniger.
           - text: Ein Thema mit weniger Möglichkeiten zum Streiten.
             correct: false
             info: Das Thema ist nicht das Problem. Auch ein einfaches Thema geht so unter.
@@ -100,12 +100,12 @@ blocks:
           - text: "Ich war gestern beim Zahnarzt, der hatte auch Comics."
             correct: false
             info: Das greift ein Wort auf, führt aber vom Vorschlag weg.
-          - text: "Die Bücherei ist doch immer offen, ich finde das gut."
-            correct: false
-            info: Der Satz lobt nur und antwortet nicht auf Sinas Grund.
           - text: "Neue Comics locken. Aber wann haben wir dafür Zeit?"
             correct: true
             info: Er nimmt Sinas Grund auf und bringt eine neue Frage zum Thema.
+          - text: "Die Bücherei ist doch immer offen, ich finde das gut."
+            correct: false
+            info: Der Satz lobt nur und antwortet nicht auf Sinas Grund.
         explanation: Anknüpfen heißt, den Gedanken des anderen aufzunehmen und weiterzuführen.
       - type: open-task
         id: gr-umschreiben

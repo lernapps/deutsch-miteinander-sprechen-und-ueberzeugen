@@ -116,15 +116,15 @@ blocks:
         id: sa-wort
         text: "„Ich bin für einen Klassengarten. Man lernt dabei etwas über Pflanzen. … übernimmt jeder einmal das Gießen.“ Welches Wort passt?"
         options:
+          - text: Außerdem
+            correct: true
+            info: "„Außerdem“ fügt einen weiteren Grund hinzu."
           - text: Deshalb
             correct: false
             info: "„Deshalb“ nennt eine Folge. Das Gießen folgt aber nicht aus dem Lernen."
           - text: Trotzdem
             correct: false
             info: "„Trotzdem“ stellt etwas dagegen. Der zweite Satz spricht aber auch für den Garten."
-          - text: Außerdem
-            correct: true
-            info: "„Außerdem“ fügt einen weiteren Grund hinzu."
         explanation: Verbindungswörter zeigen, wie zwei Sätze zusammenhängen.
       - type: vue-component
         id: sa-stecken

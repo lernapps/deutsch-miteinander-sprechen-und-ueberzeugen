@@ -14,12 +14,12 @@ blocks:
         id: ms-start
         text: "Die Lehrerin sagt: „Der Ausflug ins Museum ist am Freitag, Treffpunkt um acht Uhr am Bahnhof.“ Welche Notiz reicht?"
         options:
-          - text: "Der Ausflug ins Museum ist am Freitag, Treffpunkt um acht Uhr am Bahnhof."
-            correct: false
-            info: Das ist der ganze Satz. Wer so schreibt, verpasst den nächsten.
           - text: "Fr, 8 Uhr, Bahnhof → Museum"
             correct: true
             info: Wann, wo und wohin stehen da, in wenigen Zeichen.
+          - text: "Der Ausflug ins Museum ist am Freitag, Treffpunkt um acht Uhr am Bahnhof."
+            correct: false
+            info: Das ist der ganze Satz. Wer so schreibt, verpasst den nächsten.
           - text: "Museum, bald, früh"
             correct: false
             info: "„bald“ und „früh“ sagen nicht, wann. Die Notiz hilft dir nicht."
@@ -97,12 +97,12 @@ blocks:
         id: ms-kurz
         text: "Die Lehrerin sagt: „Am Ende des Monats müssen alle das Buch gelesen und eine Frage dazu mitgebracht haben.“ Welche Notiz ist die beste?"
         options:
-          - text: "Monatsende: Buch lesen + 1 Frage"
-            correct: true
-            info: Wann, was und wie viele Fragen stehen da.
           - text: "Buch, lesen, dann reden"
             correct: false
             info: Der Termin und die Frage fehlen.
+          - text: "Monatsende: Buch lesen + 1 Frage"
+            correct: true
+            info: Wann, was und wie viele Fragen stehen da.
           - text: "Am Ende des Monats müssen alle das Buch gelesen haben"
             correct: false
             info: Das ist fast der ganze Satz, und die Frage fehlt trotzdem.

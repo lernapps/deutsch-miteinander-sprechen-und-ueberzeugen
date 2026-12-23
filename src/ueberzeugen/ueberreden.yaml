@@ -17,12 +17,12 @@ blocks:
         id: ue-start
         text: "Jana möchte länger aufbleiben. Welcher Satz bringt die Eltern am ehesten zum Nachdenken?"
         options:
-          - text: "Wenn ich nicht darf, rede ich heute nicht mehr mit euch."
-            correct: false
-            info: Das ist Druck. Die Eltern erfahren nicht, warum das gut wäre.
           - text: "Am Samstag kann ich ausschlafen, weil keine Schule ist."
             correct: true
             info: Die Eltern können prüfen, ob das stimmt und reicht.
+          - text: "Wenn ich nicht darf, rede ich heute nicht mehr mit euch."
+            correct: false
+            info: Das ist Druck. Die Eltern erfahren nicht, warum das gut wäre.
           - text: "Ihr seid doch die nettesten Eltern der ganzen Straße."
             correct: false
             info: Das schmeichelt. Am Schlaf ändert es nichts.
