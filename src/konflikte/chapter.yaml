@@ -2,3 +2,9 @@
 title: Streit klären
 summary: Ich-Botschaften, Anliegen beider Seiten und Schritte zu einer Lösung, die beide mittragen.
 pages: [loesen]
+selfAssessment:
+  pages:
+    - exercises:
+        - /konflikte/loesen/#kf-ich
+        - /konflikte/loesen/#kf-weiter
+        - /konflikte/loesen/#kf-start

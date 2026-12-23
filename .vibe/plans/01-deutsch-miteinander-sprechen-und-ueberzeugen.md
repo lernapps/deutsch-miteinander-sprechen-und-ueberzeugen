@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: code
+phase: commit
 prePushFailures: 0
 failedChecks: { checks-pass: 3 }
 ---
@@ -53,6 +53,13 @@ Kommunikationsmodell (E19), Schreibziel und Schreibplan als eigene Bausteine (E1
 Quellen: Lernlandkarte Deutsch und `.vibe/research-deutsch.md` in lernapps/apps (Zeilen zu den 7 Bausteinen
 gelesen; KMK-Standards und Lehrpläne nicht im Original geprüft). Weitere Belege je Seite beim Bauen öffnen. Texte,
 Szenen und Streitfragen sind eigene, erfundene (CC BY 4.0).
+
+Prüfungen (Commit): Kind- und Fachprüfer (vor und nach der Fable-Prüfung), dazu ein Fable-Prüfer. Behoben: u. a.
+Szenen ohne vorherigen Satz, mehrdeutige Lösungen, nicht erklärte Inhalte in Kapitel 5 und „Deine Stellungnahme“,
+Hörtext-Übung ohne Hörtext lösbar, triviale Distraktoren, Wortlaut und Rechtschreibung. Offen: Störer in der Waage
+und zwei Argumente beim Stecken (beides Erweiterungen von K-10); Reihenfolge-Aufgaben sind bei 360 px schmal und die
+Laufzeit mischt die Optionen je Frage fest und zeigt bei Komponenten nur eine Lösung (Vorlage, gemeldet an den
+Orchestrator). Ungeprüft: Lehrpläne im Original, echte Kinder, Screenreader.
 
 ## Explore
 
@@ -197,10 +204,10 @@ page, which a link. -->
 <!-- tasks: pages (4 added): the other pages or screens, after the pattern -->
 - [x] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [x] Run `npx --no -- lernapps check` until it passes.
-- [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
+- [x] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
-- [ ] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
-- [ ] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
+- [x] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
+- [x] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
 
 ## Commit
 
@@ -212,9 +219,9 @@ page, which a link. -->
 
 ### Tasks
 
-- [ ] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
+- [x] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
       decisions" why the app has none. Commit.
-- [ ] Load skill `lernapps-github`. Set up the repository and Pages as it says.
+- [x] Load skill `lernapps-github`. Set up the repository and Pages as it says.
 - [ ] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
 - [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
       whether it may go online. Stop and wait for the yes.

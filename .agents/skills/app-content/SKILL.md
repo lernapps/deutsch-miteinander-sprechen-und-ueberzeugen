@@ -60,7 +60,8 @@ Scenes, texts and questions are invented for this app (CC BY 4.0). No real perso
 
 1. Folder `src/<chapter>/` with `chapter.yaml` and pages; add it to `chapters` in `src/app.yaml`.
 2. Data in `src/data/`; reuse the components above.
-3. `npx vp build`, `npx vp check --fix`, `npx --no -- lernapps check`.
+3. 1 bis 3 ihrer Übungen in `selfAssessment` der `chapter.yaml` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt.
+4. `npx vp build`, `npx vp check --fix`, `npx --no -- lernapps check`.
 
 ## Rules learned from mistakes
 

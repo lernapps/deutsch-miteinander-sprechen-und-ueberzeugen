@@ -2,3 +2,11 @@
 title: Zuhören und mitschreiben
 summary: Aktiv zuhören heißt nachfragen und wiedergeben. Mitschreiben heißt, das Wichtigste in Stichwörtern festhalten.
 pages: [aktiv, mitschreiben]
+selfAssessment:
+  pages:
+    - exercises:
+        - /zuhoeren/aktiv/#az-szene
+        - /zuhoeren/aktiv/#az-wiedergabe
+    - exercises:
+        - /zuhoeren/mitschreiben/#ms-start
+        - /zuhoeren/mitschreiben/#ms-kurz

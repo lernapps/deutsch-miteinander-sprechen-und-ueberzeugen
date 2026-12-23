@@ -2,3 +2,9 @@
 title: Überzeugen
 summary: Wer überzeugt, nennt Gründe. Wer überredet, drängt, schmeichelt oder verspricht.
 pages: [ueberreden]
+selfAssessment:
+  pages:
+    - exercises:
+        - /ueberzeugen/ueberreden/#ue-art
+        - /ueberzeugen/ueberreden/#ue-sortieren
+        - /ueberzeugen/ueberreden/#ue-stecken
