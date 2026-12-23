@@ -63,7 +63,7 @@ Fünf Arten der Überredung:
 - Behauptung ohne Grund | Das ist einfach das Beste.
 
 Die **Waage** hilft beim Entscheiden. Links liegen die Gründe dafür (**Pro**), rechts die Gründe dagegen
-(**Contra**). „Ein Garten macht Arbeit“ ist zum Beispiel Contra. Wo mehr liegt, dahin neigt sie sich. Zählen allein reicht aber nicht: Ein wichtiger Grund kann schwerer wiegen als zwei kleine.
+(**Contra**). „Ein Garten macht Arbeit“ ist zum Beispiel Contra. Wo mehr liegt, dahin neigt sie sich. Zählen allein reicht aber nicht: Ein wichtiger Grund kann schwerer wiegen als zwei kleine. In der Übung zählt jeder Grund gleich.
 
 **Merke: Merke**
 
@@ -132,7 +132,7 @@ sein.
 
 - Aufgabe: Welche Art der Überredung ist das?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: „Weil ich dir sonst nie wieder helfe, leihst du mir das Buch.“ – Drohung; „So gut wie du erklärt das sonst niemand, also mach meine Aufgabe.“ – Schmeichelei; „Ich räume auch eine Woche lang dein Fach auf.“ – Versprechen; „Die anderen in der Straße dürfen das längst.“ – Alle machen das; „Das muss so sein, das sieht man doch.“ – Behauptung ohne Grund
+- Lösung: „Du leihst mir das Buch, weil ich dir sonst nie wieder helfe.“ – Drohung; „So gut wie du erklärt das sonst niemand, also mach meine Aufgabe.“ – Schmeichelei; „Ich räume auch eine Woche lang dein Fach auf.“ – Versprechen; „Die anderen in der Straße dürfen das längst.“ – Alle machen das; „Das muss so sein, das sieht man doch.“ – Behauptung ohne Grund
 - Erklärung: Auch ein Satz mit „weil“ kann eine Drohung sein. Frag, ob er zur Sache etwas sagt.
 - Link: [../?via=tutor#ue-art](../?via=tutor#ue-art)
 

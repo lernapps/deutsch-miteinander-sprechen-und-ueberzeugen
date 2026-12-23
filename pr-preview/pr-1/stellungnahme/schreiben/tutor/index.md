@@ -49,7 +49,7 @@ Interaktiv: Checkliste: Steht meine Meinung klar am Anfang? Hat jedes Argument e
 
 ### Sprache für die Leser
 
-An eine Freundin schreibst du: „Voll blöd!“ An die Schulleitung: „Ich halte das für ein Problem.“ Frag dich: Würde ich das so laut zur Schulleiterin sagen?
+An eine Freundin schreibst du: „Voll blöd!“ An die Schulleitung: „Ich halte das für ein Problem.“ Frag dich: Würde ich das so zur Schulleiterin sagen?
 
 ### Übungen
 
@@ -63,7 +63,7 @@ Jon schreibt an die Schulleitung: „Ey, Fahrradständer sind voll wichtig. Weil
 
 - Aufgabe `sn-pruefen` (unten)
 
-Lea schreibt an ihren Klassenlehrer: „Sollen wir eine Pflanzecke bekommen? Pflanzen machen den Raum gemütlich. Als meine Tante welche aufstellte, saß ich gern bei ihr. Man lernt auch, sich zu kümmern. Ich bin dafür. Ich wünsche mir eine Ecke am Fenster.“
+Lea schreibt an ihren Klassenlehrer: „Sollen wir eine Pflanzecke bekommen? Pflanzen machen den Raum gemütlich. Als meine Tante welche aufstellte, saß ich gern bei ihr. Man lernt, sich zu kümmern. Ich bin dafür. Ich wünsche mir eine Ecke am Fenster.“
 
 - Aufgabe `sn-ganz` (unten)
 
@@ -120,7 +120,7 @@ Lea schreibt an ihren Klassenlehrer: „Sollen wir eine Pflanzecke bekommen? Pfl
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Die Meinung nach vorn stellen. – Sie steht erst fast am Ende.
-  - ✓ Beim zweiten Argument ein Beispiel ergänzen. – „Man lernt auch, sich zu kümmern“ hat keines.
+  - ✓ Beim zweiten Argument ein Beispiel ergänzen. – „Man lernt, sich zu kümmern“ hat keines.
   - ✓ Die Argumente mit Wörtern wie „außerdem“ verbinden. – Die Sätze stehen ohne Verbindung nebeneinander.
   - ✗ Einen Wunsch an den Schluss setzen. – Der Wunsch steht schon da.
   - ✗ Höflicher schreiben. – Die Sprache passt zum Klassenlehrer.
