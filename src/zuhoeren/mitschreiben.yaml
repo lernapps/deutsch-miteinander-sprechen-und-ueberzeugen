@@ -65,7 +65,7 @@ blocks:
           texte:
             zeigen: Text zeigen
             verbergen: Text verbergen
-            verborgen: Der Text ist verborgen. Schreib jetzt mit, was du noch weißt.
+            verborgen: Der Text ist verborgen. Ergänze jetzt deine Notizen.
         nojs: |
           Guten Morgen! Am Dienstag macht unsere Klasse einen Ausflug in den Tierpark. Wir treffen uns um Viertel vor neun am Haupteingang der Schule. Der Bus fährt genau um neun. Bringt eine Trinkflasche und feste Schuhe mit. Geld für Eis ist nicht nötig, das Eis gibt es von der Klassenkasse. Wir sind um halb drei zurück, weil die Führung bei den Wölfen erst mittags beginnt.
       - type: open-task

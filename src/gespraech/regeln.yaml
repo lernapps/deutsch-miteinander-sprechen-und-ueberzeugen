@@ -127,7 +127,7 @@ blocks:
             kind: form
         solution: |
           Jon: „Ich schlage Völkerball vor, weil viele mitspielen können.“
-          Aylin: „Viele mitspielen finde ich gut. Mir tun aber die harten Bälle weh. Geht auch ein weicher?“
+          Aylin: „Dass viele mitspielen können, finde ich gut. Mir tun aber die harten Bälle weh. Geht auch ein weicher?“
           Jon: „Gut, wir nehmen den weichen Ball. Spielst du mit?“
           Aylin: „Ja, so machen wir es.“
       - type: text

@@ -1,7 +1,7 @@
 # Texte der Gesprächsszene. Ein Datensatz.
 - regelFrage: Welche Regel wird verletzt?
   satzFrage: Welcher Satz kommt jetzt am besten?
-  grundFrage: Warum hilft er?
+  grundFrage: Warum hilft er vor allem?
   gewaehlt: gewählt
   unbeantwortet: Wähle alles aus. Dann kannst du prüfen.
   falschZeile: "Diese Sprechblase ist es nicht. {hinweis}"

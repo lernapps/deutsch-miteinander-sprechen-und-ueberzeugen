@@ -44,7 +44,7 @@ blocks:
     title: Sprache für die Leser
     blocks:
       - type: text
-        text: "An eine Freundin schreibst du: „Voll blöd!“ An die Schulleitung: „Ich halte das für ein Problem.“ Frag dich: Würde ich das so laut zur Schulleiterin sagen?"
+        text: "An eine Freundin schreibst du: „Voll blöd!“ An die Schulleitung: „Ich halte das für ein Problem.“ Frag dich: Würde ich das so zur Schulleiterin sagen?"
   - type: section
     id: uebung
     title: Übungen
@@ -108,7 +108,7 @@ blocks:
             info: Er gibt nur eine Begründung. Ein Beispiel fehlt.
         explanation: Prüf Frage für Frage. Eine Stellungnahme ist erst fertig, wenn jede erfüllt ist.
       - type: text
-        text: "Lea schreibt an ihren Klassenlehrer: „Sollen wir eine Pflanzecke bekommen? Pflanzen machen den Raum gemütlich. Als meine Tante welche aufstellte, saß ich gern bei ihr. Man lernt auch, sich zu kümmern. Ich bin dafür. Ich wünsche mir eine Ecke am Fenster.“"
+        text: "Lea schreibt an ihren Klassenlehrer: „Sollen wir eine Pflanzecke bekommen? Pflanzen machen den Raum gemütlich. Als meine Tante welche aufstellte, saß ich gern bei ihr. Man lernt, sich zu kümmern. Ich bin dafür. Ich wünsche mir eine Ecke am Fenster.“"
       - type: multiple-choice
         id: sn-ganz
         text: "Was soll Lea verbessern?"
@@ -118,7 +118,7 @@ blocks:
             info: "Sie steht erst fast am Ende."
           - text: "Beim zweiten Argument ein Beispiel ergänzen."
             correct: true
-            info: "„Man lernt auch, sich zu kümmern“ hat keines."
+            info: "„Man lernt, sich zu kümmern“ hat keines."
           - text: "Die Argumente mit Wörtern wie „außerdem“ verbinden."
             correct: true
             info: "Die Sätze stehen ohne Verbindung nebeneinander."

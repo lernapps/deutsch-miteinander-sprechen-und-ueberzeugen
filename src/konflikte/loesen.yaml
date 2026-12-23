@@ -34,6 +34,8 @@ blocks:
       - type: definition
         term: Ich-Botschaft
         explanation: "Ein Satz, der sagt, was bei mir los ist: was ich fühle oder brauche und warum."
+      - type: text
+        text: "Auch „Ich bin sauer, weil du immer so geizig bist“ ist eine Du-Botschaft: Das „weil“ urteilt über den anderen, statt zu sagen, was passiert und was du brauchst."
       - type: definition
         term: Anliegen
         explanation: Das, was jemand braucht oder möchte, auch wenn er oder sie es nicht gleich sagt.
@@ -82,7 +84,7 @@ blocks:
               answer: { "zeile": 1 }
       - type: matching
         id: kf-anliegen
-        text: "Die Pause war kurz: Vorher hatten alle zwei Stunden Mathe, und morgen ist ein Test. Was steckt hinter den Sätzen?"
+        text: "Streit in der kurzen Pause: Vorher hatten alle zwei Stunden Mathe, und morgen ist ein Test. Was steckt hinter den Sätzen?"
         pairs:
           - left: "„Immer dieses Geschrei!“"
             right: Ich will in Ruhe noch einmal lernen.

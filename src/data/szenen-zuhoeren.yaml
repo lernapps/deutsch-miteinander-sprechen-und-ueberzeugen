@@ -1,6 +1,6 @@
 # Gespräche: Wo zeigt sich Zuhören? Für diese App geschrieben (CC BY 4.0). Vier Zeilen je Szene.
 - id: ferien
-  frage: "Welche Sprechblase zeigt, dass jemand zugehört hat?"
+  frage: "Welche Sprechblase zeigt aktives Zuhören?"
   zeile: 3
   hinweis: Zuhören zeigt sich daran, dass jemand den Inhalt aufnimmt und nachfragt oder wiedergibt.
   zeilen:
@@ -9,16 +9,16 @@
     - { wer: Mira, text: "Du hast ein Baumhaus gebaut? Wie hoch ist die Leiter?" }
     - { wer: Jon, text: "Gleich klingelt es." }
 - id: rad
-  frage: "Welche Sprechblase zeigt, dass jemand zugehört hat?"
+  frage: "Welche Sprechblase zeigt aktives Zuhören?"
   zeile: 3
-  hinweis: Nimmt die Sprechblase auf, was Tim gesagt hat?
+  hinweis: Wer gibt wieder oder fragt nach?
   zeilen:
     - { wer: Tim, text: "Mein Rad hat einen Platten, ich komme später." }
     - { wer: Paul, text: "Räder sind nervig." }
     - { wer: Ida, text: "Du meinst also, du kommst später, weil dein Rad einen Platten hat?" }
     - { wer: Sina, text: "Ein Platten? Mein Rad hatte auch mal einen, das war auf dem Weg zum Schwimmen." }
 - id: hamster
-  frage: "Welche Sprechblase zeigt, dass jemand zugehört hat?"
+  frage: "Welche Sprechblase zeigt aktives Zuhören?"
   zeile: 4
   hinweis: Passt die Antwort zu dem, was erzählt wurde?
   zeilen:
@@ -30,7 +30,7 @@
     - { wer: Gesa, text: "Hast du schon gelernt?" }
     - { wer: Mats, text: "Er frisst nichts mehr, und du hast Angst um ihn. Warst du schon beim Tierarzt?" }
 - id: vortrag
-  frage: "Welche Sprechblase zeigt, dass jemand zugehört hat?"
+  frage: "Welche Sprechblase zeigt aktives Zuhören?"
   zeile: 2
   hinweis: Fragt die Sprechblase etwas, das aus dem Gesagten folgt?
   zeilen:
