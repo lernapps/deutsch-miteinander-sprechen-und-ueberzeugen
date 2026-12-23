@@ -83,15 +83,15 @@ blocks:
         explanation: Jede Notiz beantwortet genau eine W-Frage. Fehlt eine, weißt du beim Nachlesen nicht alles.
       - type: single-choice
         id: ms-luecke
-        text: "Jon hat notiert: „Di, Tierpark, Flasche, Schuhe, halb drei zurück.“ Welche wichtige Frage beantworten seine Notizen nicht?"
+        text: "Jon hat notiert: „Di, Tierpark, Flasche, Schuhe, halb drei zurück.“ Welche wichtige Angabe aus dem Text fehlt in seinen Notizen?"
         options:
-          - text: "Wie lange dauert die Führung?"
+          - text: Wie lange die Führung dauert
             correct: false
             info: Das wurde im Text gar nicht gesagt.
-          - text: "Was soll man mitbringen?"
+          - text: Was man mitbringen soll
             correct: false
             info: "Flasche und Schuhe stehen da."
-          - text: "Wann und wo ist der Treffpunkt?"
+          - text: Wann und wo man sich trifft
             correct: true
             info: "Ohne Uhrzeit und Ort verpasst Jon den Bus."
         explanation: Prüfe deine Notizen mit den W-Fragen, bevor du sie weglegst.
@@ -109,12 +109,24 @@ blocks:
             correct: false
             info: Das ist fast der ganze Satz, und die Frage fehlt trotzdem.
         explanation: Stichwörter, Zeichen wie + und der Termin reichen.
+      - type: text
+        text: Noch ein Text zum Mitschreiben. Lies ihn, verbirg ihn und schreib dann.
+      - type: vue-component
+        id: ms-text2
+        component: Hoertext
+        props:
+          zeilen:
+            - "Das Sportfest ist am 12. Juni auf der Wiese hinter der Halle."
+            - "Jede Klasse bringt zwei Seile mit. Bei Regen findet es in der Halle statt."
+          texte:
+            zeigen: Text zeigen
+            verbergen: Text verbergen
+            verborgen: Der Text ist verborgen. Schreib jetzt mit, was du noch weißt.
+        nojs: |
+          Das Sportfest ist am 12. Juni auf der Wiese hinter der Halle. Jede Klasse bringt zwei Seile mit. Bei Regen findet es in der Halle statt.
       - type: open-task
         id: ms-eigene
-        task: |
-          Bitte jemanden, dir diesen Text vorzulesen, oder lies ihn einmal und verbirg ihn mit der Hand: „Das Sportfest ist am 12. Juni
-          auf der Wiese hinter der Halle. Jede Klasse bringt zwei Seile mit. Bei Regen findet es in der Halle statt.“ Schreib mit
-          Stichwörtern mit.
+        task: Schreib den Text über das Sportfest in Stichwörtern mit.
         points:
           - text: Ich habe notiert, wann und wo das Fest ist und was man mitbringen soll.
             source: /zuhoeren/mitschreiben/#regel

@@ -399,7 +399,7 @@
       argumentId: hund-contra1
       gewicht: 1
     - id: hund-contra1-e
-      text: Letzten Dienstag war bis sechs Uhr abends niemand zu Hause.
+      text: Als wir den Nachbarshund hüteten und spät heimkamen, hatte er lange an der Tür gejault.
       typ: beispiel
       seite: contra
       argumentId: hund-contra1
@@ -483,7 +483,7 @@
       argumentId: hochbeet-contra2
       gewicht: 1
     - id: hochbeet-contra2-e
-      text: Im Gartenmarkt standen zwei kleine Säcke Erde für 15 Euro im Regal.
+      text: Nachdem Papa letztes Jahr Holz und Erde gekauft hatte, war unser Kinogeld weg.
       typ: beispiel
       seite: contra
       argumentId: hochbeet-contra2

@@ -74,6 +74,8 @@ export interface Texte {
   falschWaage: string;
   falschPruefen: string;
   falschSortieren: string;
+  /** sortieren ohne Beispiele: Grund oder Druck. */
+  falschSortierenDruck: string;
   drohung: string;
   schmeichelei: string;
   versprechen: string;
@@ -344,6 +346,10 @@ export function reason(task: Task, answer: Answer | undefined, props: Props, _la
   if (task.modus === "sortieren") {
     const b = task.karten.find((x) => answer[x.id] !== kategorie(x.typ));
     if (b === undefined) return undefined;
+    // Grund oder Druck: Die Meldung nennt die Art nicht, sie verriete die Lösung
+    if (task.typen?.includes("stoerer") === true && !task.typen.includes("beispiel")) {
+      return fuellen(t.falschSortierenDruck, { text: b.text });
+    }
     const meldung = fuellen(t.falschSortieren, { text: b.text });
     return b.typ === "stoerer" ? `${meldung} ${fuellen(t.falschStoerer, { art: artText(t, b.art) })}` : meldung;
   }

@@ -25,7 +25,7 @@ blocks:
             info: Das ist ein Vorwurf. Wer angegriffen wird, verteidigt sich.
           - text: "Jeder weiß, dass du unzuverlässig bist."
             correct: false
-            info: "„Jeder weiß“ macht Ben schlecht und den Streit größer."
+            info: "„Jeder weiß“ greift Ben noch stärker an."
         explanation: Wer sagt, was bei ihm los ist, greift nicht an.
   - type: section
     id: ich

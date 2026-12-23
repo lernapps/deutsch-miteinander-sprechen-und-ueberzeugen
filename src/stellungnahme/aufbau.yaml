@@ -33,7 +33,7 @@ blocks:
               - { nr: 3, name: Schreiben, frage: "Wie sage ich meinen Plan in Sätzen?" }
               - { nr: 4, name: Überarbeiten, frage: "Erfüllt mein Text jede Frage der Checkliste?" }
           station: 2
-          planHinweis: "Dein Plan: der Argumentationsbaukasten weiter unten"
+          planHinweis: "Dein Plan: Argumente sammeln und Beispiele suchen"
         nojs: |
           Auftrag: Die Klasse darf wünschen, was auf den Schulhof kommt. Adressat: die Schulleitung.
           Stationen: 1 Ziel und Adressat, 2 Plan, 3 Schreiben, 4 Überarbeiten.

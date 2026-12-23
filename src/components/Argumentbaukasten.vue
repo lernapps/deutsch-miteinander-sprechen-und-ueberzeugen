@@ -82,6 +82,7 @@ const props = defineProps<{
     falschWaage: string;
     falschPruefen: string;
     falschSortieren: string;
+    falschSortierenDruck: string;
     drohung: string;
     schmeichelei: string;
     versprechen: string;
@@ -146,6 +147,18 @@ const winkel = computed(() => Math.max(-9, Math.min(9, (summe("contra") - summe(
     <p>{{ titel }}</p>
 
     <div v-if="task.modus === 'stecken'" class="bau">
+      <div role="group" :aria-label="t.argument">
+        <p class="kopf">{{ t.argument }}</p>
+        <ul>
+          <li v-for="s in SLOTS" :key="s">
+            <button type="button" class="slot" :class="{ belegt: wahl[s] !== undefined }" @click="slotTippen(s)">
+              <strong>{{ slotName(t, s) }}</strong>
+              <span class="leise">{{ slotFrage(t, s) }}</span>
+              <span>{{ textVon(wahl[s]) ?? t.leer }}</span>
+            </button>
+          </li>
+        </ul>
+      </div>
       <div role="group" :aria-label="t.vorrat">
         <p class="kopf">{{ t.vorrat }}</p>
         <ul>
@@ -158,18 +171,12 @@ const winkel = computed(() => Math.max(-9, Math.min(9, (summe("contra") - summe(
             >
               <span v-if="gewaehlt === b.id" aria-hidden="true">➜ </span>{{ b.text }}
             </button>
-          </li>
-        </ul>
-      </div>
-      <div role="group" :aria-label="t.argument">
-        <p class="kopf">{{ t.argument }}</p>
-        <ul>
-          <li v-for="s in SLOTS" :key="s">
-            <button type="button" class="slot" :class="{ belegt: wahl[s] !== undefined }" @click="slotTippen(s)">
-              <strong>{{ slotName(t, s) }}</strong>
-              <span class="leise">{{ slotFrage(t, s) }}</span>
-              <span>{{ textVon(wahl[s]) ?? t.leer }}</span>
-            </button>
+            <!-- die Plätze gleich unter der Karte: am Handy muss man nicht hochscrollen -->
+            <span v-if="gewaehlt === b.id" class="knoepfe direkt">
+              <button v-for="s in SLOTS" :key="s" type="button" class="wahl" @click="slotTippen(s)">
+                {{ slotName(t, s) }}
+              </button>
+            </span>
           </li>
         </ul>
       </div>
@@ -263,13 +270,6 @@ const winkel = computed(() => Math.max(-9, Math.min(9, (summe("contra") - summe(
   }
 }
 
-/* schmal: die Felder stehen über den Bausteinen, damit man sie nach dem Antippen sieht */
-@media (max-width: 29.99rem) {
-  .bau > :last-child {
-    order: -1;
-  }
-}
-
 .kopf {
   font-weight: 700;
   margin: 0 0 0.4rem;
@@ -333,6 +333,10 @@ const winkel = computed(() => Math.max(-9, Math.min(9, (summe("contra") - summe(
   display: flex;
   flex-wrap: wrap;
   gap: 0.5rem;
+}
+
+.direkt {
+  margin-top: 0.4rem;
 }
 
 .balken {

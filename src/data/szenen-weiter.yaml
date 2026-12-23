@@ -1,7 +1,7 @@
 # Konfliktszenen: welcher nächste Satz hilft, und warum. Für diese App geschrieben (CC BY 4.0). Der erste Satz und der
 # erste Grund sind jeweils richtig; die Komponente mischt sie.
 - id: beet
-  frage: "Im Schulgarten: Ida will Erdbeeren, Tim will Kürbis in dasselbe Beet."
+  frage: "Schulgarten: Ida will Erdbeeren, Tim will Kürbis. Was sagt Tim jetzt am besten?"
   hinweis: "Frag: Hilft dieser Satz, das Problem zu lösen, oder macht er den Streit größer?"
   zeilen:
     - { wer: Ida, text: "Das Beet ist für Erdbeeren!" }
@@ -10,14 +10,14 @@
     - { wer: Ida, text: "Ich will etwas, das wir in der Pause essen können." }
   saetze:
     - "Ich will vor allem im Herbst etwas Großes ernten. Geht eine Hälfte für Erdbeeren und eine für Kürbis?"
-    - "Du verstehst einfach nichts von Gärten."
-    - "Dann nimm halt das ganze Beet, mir ist es egal."
+    - "Ich verstehe, dass du etwas essen willst. Trotzdem nehmen wir Kürbis, der ist fürs Herbstfest besser."
+    - "Frau Kern soll entscheiden, was ins Beet kommt. Dann ist es für alle gerecht."
   gruende:
     - "Er nennt das eigene Anliegen und sucht eine Lösung für beide."
-    - "Er beendet den Streit schnell, weil jemand nachgibt."
-    - "Er zeigt, wer von beiden besser Bescheid weiß."
+    - "Er hört erst zu und setzt dann den besseren Grund durch."
+    - "Er holt Hilfe, damit niemand nachgeben muss."
 - id: tablet
-  frage: "Zu Hause: Zwei Geschwister wollen zur selben Zeit das Tablet."
+  frage: "Zwei Geschwister wollen das Tablet. Was sagt Sina jetzt am besten?"
   hinweis: "Frag: Lernt der andere aus dem Satz, was du brauchst?"
   zeilen:
     - { wer: Mats, text: "Ich habe das Tablet zuerst gehabt." }
@@ -26,14 +26,14 @@
     - { wer: Sina, text: "Ich will vor dem Essen noch mit Oma telefonieren." }
   saetze:
     - "Wann muss dein Referat fertig sein? Ich telefoniere um fünf, du kannst es bis dahin haben."
-    - "Immer musst du alles bestimmen."
-    - "Ich nehme es jetzt einfach, dann ist Ruhe."
+    - "Ich sehe, dein Referat ist wichtig. Dann telefoniere ich eben gar nicht mit Oma."
+    - "Wir teilen genau: Jeder bekommt das Tablet für zehn Minuten, ohne Ausnahme."
   gruende:
     - "Er fragt nach dem Anliegen und macht einen Vorschlag für beide."
-    - "Er sagt dem anderen endlich einmal die Wahrheit."
-    - "Er sorgt dafür, dass niemand mehr diskutieren muss."
+    - "Er ist freundlich, weil er dem anderen alles überlässt."
+    - "Er ist gerecht, weil beide gleich viel Zeit bekommen."
 - id: gruppe
-  frage: "Gruppenarbeit: Jon ärgert sich, weil Lea allein weitergemacht hat."
+  frage: "Gruppenarbeit: Lea hat allein weitergemacht. Was sagt Jon jetzt am besten?"
   hinweis: "Frag: Klärt der Satz, was passiert ist, oder verteilt er Schuld?"
   zeilen:
     - { wer: Jon, text: "Du hast das Plakat einfach ohne uns fertig gemacht." }
@@ -42,14 +42,14 @@
     - { wer: Lea, text: "Das wusste ich nicht. Ich hatte Angst, wir schaffen es nicht." }
   saetze:
     - "Dann lass uns jetzt aufteilen, wer welchen Teil noch ergänzt."
-    - "Trotzdem war das total unfair von dir."
-    - "Gut, dann mache ich beim nächsten Mal auch alles allein."
+    - "Schon gut. Lass einfach alles so, wie du es gemacht hast."
+    - "Na gut, aber beim nächsten Mal fragst du vorher, sonst mache ich nicht mehr mit."
   gruende:
     - "Er greift das neue Wissen auf und macht den nächsten Schritt gemeinsam."
-    - "Er zeigt Lea, dass sie falsch gehandelt hat."
-    - "Er sorgt dafür, dass beide gleich viel falsch machen."
+    - "Er verzeiht sofort, dann ist der Streit erledigt."
+    - "Er stellt eine klare Regel auf, damit es nicht wieder passiert."
 - id: fussball
-  frage: "Pause: Zwei Klassen wollen auf das Feld."
+  frage: "Zwei Klassen wollen auf das Feld. Was sagt Emil jetzt am besten?"
   hinweis: "Frag: Haben am Ende beide Gruppen etwas davon?"
   zeilen:
     - { wer: Emil, text: "Wir waren zuerst da!" }
@@ -58,9 +58,9 @@
     - { wer: Aylin, text: "Und wir haben nur heute Zeit." }
   saetze:
     - "Wie wäre es: Heute spielt ihr, und wir üben morgen und am Freitag. Passt das?"
-    - "Ihr seid doch sowieso schlechter als wir."
-    - "Dann spielt eben niemand, und das Feld bleibt leer."
+    - "Lass uns knobeln. Wer gewinnt, bekommt heute das ganze Feld."
+    - "Dann spielt ihr eben, und wir üben gar nicht mehr für das Turnier."
   gruende:
     - "Er berücksichtigt beide Anliegen und fragt, ob die anderen zustimmen."
-    - "Er entscheidet, wer mehr Anspruch auf das Feld hat."
-    - "Er sorgt für Gleichheit, weil dann alle verlieren."
+    - "Er ist gerecht, weil beide Seiten die gleiche Chance haben."
+    - "Er ist großzügig, weil die anderen alles bekommen."

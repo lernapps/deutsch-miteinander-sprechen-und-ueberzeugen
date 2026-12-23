@@ -26,6 +26,7 @@
   frage: "Gespräch über das Sportfest: Wo wird eine Gesprächsregel verletzt?"
   zeile: 4
   regel: auslachen
+  auch: freundlich
   hinweis: Wie geht die Gruppe mit dem um, was Tim sagt?
   zeilen:
     - { wer: Lehrer Aziz, text: "Wer möchte beim Sackhüpfen mitmachen?" }
