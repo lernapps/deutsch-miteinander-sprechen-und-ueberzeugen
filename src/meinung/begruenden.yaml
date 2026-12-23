@@ -17,13 +17,13 @@ blocks:
         id: mb-warum
         text: "Leo sagt im Klassenrat: „Unsere Klasse braucht ein Aquarium.“ Ben fragt: „Warum?“ Was antwortet Leo, wenn er Ben überzeugen will?"
         options:
-          - text: Weil ich das unbedingt möchte.
+          - text: Weil ein Aquarium einfach in ein Klassenzimmer gehört.
             correct: false
-            info: Das sagt nur noch einmal, was Leo will. Ein Grund fehlt.
+            info: Das behauptet nur noch einmal, dass es hingehört. Ein Grund fehlt.
           - text: Weil man Fische beobachten und dabei ruhig werden kann.
             correct: true
             info: Das sagt, was ein Aquarium bringt. Ben kann prüfen, ob das stimmt.
-          - text: Zum Beispiel hat mein Onkel eins.
+          - text: Weil mein Onkel auch eins hat.
             correct: false
             info: Das ist ein Fall, aber kein Grund. Ben weiß noch immer nicht, warum die Klasse eins braucht.
         explanation: "Auf „Warum?“ antwortet eine Begründung. Dazu passt später ein Beispiel."
@@ -102,10 +102,24 @@ blocks:
         examples:
           accepted:
             - seed: 1
-              answer: { "these": "these-pro", "begruendung": "sofa-pro2-b", "beispiel": "sofa-pro2-e" }
+              answer: { "these": "these-pro", "begruendung": "sofa-pro1-b", "beispiel": "sofa-pro1-e" }
           rejected:
             - seed: 1
-              answer: { "these": "these-pro", "begruendung": "sofa-pro2-e", "beispiel": "sofa-pro2-b" }
+              answer: { "these": "these-pro", "begruendung": "sofa-pro1-e", "beispiel": "sofa-pro1-b" }
+      - type: single-choice
+        id: mb-verbinden
+        text: "„Die Bücherei sollte länger offen sein. … viele erst nach dem Sport Zeit haben. … mein Bruder, der um vier noch Training hat.“ Welche Wörter passen?"
+        options:
+          - text: "Zum Beispiel / Weil"
+            correct: false
+            info: "Vor dem Grund steht „weil“, vor dem Fall „zum Beispiel“. Hier sind sie vertauscht."
+          - text: "Weil / Dagegen"
+            correct: false
+            info: "„Dagegen“ kündigt die Gegenseite an. Der Bruder spricht aber für die These."
+          - text: "Weil / Zum Beispiel"
+            correct: true
+            info: "„weil“ leitet die Begründung ein, „Zum Beispiel“ den Fall."
+        explanation: Der Nebensatz mit „weil“ sagt, warum. Danach folgt der Fall.
       - type: vue-component
         id: mb-pruefen
         component: Argumentbaukasten
@@ -120,20 +134,15 @@ blocks:
           rejected:
             - seed: 1
               answer: { "slot": "these" }
-      - type: single-choice
-        id: mb-verbinden
-        text: "„Die Bücherei sollte länger offen sein, … viele erst nach dem Sport Zeit haben. … mein Bruder, der um vier noch Training hat.“ Welche Wörter passen?"
-        options:
-          - text: "zum Beispiel / weil"
-            correct: false
-            info: "Vor dem Grund steht „weil“, vor dem Fall „zum Beispiel“. Hier sind sie vertauscht."
-          - text: "weil / dagegen"
-            correct: false
-            info: "„Dagegen“ kündigt die Gegenseite an. Der Bruder spricht aber für die These."
-          - text: "weil / Zum Beispiel"
-            correct: true
-            info: "„weil“ leitet die Begründung ein, „Zum Beispiel“ den Fall."
-        explanation: Der Nebensatz mit „weil“ sagt, warum. Danach folgt der Fall.
+      - type: open-task
+        id: mb-beispiel
+        task: "Jemand sagt: „Wir sollten im Schulgarten mehr Blumen säen, weil dann Bienen Futter finden.“ Schreib selbst ein Beispiel dazu."
+        points:
+          - text: Mein Beispiel erzählt einen Fall mit Ort oder Zeit, etwas, das man sehen kann.
+            source: /meinung/begruenden/#regel
+          - text: Mein Fall zeigt genau die Begründung, dass Bienen Futter finden.
+            source: /meinung/begruenden/#regel
+        solution: "Zum Beispiel: „Zum Beispiel saßen im Juni auf unserem Balkon den ganzen Nachmittag Bienen auf dem Lavendel.“"
       - type: open-task
         id: mb-eigene
         task: "Im Klassenrat: „Sollen wir die Hausaufgabenzeit auf den Vormittag legen?“ Sag deine Meinung laut oder schreib sie auf: These, Begründung, Beispiel."
@@ -147,8 +156,8 @@ blocks:
           - text: Ich habe die Teile mit Wörtern wie „weil“ oder „zum Beispiel“ verbunden.
             kind: form
         solution: |
-          Zum Beispiel: „Ich bin dagegen. Denn am Nachmittag habe ich Zeit, in Ruhe nachzudenken. Letzte Woche habe ich
-          eine Matheaufgabe erst beim zweiten Versuch nach dem Essen verstanden.“ Oder: „Ich bin dafür, weil zu Hause
+          Zum Beispiel: „Ich bin dagegen. Denn am Nachmittag habe ich Zeit, in Ruhe nachzudenken. Gestern habe ich
+          zum Beispiel eine halbe Stunde an einer Matheaufgabe geknobelt, bis ich sie verstanden hatte.“ Oder: „Ich bin dafür, weil zu Hause
           oft Lärm ist. Bei uns läuft zum Beispiel am Nachmittag immer die Waschmaschine.“
       - type: text
-        text: "Jetzt kannst du ein Argument bauen. Als Nächstes geht es um Sätze, die wie Gründe klingen und keine sind."
+        text: "Jetzt kannst du ein Argument bauen. Später lernst du Sätze kennen, die wie Gründe klingen und keine sind."

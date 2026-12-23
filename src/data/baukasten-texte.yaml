@@ -3,7 +3,7 @@
   aufgabeSteckenPro: "Frage: „{frage}“ Du bist dafür. Steck ein Argument. Tippe einen Baustein an, dann den Platz."
   aufgabeSteckenContra: "Frage: „{frage}“ Du bist dagegen. Steck ein Argument. Tippe einen Baustein an, dann den Platz."
   aufgabeWaage: "Frage: „{frage}“ Leg jeden Grund auf die Waage: Spricht er dafür (Pro) oder dagegen (Contra)?"
-  aufgabePruefen: "Ein Teil dieses Arguments passt nicht. Welcher?"
+  aufgabePruefen: "Tausche nur einen Teil aus, damit alles zusammenpasst. Welchen?"
   aufgabeSortieren: "Frage: „{frage}“ Was ist jeder Satz?"
   vorrat: Bausteine
   argument: Dein Argument
@@ -32,7 +32,7 @@
   falschSeite: "Platz {slot}: „{text}“ spricht für die andere Seite. Frag: Passt der Satz zu dem, was du meinst?"
   falschPaar: "Platz {slot}: „{text}“ erzählt von etwas anderem als deine Begründung. Frag: Zeigt der Fall, dass genau dieser Grund stimmt?"
   falschWaage: "Lies noch einmal: „{text}“ Frag: Macht dieser Grund Lust, dafür zu stimmen, oder dagegen?"
-  falschPruefen: "„{slot}“ passt: Dieser Teil beantwortet seine Frage. Prüf die anderen mit ihren Fragen: Was meine ich? Warum? Woran sieht man das?"
+  falschPruefen: "Prüf der Reihe nach: Ist die These eine Meinung? Passt die Begründung zu ihr und antwortet auf „Warum?“ Erst danach: Zeigt das Beispiel genau diese Begründung?"
   falschSortieren: "Schau dir „{text}“ noch einmal an. These: Was meine ich? Begründung: Warum? Beispiel: ein Fall, in dem man es sieht."
   drohung: Der Satz droht. Er sagt nicht, warum.
   schmeichelei: Der Satz schmeichelt. Er sagt nicht, warum.

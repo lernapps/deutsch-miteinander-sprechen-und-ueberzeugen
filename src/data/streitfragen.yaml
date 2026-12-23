@@ -2,8 +2,8 @@
 # pro und contra sind die beiden Thesen.
 - id: pflanze
   frage: Soll unsere Klasse eine Zimmerpflanze bekommen?
-  pro: Ja, unsere Klasse soll eine Zimmerpflanze bekommen.
-  contra: Nein, unsere Klasse soll keine Zimmerpflanze bekommen.
+  pro: Unsere Klasse soll eine Zimmerpflanze bekommen.
+  contra: Unsere Klasse soll keine Zimmerpflanze bekommen.
   bausteine:
     - id: pflanze-pro1-b
       text: Wer sich um eine Pflanze kümmert, lernt, Verantwortung zu übernehmen.
@@ -45,7 +45,7 @@
       argumentId: pflanze-contra2
       gewicht: 1
     - id: pflanze-contra2-e
-      text: Gestern fand Ida für ihr Plakat keinen Platz zum Trocknen.
+      text: Gestern fand Ida auf der vollen Fensterbank keinen Platz für ihren Farn.
       typ: beispiel
       seite: contra
       argumentId: pflanze-contra2
@@ -75,8 +75,8 @@
       art: behauptung-ohne-grund
 - id: klettern
   frage: Soll der Pausenhof ein Klettergerüst bekommen?
-  pro: Ja, der Pausenhof soll ein Klettergerüst bekommen.
-  contra: Nein, der Pausenhof soll kein Klettergerüst bekommen.
+  pro: Der Pausenhof soll ein Klettergerüst bekommen.
+  contra: Der Pausenhof soll kein Klettergerüst bekommen.
   bausteine:
     - id: klettern-pro1-b
       text: Wer sich in der Pause bewegt, kann danach besser stillsitzen.
@@ -85,7 +85,7 @@
       argumentId: klettern-pro1
       gewicht: 1
     - id: klettern-pro1-e
-      text: Am Wandertag waren nach dem Toben alle in der Lesestunde ruhig.
+      text: Gestern waren nach dem Toben in der Pause alle in der Lesestunde ruhig.
       typ: beispiel
       seite: pro
       argumentId: klettern-pro1
@@ -148,8 +148,8 @@
       art: behauptung-ohne-grund
 - id: trampolin
   frage: Soll das Lehrerzimmer ein Trampolin bekommen?
-  pro: Ja, das Lehrerzimmer braucht ein Trampolin.
-  contra: Nein, das Lehrerzimmer braucht kein Trampolin.
+  pro: Das Lehrerzimmer braucht ein Trampolin.
+  contra: Das Lehrerzimmer braucht kein Trampolin.
   bausteine:
     - id: trampolin-pro1-b
       text: Bewegung macht müde Köpfe wach.
@@ -163,7 +163,7 @@
       seite: pro
       argumentId: trampolin-pro1
     - id: trampolin-pro2-b
-      text: Lehrkräfte, die lachen, haben bessere Laune im Unterricht.
+      text: Beim Hüpfen muss man lachen, und das macht gute Laune für den Unterricht.
       typ: begruendung
       seite: pro
       argumentId: trampolin-pro2
@@ -180,7 +180,7 @@
       argumentId: trampolin-contra1
       gewicht: 1
     - id: trampolin-contra1-e
-      text: Zwischen Kopierer und Kaffeemaschine passt kaum ein Stuhl.
+      text: Gestern passte zwischen Kopierer und Kaffeemaschine nicht einmal ein Stuhl.
       typ: beispiel
       seite: contra
       argumentId: trampolin-contra1
@@ -220,9 +220,9 @@
       argumentId: keins
       art: behauptung-ohne-grund
 - id: zeltlager
-  frage: Soll unsere Klasse eine Fahrt ins Zeltlager bekommen?
-  pro: Ja, wir sollten ins Zeltlager fahren.
-  contra: Nein, wir sollten nicht ins Zeltlager fahren.
+  frage: Soll unsere Klasse ins Zeltlager fahren?
+  pro: Unsere Klasse sollte ins Zeltlager fahren.
+  contra: Unsere Klasse sollte nicht ins Zeltlager fahren.
   bausteine:
     - id: zeltlager-pro1-b
       text: Im Zeltlager lernt man sich außerhalb des Unterrichts kennen.
@@ -236,13 +236,13 @@
       seite: pro
       argumentId: zeltlager-pro1
     - id: zeltlager-pro2-b
-      text: Draußen kochen und Zelte aufbauen geht nur, wenn alle mithelfen.
+      text: Beim Kochen und beim Aufbauen der Zelte lernt man, zusammenzuarbeiten.
       typ: begruendung
       seite: pro
       argumentId: zeltlager-pro2
       gewicht: 1
     - id: zeltlager-pro2-e
-      text: Beim letzten Grillfest haben drei Kinder zusammen den Teig für alle geknetet.
+      text: Beim Projekttag stritten Ali und Pia erst, am Ende stand ihr Zelt, weil beide anpackten.
       typ: beispiel
       seite: pro
       argumentId: zeltlager-pro2
@@ -294,8 +294,8 @@
       art: behauptung-ohne-grund
 - id: sofa
   frage: Soll die Schülerbücherei ein Sofa bekommen?
-  pro: Ja, die Bücherei soll ein Sofa bekommen.
-  contra: Nein, die Bücherei soll kein Sofa bekommen.
+  pro: Die Bücherei soll ein Sofa bekommen.
+  contra: Die Bücherei soll kein Sofa bekommen.
   bausteine:
     - id: sofa-pro1-b
       text: Auf einem weichen Platz liest man länger.
@@ -326,7 +326,7 @@
       argumentId: sofa-contra1
       gewicht: 1
     - id: sofa-contra1-e
-      text: Die neuen Sachbücher liegen noch in Kisten, weil ein Regal fehlt.
+      text: Für ein neues Regal ist nur noch die Leseecke frei, in die auch das Sofa soll.
       typ: beispiel
       seite: contra
       argumentId: sofa-contra1
@@ -348,7 +348,7 @@
       argumentId: keins
       art: schmeichelei
     - id: sofa-s2
-      text: Dann bringe ich auch nie wieder ein Buch zu spät zurück.
+      text: Wenn Sie Ja sagen, bringe ich nie wieder ein Buch zu spät zurück.
       typ: stoerer
       seite: pro
       argumentId: keins
@@ -367,8 +367,8 @@
       art: behauptung-ohne-grund
 - id: hund
   frage: Soll die Familie einen Hund bekommen?
-  pro: Ja, wir sollten einen Hund bekommen.
-  contra: Nein, wir sollten keinen Hund bekommen.
+  pro: Wir sollten einen Hund bekommen.
+  contra: Wir sollten keinen Hund bekommen.
   bausteine:
     - id: hund-pro1-b
       text: Mit einem Hund ist man jeden Tag draußen.
@@ -377,7 +377,7 @@
       argumentId: hund-pro1
       gewicht: 1
     - id: hund-pro1-e
-      text: Die Nachbarn gehen seit ihrem Hund dreimal am Tag um den Park.
+      text: Seit die Nachbarn einen Hund haben, gehen sie dreimal am Tag um den Park.
       typ: beispiel
       seite: pro
       argumentId: hund-pro1
@@ -388,7 +388,7 @@
       argumentId: hund-pro2
       gewicht: 1
     - id: hund-pro2-e
-      text: Oma sagt, Papa habe als Kind jeden Morgen den Napf gefüllt.
+      text: Oma sagt, seit Papa als Kind jeden Morgen den Hund füttern musste, habe er nichts mehr vergessen.
       typ: beispiel
       seite: pro
       argumentId: hund-pro2
@@ -399,7 +399,7 @@
       argumentId: hund-contra1
       gewicht: 1
     - id: hund-contra1-e
-      text: Am Dienstag kommen alle erst um sechs Uhr abends heim.
+      text: Letzten Dienstag war bis sechs Uhr abends niemand zu Hause.
       typ: beispiel
       seite: contra
       argumentId: hund-contra1
@@ -410,7 +410,7 @@
       argumentId: hund-contra2
       gewicht: 1
     - id: hund-contra2-e
-      text: Tante Gesa zahlte letzten Monat 80 Euro für eine Impfung und Futter.
+      text: Tante Gesa zahlte letzten Monat 80 Euro für die Impfung und das Futter ihres Hundes.
       typ: beispiel
       seite: contra
       argumentId: hund-contra2
@@ -421,7 +421,7 @@
       argumentId: keins
       art: drohung
     - id: hund-s2
-      text: Ich räume dafür immer mein Zimmer auf.
+      text: Wenn ihr Ja sagt, räume ich immer mein Zimmer auf.
       typ: stoerer
       seite: pro
       argumentId: keins
@@ -440,8 +440,8 @@
       art: schmeichelei
 - id: hochbeet
   frage: Soll der Schulgarten ein Hochbeet bekommen?
-  pro: Ja, der Schulgarten soll ein Hochbeet bekommen.
-  contra: Nein, der Schulgarten soll kein Hochbeet bekommen.
+  pro: Der Schulgarten soll ein Hochbeet bekommen.
+  contra: Der Schulgarten soll kein Hochbeet bekommen.
   bausteine:
     - id: hochbeet-pro1-b
       text: Am Hochbeet muss man sich nicht so tief bücken.
@@ -450,7 +450,7 @@
       argumentId: hochbeet-pro1
       gewicht: 1
     - id: hochbeet-pro1-e
-      text: Die ältere Gärtnerin von nebenan pflanzt ihre Radieschen nur noch in Kisten auf Tischhöhe.
+      text: Seit ihr beim Bücken der Rücken wehtut, pflanzt die Gärtnerin von nebenan in Kisten auf Tischhöhe.
       typ: beispiel
       seite: pro
       argumentId: hochbeet-pro1
@@ -461,7 +461,7 @@
       argumentId: hochbeet-pro2
       gewicht: 1
     - id: hochbeet-pro2-e
-      text: Als Mats seine erste Möhre aus der Erde zog, hat er sie sogar gegessen.
+      text: "Als Mats eine Möhre aus der Erde zog, staunte er: „Die wachsen ja unten!“"
       typ: beispiel
       seite: pro
       argumentId: hochbeet-pro2

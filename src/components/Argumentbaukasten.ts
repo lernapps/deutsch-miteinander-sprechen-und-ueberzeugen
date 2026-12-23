@@ -174,9 +174,16 @@ export function generate(seed: number, props: Props): Task {
 
   const [begr, bsp] = paar(f, seite, next);
   const [gBegr, gBsp] = paar(f, andere(seite), next);
+  // das zweite Argument derselben Seite: Sein Beispiel passt zur These, aber nicht zur Begründung
+  const zweite = f.bausteine.find((b) => b.typ === "begruendung" && b.seite === seite && b.id !== begr.id)!;
+  const zBsp = f.bausteine.find((b) => kategorie(b.typ) === "beispiel" && b.argumentId === zweite.argumentId)!;
 
   if (props.modus === "pruefen") {
-    const art = waehle(PRUEF_FEHLER, next);
+    // Störer kommen nur vor, wo die Seite sie erklärt hat
+    const art = waehle(
+      PRUEF_FEHLER.filter((a) => props.mitStoerer === true || !a.endsWith("stoerer")),
+      next,
+    );
     const belegt: Record<Slot, Baustein> = { these: these(f, seite), begruendung: begr, beispiel: bsp };
     let fehler: Slot = "begruendung";
     if (art === "these-typ") {
@@ -190,7 +197,7 @@ export function generate(seed: number, props: Props): Task {
       belegt.begruendung = gBsp;
     } else if (art === "beispiel-fremd") {
       fehler = "beispiel";
-      belegt.beispiel = gBsp;
+      belegt.beispiel = zBsp;
     } else {
       fehler = "beispiel";
       belegt.beispiel = waehle(stoerer, next);
@@ -211,7 +218,8 @@ export function generate(seed: number, props: Props): Task {
     return { modus: "sortieren", frage: f.id, karten: mischen(vorrat, next), typen };
   }
 
-  const karten = [these(f, "pro"), these(f, "contra"), begr, bsp, gBegr, gBsp];
+  // beide Argumente derselben Seite: Das Beispiel muss zu genau der gewählten Begründung passen
+  const karten = [these(f, "pro"), these(f, "contra"), begr, bsp, zweite, zBsp, gBegr, gBsp];
   if (props.mitStoerer === true) karten.push(waehle(stoerer, next));
   const task: Task = { modus: "stecken", frage: f.id, karten: mischen(karten, next) };
   if (props.seiteVorgeben === true) task.seite = seite;
