@@ -62,11 +62,11 @@ Gesprächsregeln und was ohne sie passiert:
 
 **Beispiel: Anknüpfen**
 
-Mats: „Ich bin für das Meerlied, weil es leicht ist.“
+Mats: „Ich bin für einen Kaktus, weil er wenig Wasser braucht.“
 
-**So knüpft Gesa an:** „Du hast recht, leicht ist es. Beim Zirkuslied gibt es aber eine lustige Strophe.“
+**So knüpft Gesa an:** „Stimmt, das ist praktisch. Ein Farn sieht aber gemütlicher aus.“
 
-**So nicht:** „Zirkuslied!“ Hier geht Gesa gar nicht auf Mats ein.
+**So nicht:** „Farn!“ Hier geht Gesa gar nicht auf Mats ein.
 
 **Merke: Leicht verwechselt**
 

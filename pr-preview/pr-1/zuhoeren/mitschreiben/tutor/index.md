@@ -77,6 +77,10 @@ Interaktiv: Guten Morgen! Am Dienstag macht unsere Klasse einen Ausflug in den T
 
 - Aufgabe `ms-kurz` (unten)
 
+Noch ein Text zum Mitschreiben. Lies ihn, verbirg ihn und schreib dann.
+
+Interaktiv: Das Sportfest ist am 12. Juni auf der Wiese hinter der Halle. Jede Klasse bringt zwei Seile mit. Bei Regen findet es in der Halle statt.
+
 - Aufgabe `ms-eigene` (unten)
 
 Du kannst jetzt zuhören und festhalten. Im nächsten Kapitel baust du deine eigene Meinung dazu.
@@ -103,13 +107,13 @@ Du kannst jetzt zuhören und festhalten. Im nächsten Kapitel baust du deine eig
 
 ### Aufgabe ms-luecke
 
-- Aufgabe: Jon hat notiert: „Di, Tierpark, Flasche, Schuhe, halb drei zurück.“ Welche wichtige Frage beantworten seine Notizen nicht?
+- Aufgabe: Jon hat notiert: „Di, Tierpark, Flasche, Schuhe, halb drei zurück.“ Welche wichtige Angabe aus dem Text fehlt in seinen Notizen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Wie lange dauert die Führung? – Das wurde im Text gar nicht gesagt.
-  - ✗ Was soll man mitbringen? – Flasche und Schuhe stehen da.
-  - ✓ Wann und wo ist der Treffpunkt? – Ohne Uhrzeit und Ort verpasst Jon den Bus.
-- Lösung: Wann und wo ist der Treffpunkt?
+  - ✗ Wie lange die Führung dauert – Das wurde im Text gar nicht gesagt.
+  - ✗ Was man mitbringen soll – Flasche und Schuhe stehen da.
+  - ✓ Wann und wo man sich trifft – Ohne Uhrzeit und Ort verpasst Jon den Bus.
+- Lösung: Wann und wo man sich trifft
 - Erklärung: Prüfe deine Notizen mit den W-Fragen, bevor du sie weglegst.
 - Link: [../?via=tutor#ms-luecke](../?via=tutor#ms-luecke)
 
@@ -127,7 +131,7 @@ Du kannst jetzt zuhören und festhalten. Im nächsten Kapitel baust du deine eig
 
 ### Aufgabe ms-eigene
 
-- Aufgabe: Bitte jemanden, dir diesen Text vorzulesen, oder lies ihn einmal und verbirg ihn mit der Hand: „Das Sportfest ist am 12. Juni auf der Wiese hinter der Halle. Jede Klasse bringt zwei Seile mit. Bei Regen findet es in der Halle statt.“ Schreib mit Stichwörtern mit.
+- Aufgabe: Schreib den Text über das Sportfest in Stichwörtern mit.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Ich habe notiert, wann und wo das Fest ist und was man mitbringen soll. Quelle: [/zuhoeren/mitschreiben/#regel](../../../zuhoeren/mitschreiben/#regel)
