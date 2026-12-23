@@ -63,7 +63,7 @@ Fünf Arten der Überredung:
 - Behauptung ohne Grund | Das ist einfach das Beste.
 
 Die **Waage** hilft beim Entscheiden. Links liegen die Gründe dafür (**Pro**), rechts die Gründe dagegen
-(**Contra**). „Ein Garten macht Arbeit“ ist zum Beispiel Contra. Wo mehr liegt, dahin neigt sie sich.
+(**Contra**). „Ein Garten macht Arbeit“ ist zum Beispiel Contra. Wo mehr liegt, dahin neigt sie sich. Zählen allein reicht aber nicht: Ein wichtiger Grund kann schwerer wiegen als zwei kleine.
 
 **Merke: Merke**
 
@@ -73,6 +73,8 @@ sein.
 ### Übungen
 
 - Aufgabe `ue-sortieren` (unten)
+
+- Aufgabe `ue-art` (unten)
 
 - Aufgabe `ue-waage` (unten)
 
@@ -126,6 +128,14 @@ sein.
   - Nr. 17: Frage: „Soll die Schülerbücherei ein Sofa bekommen?“ Was ist jeder Satz? Jede Art kommt zweimal vor. - „Auf einem Sofa wird schnell geredet statt gelesen.“ - „Sofas sind Quatsch.“ - „Auf einem Sofa können zwei Kinder gemeinsam in ein Buch schauen.“ - „Wenn Sie Ja sagen, bringe ich nie wieder ein Buch zu spät zurück.“ → Lösung: - „Auf einem Sofa wird schnell geredet statt gelesen.“ → Begründung - „Sofas sind Quatsch.“ → Überredung - „Auf einem Sofa können zwei Kinder gemeinsam in ein Buch schauen.“ → Begründung - „Wenn Sie Ja sagen, bringe ich nie wieder ein Buch zu spät zurück.“ → Überredung
 - Hier stehen die Nummern 1 bis 17 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
+### Aufgabe ue-art
+
+- Aufgabe: Welche Art der Überredung ist das?
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: „Weil ich dir sonst nie wieder helfe, leihst du mir das Buch.“ – Drohung; „So gut wie du erklärt das sonst niemand, also mach meine Aufgabe.“ – Schmeichelei; „Ich räume auch eine Woche lang dein Fach auf.“ – Versprechen; „Die anderen in der Straße dürfen das längst.“ – Alle machen das; „Das muss so sein, das sieht man doch.“ – Behauptung ohne Grund
+- Erklärung: Auch ein Satz mit „weil“ kann eine Drohung sein. Frag, ob er zur Sache etwas sagt.
+- Link: [../?via=tutor#ue-art](../?via=tutor#ue-art)
+
 ### Aufgabe ue-waage
 
 - Was zu tun ist: Argumentationsbaukasten: Zu einer Streitfrage baut das Kind ein Argument aus These, Begründung und Beispiel, legt Gründe auf die Waage Pro oder Contra, sucht den Teil eines Arguments, der nicht passt, oder sortiert Sätze nach ihrem Typ. Dann drückt es „Prüfen“.
@@ -153,19 +163,18 @@ sein.
   - Nr. 14: Frage: „Soll der Pausenhof ein Klettergerüst bekommen?“ Leg jeden Grund auf die Waage: Spricht er dafür (Pro) oder dagegen (Contra)? - „Auf dem kleinen Hof bliebe dann kaum Platz zum Ballspielen.“ - „Wer sich in der Pause bewegt, kann danach besser stillsitzen.“ - „Ein Gerüst kostet viel Geld, das für Bücher fehlen würde.“ → Lösung: - „Auf dem kleinen Hof bliebe dann kaum Platz zum Ballspielen.“ → Contra - „Wer sich in der Pause bewegt, kann danach besser stillsitzen.“ → Pro - „Ein Gerüst kostet viel Geld, das für Bücher fehlen würde.“ → Contra
   - Nr. 15: Frage: „Soll die Schülerbücherei ein Sofa bekommen?“ Leg jeden Grund auf die Waage: Spricht er dafür (Pro) oder dagegen (Contra)? - „Auf einem weichen Platz liest man länger.“ - „Auf einem Sofa können zwei Kinder gemeinsam in ein Buch schauen.“ - „Ein Sofa nimmt Platz für Regale weg.“ → Lösung: - „Auf einem weichen Platz liest man länger.“ → Pro - „Auf einem Sofa können zwei Kinder gemeinsam in ein Buch schauen.“ → Pro - „Ein Sofa nimmt Platz für Regale weg.“ → Contra
   - Nr. 16: Frage: „Soll die Schülerbücherei ein Sofa bekommen?“ Leg jeden Grund auf die Waage: Spricht er dafür (Pro) oder dagegen (Contra)? - „Auf einem Sofa wird schnell geredet statt gelesen.“ - „Auf einem Sofa können zwei Kinder gemeinsam in ein Buch schauen.“ - „Ein Sofa nimmt Platz für Regale weg.“ - „Auf einem weichen Platz liest man länger.“ → Lösung: - „Auf einem Sofa wird schnell geredet statt gelesen.“ → Contra - „Auf einem Sofa können zwei Kinder gemeinsam in ein Buch schauen.“ → Pro - „Ein Sofa nimmt Platz für Regale weg.“ → Contra - „Auf einem weichen Platz liest man länger.“ → Pro
-  - Nr. 17: Frage: „Braucht das Lehrerzimmer ein Trampolin?“ Leg jeden Grund auf die Waage: Spricht er dafür (Pro) oder dagegen (Contra)? - „Beim Hüpfen kippen volle Tassen um.“ - „Beim Hüpfen muss man lachen, und das macht gute Laune für den Unterricht.“ - „Für ein Trampolin ist im Lehrerzimmer zu wenig Platz.“ → Lösung: - „Beim Hüpfen kippen volle Tassen um.“ → Contra - „Beim Hüpfen muss man lachen, und das macht gute Laune für den Unterricht.“ → Pro - „Für ein Trampolin ist im Lehrerzimmer zu wenig Platz.“ → Contra
-- Hier stehen die Nummern 1 bis 17 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 16 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe ue-brief
 
-- Aufgabe: Jonas schreibt an seine Eltern: „Ich möchte im Verein Fußball spielen. Alle meine Freunde sind auch dort. Ich bewege mich dann zweimal in der Woche. Ihr seid doch die besten Eltern, sagt Ja. Neulich war ich nach dem Probetraining so müde, dass ich sofort einschlief.“ Welche Sätze überreden nur?
+- Aufgabe: Jonas schreibt an seine Eltern: „Ich möchte im Verein Fußball spielen. Alle aus meiner Klasse dürfen das auch. Ich bewege mich dann zweimal in der Woche. Ihr seid doch die besten Eltern, sagt Ja. Neulich war ich nach dem Probetraining so müde, dass ich sofort einschlief.“ Welche Sätze überreden nur?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Alle meine Freunde sind auch dort. – Das ist „alle machen das“. Es sagt nicht, was der Verein Jonas bringt.
+  - ✓ Alle aus meiner Klasse dürfen das auch. – Das ist „alle machen das“. Es sagt nicht, was der Verein Jonas bringt.
   - ✗ Ich bewege mich dann zweimal in der Woche. – Das ist eine Begründung, die Eltern können sie prüfen.
   - ✓ Ihr seid doch die besten Eltern, sagt Ja. – Das ist Schmeichelei.
   - ✗ Neulich war ich nach dem Probetraining so müde, dass ich sofort einschlief. – Das ist ein Beispiel. Es zeigt, dass Jonas sich beim Training auspowert.
-- Lösung: Alle meine Freunde sind auch dort.; Ihr seid doch die besten Eltern, sagt Ja.
+- Lösung: Alle aus meiner Klasse dürfen das auch.; Ihr seid doch die besten Eltern, sagt Ja.
 - Erklärung: In einem Text kann beides stecken. Nimm die Überredung heraus, dann bleiben Gründe übrig.
 - Link: [../?via=tutor#ue-brief](../?via=tutor#ue-brief)
 
@@ -225,8 +234,7 @@ sein.
   - Nr. 14: Das Argument soll dafür sein: „Sollte unsere Klasse ins Zeltlager fahren?“ Ein Teil dieses Arguments passt nicht zu den anderen. Welcher? - These: „Unsere Klasse sollte ins Zeltlager fahren.“ - Begründung: „Bei Regen wird es in den Zelten schnell nass und kalt.“ - Beispiel: „Beim Projekttag stritten Ali und Pia erst, am Ende stand ihr Zelt, weil beide anpackten.“ → Lösung: Begründung
   - Nr. 15: Das Argument soll dafür sein: „Soll der Pausenhof ein Klettergerüst bekommen?“ Ein Teil dieses Arguments passt nicht zu den anderen. Welcher? - These: „Der Pausenhof soll ein Klettergerüst bekommen.“ - Begründung: „Auf dem kleinen Hof bliebe dann kaum Platz zum Ballspielen.“ - Beispiel: „Gestern waren nach dem Toben in der Pause alle in der Lesestunde ruhig.“ → Lösung: Begründung
   - Nr. 16: Das Argument soll dafür sein: „Soll die Schülerbücherei ein Sofa bekommen?“ Ein Teil dieses Arguments passt nicht zu den anderen. Welcher? - These: „Die Bücherei soll ein Sofa bekommen.“ - Begründung: „Sie sind die beste Bibliothekarin, die es je gab, also sagen Sie Ja.“ - Beispiel: „Gestern hockten Jon und Aylin auf dem Boden, um zusammen einen Atlas anzusehen.“ → Lösung: Begründung
-  - Nr. 17: Das Argument soll dafür sein: „Soll die Schülerbücherei ein Sofa bekommen?“ Ein Teil dieses Arguments passt nicht zu den anderen. Welcher? - These: „Als letzte Woche das neue Regal kam, passte es nur noch in die Leseecke, wo das Sofa hin soll.“ - Begründung: „Auf einem Sofa können zwei Kinder gemeinsam in ein Buch schauen.“ - Beispiel: „Gestern hockten Jon und Aylin auf dem Boden, um zusammen einen Atlas anzusehen.“ → Lösung: These
-- Hier stehen die Nummern 1 bis 17 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 16 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe ue-anliegen
 

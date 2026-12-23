@@ -22,11 +22,11 @@ Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=sn-pruefen`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=sn-hoeflich`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/stellungnahme/schreiben/?via=tutor#sn-pruefen`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/stellungnahme/schreiben/?via=tutor#sn-hoeflich`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -47,44 +47,27 @@ Eine eigene Stellungnahme schreiben und mit der Checkliste überarbeiten.
 
 Interaktiv: Checkliste: Steht meine Meinung klar am Anfang? Hat jedes Argument eine Begründung und ein Beispiel? Verbinden Wörter die Teile? Fasst der Schluss zusammen oder nennt er einen Wunsch? Passt die Sprache zu dem, der den Text liest?
 
+### Sprache für die Leser
+
+An eine Freundin schreibst du: „Voll blöd!“ An die Schulleitung: „Ich halte das für ein Problem.“ Frag dich: Würde ich das so laut zur Schulleiterin sagen?
+
 ### Übungen
-
-Jon schreibt an die Schulleitung: „Ey, Fahrradständer sind voll wichtig. Weil sonst liegen die Räder rum. Und so.“
-
-- Aufgabe `sn-pruefen` (unten)
-
-- Aufgabe `sn-schluss` (unten)
 
 - Aufgabe `sn-hoeflich` (unten)
 
 - Aufgabe `sn-begruendung` (unten)
 
+- Aufgabe `sn-schluss` (unten)
+
+Jon schreibt an die Schulleitung: „Ey, Fahrradständer sind voll wichtig. Weil sonst liegen die Räder rum. Und so.“
+
+- Aufgabe `sn-pruefen` (unten)
+
+Lea schreibt an ihren Klassenlehrer: „Sollen wir eine Pflanzecke bekommen? Pflanzen machen den Raum gemütlich. Als meine Tante welche aufstellte, saß ich gern bei ihr. Man lernt auch, sich zu kümmern. Ich bin dafür. Ich wünsche mir eine Ecke am Fenster.“
+
+- Aufgabe `sn-ganz` (unten)
+
 - Aufgabe `sn-text` (unten)
-
-### Aufgabe sn-pruefen
-
-- Aufgabe: Welche Fragen der Checkliste erfüllt Jons Text noch nicht?
-- Antwortformat: alle richtigen Antworten wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Passt die Sprache zu dem, der den Text liest? – „Ey“, „weil sonst liegen“ und „und so“ passen nicht zu einem Brief an die Schulleitung.
-  - ✓ Fasst der Schluss zusammen oder nennt er einen Wunsch? – „Und so“ sagt weder das eine noch das andere.
-  - ✗ Steht meine Meinung klar am Anfang? – Jon sagt im ersten Satz, dass er Ständer wichtig findet.
-  - ✓ Hat jedes Argument ein Beispiel? – Er gibt nur eine Begründung. Ein Beispiel fehlt.
-- Lösung: Passt die Sprache zu dem, der den Text liest?; Fasst der Schluss zusammen oder nennt er einen Wunsch?; Hat jedes Argument ein Beispiel?
-- Erklärung: Prüf Frage für Frage. Eine Stellungnahme ist erst fertig, wenn jede erfüllt ist.
-- Link: [../?via=tutor#sn-pruefen](../?via=tutor#sn-pruefen)
-
-### Aufgabe sn-schluss
-
-- Aufgabe: Welcher Schluss passt zu Jons Brief über die Fahrradständer an die Schulleitung?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Na dann, das war’s, tschüss. – Das nennt weder eine Zusammenfassung noch einen Wunsch.
-  - ✗ Außerdem sind rote Räder die schönsten. – Das ist ein neuer Gedanke, der nicht zur Meinung passt.
-  - ✓ Deshalb wünsche ich mir, dass wir im Frühjahr neue Ständer bekommen. – Ein klarer Wunsch in höflicher Sprache.
-- Lösung: Deshalb wünsche ich mir, dass wir im Frühjahr neue Ständer bekommen.
-- Erklärung: Ein Schluss fasst zusammen oder nennt einen Wunsch.
-- Link: [../?via=tutor#sn-schluss](../?via=tutor#sn-schluss)
 
 ### Aufgabe sn-hoeflich
 
@@ -100,11 +83,50 @@ Jon schreibt an die Schulleitung: „Ey, Fahrradständer sind voll wichtig. Weil
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Den Satz länger machen und dreimal „wirklich“ einbauen. – Lauter oder länger ersetzt keine Begründung.
-  - ✓ Einen Grund nennen, der zeigt, wofür die Bänke nützen. – „Weil Bänke gut sind“ wiederholt nur die Meinung.
   - ✗ Das Beispiel zuerst schreiben und die Meinung weglassen. – Ohne Meinung weiß niemand, was Mira will.
+  - ✓ Einen Grund nennen, der zeigt, wofür die Bänke nützen. – „Weil Bänke gut sind“ wiederholt nur die Meinung.
 - Lösung: Einen Grund nennen, der zeigt, wofür die Bänke nützen.
 - Erklärung: Die Begründung sagt, warum, und wiederholt nicht die Meinung.
 - Link: [../?via=tutor#sn-begruendung](../?via=tutor#sn-begruendung)
+
+### Aufgabe sn-schluss
+
+- Aufgabe: Jon schreibt an die Schulleitung über Fahrradständer. Welcher Schluss passt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Außerdem rosten die Räder, wenn sie im Regen auf dem Boden liegen. – Das ist ein neues Argument, kein Schluss.
+  - ✓ Deshalb wünsche ich mir, dass wir im Frühjahr neue Ständer bekommen. – Ein klarer Wunsch in höflicher Sprache.
+  - ✗ Vielen Dank, dass Sie sich die Zeit genommen haben, meinen Brief zu lesen. – Höflich, aber ohne Zusammenfassung und ohne Wunsch.
+- Lösung: Deshalb wünsche ich mir, dass wir im Frühjahr neue Ständer bekommen.
+- Erklärung: Ein Schluss fasst zusammen oder nennt einen Wunsch.
+- Link: [../?via=tutor#sn-schluss](../?via=tutor#sn-schluss)
+
+### Aufgabe sn-pruefen
+
+- Aufgabe: Welche Fragen der Checkliste erfüllt Jons Text noch nicht?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Passt die Sprache zu dem, der den Text liest? – „Ey“, „weil sonst liegen“ und „und so“ passen nicht zu einem Brief an die Schulleitung.
+  - ✓ Fasst der Schluss zusammen oder nennt er einen Wunsch? – „Und so“ sagt weder das eine noch das andere.
+  - ✗ Steht meine Meinung klar am Anfang? – Jon sagt im ersten Satz, dass er Ständer wichtig findet.
+  - ✓ Hat jedes Argument ein Beispiel? – Er gibt nur eine Begründung. Ein Beispiel fehlt.
+- Lösung: Passt die Sprache zu dem, der den Text liest?; Fasst der Schluss zusammen oder nennt er einen Wunsch?; Hat jedes Argument ein Beispiel?
+- Erklärung: Prüf Frage für Frage. Eine Stellungnahme ist erst fertig, wenn jede erfüllt ist.
+- Link: [../?via=tutor#sn-pruefen](../?via=tutor#sn-pruefen)
+
+### Aufgabe sn-ganz
+
+- Aufgabe: Was soll Lea verbessern?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Die Meinung nach vorn stellen. – Sie steht erst fast am Ende.
+  - ✓ Beim zweiten Argument ein Beispiel ergänzen. – „Man lernt auch, sich zu kümmern“ hat keines.
+  - ✓ Die Argumente mit Wörtern wie „außerdem“ verbinden. – Die Sätze stehen ohne Verbindung nebeneinander.
+  - ✗ Einen Wunsch an den Schluss setzen. – Der Wunsch steht schon da.
+  - ✗ Höflicher schreiben. – Die Sprache passt zum Klassenlehrer.
+- Lösung: Die Meinung nach vorn stellen.; Beim zweiten Argument ein Beispiel ergänzen.; Die Argumente mit Wörtern wie „außerdem“ verbinden.
+- Erklärung: Prüf den ganzen Text Frage für Frage.
+- Link: [../?via=tutor#sn-ganz](../?via=tutor#sn-ganz)
 
 ### Aufgabe sn-text
 

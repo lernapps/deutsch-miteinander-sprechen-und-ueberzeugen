@@ -68,8 +68,8 @@ vor dem Beispiel.
 
 **Merke: Zwei häufige Fehler**
 
-Ein **Beispiel** erzählt nur einen Fall, es ersetzt keine Begründung. Und eine Begründung muss zu deiner
-Meinung passen: Wer **dafür** ist, sagt nicht, was dagegen spricht.
+Ein **Beispiel** ersetzt keine Begründung. Nur die Meinung zu wiederholen, ist auch keine: „… weil Lesen einfach
+gut ist.“ Und wer **dafür** ist, nennt keinen Grund dagegen.
 
 ### Übungen
 
@@ -78,6 +78,8 @@ Meinung passen: Wer **dafür** ist, sagt nicht, was dagegen spricht.
 - Aufgabe `mb-stecken` (unten)
 
 - Aufgabe `mb-verbinden` (unten)
+
+- Aufgabe `mb-denn` (unten)
 
 - Aufgabe `mb-pruefen` (unten)
 
@@ -92,8 +94,8 @@ Jetzt kannst du ein Argument bauen. Später lernst du Sätze kennen, die wie Gr�
 - Aufgabe: Leo sagt im Klassenrat: „Unsere Klasse braucht ein Aquarium.“ Ben fragt: „Warum?“ Was antwortet Leo, wenn er Ben überzeugen will?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Weil ein Aquarium einfach in ein Klassenzimmer gehört. – Das behauptet nur noch einmal, dass es hingehört. Ein Grund fehlt.
   - ✓ Weil man Fische beobachten und dabei ruhig werden kann. – Das sagt, was ein Aquarium bringt. Ben kann prüfen, ob das stimmt.
+  - ✗ Weil ein Aquarium einfach in ein Klassenzimmer gehört. – Das behauptet nur noch einmal, dass es hingehört. Ein Grund fehlt.
   - ✗ Weil mein Onkel auch eins hat. – Auch mit „weil“ ist das kein guter Grund: Dass der Onkel eins hat, sagt nicht, warum die Klasse eins braucht.
 - Lösung: Weil man Fische beobachten und dabei ruhig werden kann.
 - Erklärung: Auf „Warum?“ antwortet eine Begründung. Sie sagt, was das Aquarium bringt.
@@ -128,8 +130,7 @@ Jetzt kannst du ein Argument bauen. Später lernst du Sätze kennen, die wie Gr�
   - Nr. 16: Frage: „Soll die Schülerbücherei ein Sofa bekommen?“ Was ist jeder Satz? Jede Art kommt zweimal vor. - „Im Flur sitzen drei auf der Bank und lachen so laut, dass man nichts versteht.“ - „Auf einem Sofa wird schnell geredet statt gelesen.“ - „Auf einem Sofa können zwei Kinder gemeinsam in ein Buch schauen.“ - „Gestern hockten Jon und Aylin auf dem Boden, um zusammen einen Atlas anzusehen.“ - „Die Bücherei soll ein Sofa bekommen.“ - „Die Bücherei soll kein Sofa bekommen.“ → Lösung: - „Im Flur sitzen drei auf der Bank und lachen so laut, dass man nichts versteht.“ → Beispiel - „Auf einem Sofa wird schnell geredet statt gelesen.“ → Begründung - „Auf einem Sofa können zwei Kinder gemeinsam in ein Buch schauen.“ → Begründung - „Gestern hockten Jon und Aylin auf dem Boden, um zusammen einen Atlas anzusehen.“ → Beispiel - „Die Bücherei soll ein Sofa bekommen.“ → These - „Die Bücherei soll kein Sofa bekommen.“ → These
   - Nr. 17: Frage: „Soll die Schülerbücherei ein Sofa bekommen?“ Was ist jeder Satz? Jede Art kommt zweimal vor. - „Auf einem Sofa können zwei Kinder gemeinsam in ein Buch schauen.“ - „Ein Sofa nimmt Platz für Regale weg.“ - „Zu Hause liest Mira auf der Couch ganze Kapitel, am Küchentisch nur eine Seite.“ - „Die Bücherei soll kein Sofa bekommen.“ - „Im Flur sitzen drei auf der Bank und lachen so laut, dass man nichts versteht.“ - „Die Bücherei soll ein Sofa bekommen.“ → Lösung: - „Auf einem Sofa können zwei Kinder gemeinsam in ein Buch schauen.“ → Begründung - „Ein Sofa nimmt Platz für Regale weg.“ → Begründung - „Zu Hause liest Mira auf der Couch ganze Kapitel, am Küchentisch nur eine Seite.“ → Beispiel - „Die Bücherei soll kein Sofa bekommen.“ → These - „Im Flur sitzen drei auf der Bank und lachen so laut, dass man nichts versteht.“ → Beispiel - „Die Bücherei soll ein Sofa bekommen.“ → These
   - Nr. 18: Frage: „Braucht das Lehrerzimmer ein Trampolin?“ Was ist jeder Satz? Jede Art kommt zweimal vor. - „Beim Hüpfen muss man lachen, und das macht gute Laune für den Unterricht.“ - „Das Lehrerzimmer braucht ein Trampolin.“ - „Gestern schwappte schon beim Zuschlagen der Tür Tee über die Hefte.“ - „Gestern passte zwischen Kopierer und Kaffeemaschine nicht einmal ein Stuhl.“ - „Das Lehrerzimmer braucht kein Trampolin.“ - „Bewegung macht müde Köpfe wach.“ → Lösung: - „Beim Hüpfen muss man lachen, und das macht gute Laune für den Unterricht.“ → Begründung - „Das Lehrerzimmer braucht ein Trampolin.“ → These - „Gestern schwappte schon beim Zuschlagen der Tür Tee über die Hefte.“ → Beispiel - „Gestern passte zwischen Kopierer und Kaffeemaschine nicht einmal ein Stuhl.“ → Beispiel - „Das Lehrerzimmer braucht kein Trampolin.“ → These - „Bewegung macht müde Köpfe wach.“ → Begründung
-  - Nr. 19: Frage: „Soll unsere Klasse eine Zimmerpflanze bekommen?“ Was ist jeder Satz? Jede Art kommt zweimal vor. - „Seit im Lesezimmer drei Pflanzen stehen, setzen sich in der Pause mehr Kinder dorthin.“ - „Unsere Klasse soll eine Zimmerpflanze bekommen.“ - „In den Ferien gießt niemand die Pflanze.“ - „Unsere Klasse soll keine Zimmerpflanze bekommen.“ - „In der Nachbarklasse gießt jede Woche ein anderes Kind den Farn, und noch kein Kind hat es vergessen.“ - „Wer sich um eine Pflanze kümmert, lernt, Verantwortung zu übernehmen.“ → Lösung: - „Seit im Lesezimmer drei Pflanzen stehen, setzen sich in der Pause mehr Kinder dorthin.“ → Beispiel - „Unsere Klasse soll eine Zimmerpflanze bekommen.“ → These - „In den Ferien gießt niemand die Pflanze.“ → Begründung - „Unsere Klasse soll keine Zimmerpflanze bekommen.“ → These - „In der Nachbarklasse gießt jede Woche ein anderes Kind den Farn, und noch kein Kind hat es vergessen.“ → Beispiel - „Wer sich um eine Pflanze kümmert, lernt, Verantwortung zu übernehmen.“ → Begründung
-- Hier stehen die Nummern 1 bis 19 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 18 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe mb-stecken
 
@@ -167,12 +168,24 @@ Jetzt kannst du ein Argument bauen. Später lernst du Sätze kennen, die wie Gr�
 - Aufgabe: „Die Bücherei sollte länger offen sein, … viele erst nach dem Sport Zeit haben. … hat mein Bruder um vier noch Training.“ Welche Wörter passen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ weil / Zum Beispiel – „weil“ leitet die Begründung ein, „Zum Beispiel“ das Beispiel.
   - ✗ zum Beispiel / Weil – Vor der Begründung steht „weil“, vor dem Beispiel „zum Beispiel“. Hier sind sie vertauscht.
   - ✗ weil / Dagegen – „Dagegen“ kündigt ein Argument der anderen Seite an. Der Bruder stützt aber die Meinung.
-  - ✓ weil / Zum Beispiel – „weil“ leitet die Begründung ein, „Zum Beispiel“ das Beispiel.
 - Lösung: weil / Zum Beispiel
 - Erklärung: Der Teilsatz mit „weil“ sagt, warum. Danach folgt ein Beispiel.
 - Link: [../?via=tutor#mb-verbinden](../?via=tutor#mb-verbinden)
+
+### Aufgabe mb-denn
+
+- Aufgabe: „Wir brauchen mehr Bänke, … viele Kinder haben in der Pause keinen Platz.“ Welches Wort passt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ weil – Nach „weil“ steht das Verb am Ende: „weil viele Kinder keinen Platz haben“.
+  - ✗ trotzdem – „trotzdem“ leitet keine Begründung ein.
+  - ✓ denn – Nach „denn“ bleibt das Verb an zweiter Stelle.
+- Lösung: denn
+- Erklärung: „weil“ und „denn“ begründen beide, aber mit verschiedener Wortstellung.
+- Link: [../?via=tutor#mb-denn](../?via=tutor#mb-denn)
 
 ### Aufgabe mb-pruefen
 
@@ -203,7 +216,8 @@ Jetzt kannst du ein Argument bauen. Später lernst du Sätze kennen, die wie Gr�
   - Nr. 16: Das Argument soll dafür sein: „Soll die Schülerbücherei ein Sofa bekommen?“ Ein Teil dieses Arguments passt nicht zu den anderen. Welcher? - These: „Als letzte Woche das neue Regal kam, passte es nur noch in die Leseecke, wo das Sofa hin soll.“ - Begründung: „Auf einem Sofa können zwei Kinder gemeinsam in ein Buch schauen.“ - Beispiel: „Gestern hockten Jon und Aylin auf dem Boden, um zusammen einen Atlas anzusehen.“ → Lösung: These
   - Nr. 17: Das Argument soll dagegen sein: „Braucht das Lehrerzimmer ein Trampolin?“ Ein Teil dieses Arguments passt nicht zu den anderen. Welcher? - These: „Das Lehrerzimmer braucht kein Trampolin.“ - Begründung: „Beim Hüpfen kippen volle Tassen um.“ - Beispiel: „Nach zehn Sprüngen wusste Frau Dachs sofort wieder, wo ihr Schlüssel lag.“ → Lösung: Beispiel
   - Nr. 18: Das Argument soll dafür sein: „Soll unsere Klasse eine Zimmerpflanze bekommen?“ Ein Teil dieses Arguments passt nicht zu den anderen. Welcher? - These: „Unsere Klasse soll eine Zimmerpflanze bekommen.“ - Begründung: „Wer sich um eine Pflanze kümmert, lernt, Verantwortung zu übernehmen.“ - Beispiel: „Gestern fand Ida auf der vollen Fensterbank keinen Platz für ihren Farn.“ → Lösung: Beispiel
-- Hier stehen die Nummern 1 bis 18 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+  - Nr. 19: Das Argument soll dafür sein: „Soll die Familie einen Hund bekommen?“ Ein Teil dieses Arguments passt nicht zu den anderen. Welcher? - These: „Wir sollten einen Hund bekommen.“ - Begründung: „Tagsüber ist bei uns niemand zu Hause.“ - Beispiel: „Oma sagt, seit Papa als Kind jeden Morgen den Hund füttern musste, habe er nichts mehr vergessen.“ → Lösung: Begründung
+- Hier stehen die Nummern 1 bis 19 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe mb-beispiel
 

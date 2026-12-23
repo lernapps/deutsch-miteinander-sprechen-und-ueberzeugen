@@ -68,6 +68,8 @@ Ida: „Ich komme nicht zum Fußball, weil ich meine Schuhe vergessen habe.“
 
 **Nicht gut:** „Du hast also keine Lust.“ Das hat Ida nie gesagt.
 
+**Gute Nachfrage:** „Welche Schuhe brauchst du denn?“ **Keine:** „Warum bist du immer so vergesslich?“
+
 ### Übungen
 
 - Aufgabe `az-wiedergabe` (unten)
@@ -90,20 +92,20 @@ Als Nächstes hältst du das Gehörte schriftlich fest.
   - F2: Die richtige Stelle gefunden, aber die Regel verwechselt, zum Beispiel „Melden“ statt „Ausreden lassen“.
 - Link zu Nummer n: `../?az-szene=n&via=tutor#az-szene`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Welche Sprechblase zeigt, dass jemand zugehört hat? - Noor: „Mein Hamster frisst seit gestern nichts. Ich mache mir Sorgen.“ - Emil: „Ich hatte mal einen Fisch.“ - Gesa: „Hast du schon gelernt?“ - Mats: „Er frisst nichts mehr, und du hast Angst um ihn. Warst du schon beim Tierarzt?“ → Lösung: Mats: „Er frisst nichts mehr, und du hast Angst um ihn. Warst du schon beim Tierarzt?“
-  - Nr. 2: Welche Sprechblase zeigt, dass jemand zugehört hat? - Tim: „Mein Rad hat einen Platten, ich komme später.“ - Paul: „Räder sind nervig.“ - Ida: „Du meinst also, du kommst später, weil dein Rad einen Platten hat?“ - Sina: „Ich habe auch ein Rad.“ → Lösung: Ida: „Du meinst also, du kommst später, weil dein Rad einen Platten hat?“
-  - Nr. 3: Welche Sprechblase zeigt, dass jemand zugehört hat? - Aylin: „Wir haben das Plakat in zwei Teile geteilt: Tiere im Wald und Tiere im Wasser.“ - Tim: „Und wer von euch macht den Teil mit den Wassertieren?“ - Lea: „Plakate sind viel Arbeit.“ - Ben: „Ich finde Hunde toll.“ → Lösung: Tim: „Und wer von euch macht den Teil mit den Wassertieren?“
-  - Nr. 4: Welche Sprechblase zeigt, dass jemand zugehört hat? - Lea: „In den Ferien habe ich bei meiner Oma ein Baumhaus gebaut, mit einer Leiter.“ - Ben: „Cool. Ich war im Schwimmbad.“ - Mira: „Du hast ein Baumhaus gebaut? Wie hoch ist die Leiter?“ - Jon: „Gleich klingelt es.“ → Lösung: Mira: „Du hast ein Baumhaus gebaut? Wie hoch ist die Leiter?“
+  - Nr. 1: Welche Sprechblase zeigt, dass jemand zugehört hat? - Noor: „Mein Hamster frisst seit gestern nichts. Ich mache mir Sorgen.“ - Emil: „Du hast Sorgen? Ich auch, ich hatte nämlich mal einen Fisch, der nie fressen wollte, und dann war er krank.“ - Gesa: „Hast du schon gelernt?“ - Mats: „Er frisst nichts mehr, und du hast Angst um ihn. Warst du schon beim Tierarzt?“ → Lösung: Mats: „Er frisst nichts mehr, und du hast Angst um ihn. Warst du schon beim Tierarzt?“
+  - Nr. 2: Welche Sprechblase zeigt, dass jemand zugehört hat? - Tim: „Mein Rad hat einen Platten, ich komme später.“ - Paul: „Räder sind nervig.“ - Ida: „Du meinst also, du kommst später, weil dein Rad einen Platten hat?“ - Sina: „Ein Platten? Mein Rad hatte auch mal einen, das war auf dem Weg zum Schwimmen.“ → Lösung: Ida: „Du meinst also, du kommst später, weil dein Rad einen Platten hat?“
+  - Nr. 3: Welche Sprechblase zeigt, dass jemand zugehört hat? - Aylin: „Wir haben das Plakat in zwei Teile geteilt: Tiere im Wald und Tiere im Wasser.“ - Tim: „Und wer von euch macht den Teil mit den Wassertieren?“ - Lea: „Plakate sind viel Arbeit.“ - Ben: „Tiere im Wasser? Ich war im Sommer im Meer und habe dort eine riesige Qualle gesehen.“ → Lösung: Tim: „Und wer von euch macht den Teil mit den Wassertieren?“
+  - Nr. 4: Welche Sprechblase zeigt, dass jemand zugehört hat? - Lea: „In den Ferien habe ich bei meiner Oma ein Baumhaus gebaut, mit einer Leiter.“ - Ben: „Ein Baumhaus? Ich habe auch eins gebaut, meines hat sogar ein Dach und zwei Fenster.“ - Mira: „Du hast ein Baumhaus gebaut? Wie hoch ist die Leiter?“ - Jon: „Gleich klingelt es.“ → Lösung: Mira: „Du hast ein Baumhaus gebaut? Wie hoch ist die Leiter?“
 
 ### Aufgabe az-wiedergabe
 
 - Aufgabe: Ben sagt: „Ich finde den Ausflug gut, aber nur, wenn wir um drei zurück sind, weil ich Klavier habe.“ Welche Wiedergabe stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Du findest den Ausflug gut und hast Klavier. – Die Bedingung „nur, wenn wir um drei zurück sind“ fehlt. Ohne sie klingt Ben voll dafür.
-  - ✓ Du kommst nur mit, wenn ihr bis drei zurück seid, denn du hast Klavier. – Bedingung und Grund sind beide dabei.
-  - ✗ Du willst wegen Klavier lieber nicht mitfahren. – Das hat Ben nicht gesagt. Er findet den Ausflug gut.
-- Lösung: Du kommst nur mit, wenn ihr bis drei zurück seid, denn du hast Klavier.
+  - ✗ Du findest den Ausflug gut und musst danach noch zum Klavier. – Die Bedingung „nur, wenn wir um drei zurück sind“ fehlt.
+  - ✓ Du findest den Ausflug gut, wenn wir bis drei zurück sind, weil du Klavier hast. – Meinung, Bedingung und Grund sind dabei.
+  - ✗ Du willst lieber nicht mit auf den Ausflug, weil du um drei Klavier hast. – Das hat Ben nicht gesagt. Er findet den Ausflug gut.
+- Lösung: Du findest den Ausflug gut, wenn wir bis drei zurück sind, weil du Klavier hast.
 - Erklärung: Eine gute Wiedergabe lässt nichts Wichtiges weg und erfindet nichts dazu.
 - Link: [../?via=tutor#az-wiedergabe](../?via=tutor#az-wiedergabe)
 

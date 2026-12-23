@@ -45,7 +45,7 @@ Die Teile einer Stellungnahme und die vier Stationen des Schreibfahrplans.
 
 ### Vier Stationen
 
-Eine Stellungnahme ist deine Meinung zum Nachlesen. Du kennst schon Meinung, Begründung und Beispiel. Jetzt kommt das Schreiben dazu.
+Eine Stellungnahme ist deine Meinung zum Nachlesen. Du kennst schon Meinung, Begründung und Beispiel. Jetzt kommt das Schreiben dazu: erst klären, wer liest (1), dann Stichwörter sammeln (2), dann Sätze schreiben (3), zuletzt prüfen und bessern (4).
 
 Interaktiv: Auftrag: Die Klasse darf wünschen, was auf den Schulhof kommt. Adressat: die Schulleitung. Stationen: 1 Ziel und Adressat, 2 Plan, 3 Schreiben, 4 Überarbeiten.
 
@@ -134,8 +134,8 @@ Außerdem, ein weiterer Grund ist, zum Beispiel, weil, deshalb.
 - Aufgabe: „Ich bin für einen Klassengarten. Man lernt dabei etwas über Pflanzen. … sieht der Schulhof damit schöner aus.“ Welches Wort passt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Außerdem – „Außerdem“ fügt einen weiteren Grund hinzu.
   - ✗ Deshalb – „Deshalb“ nennt eine Folge. Der schönere Hof folgt aber nicht aus dem Lernen.
+  - ✓ Außerdem – „Außerdem“ fügt einen weiteren Grund hinzu.
   - ✗ Trotzdem – „Trotzdem“ stellt etwas dagegen. Der schönere Hof spricht aber auch für den Garten.
 - Lösung: Außerdem
 - Erklärung: Verbindungswörter zeigen, wie zwei Sätze zusammenhängen.

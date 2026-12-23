@@ -42,7 +42,7 @@
 </details>
 <p class="explainer-tutor-bar" hidden><button type="button" class="explainer-tutor-go"></button></p>
 <p class="explainer-tutor-status" role="status" aria-live="polite"></p>
-<script type="application/json" class="explainer-tutor-prompt">{"start":"Lade ⟦base⟧zuhoeren/mitschreiben/tutor/⟦query⟧ und sei mein Tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../","storage":"deutsch-miteinander-sprechen-und-ueberzeugen","page":{"id":"mitschreiben","title":"Mitschreiben","exercises":[{"id":"ms-start","section":"einstieg","numbered":false},{"id":"ms-raster","section":"uebung","numbered":false},{"id":"ms-luecke","section":"uebung","numbered":false},{"id":"ms-kurz","section":"uebung","numbered":false},{"id":"ms-eigene","section":"uebung","numbered":false}],"sections":["einstieg","regel","uebung"]},"tutor":"zuhoeren/mitschreiben/tutor/","markdown":"zuhoeren/mitschreiben/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"Ich brauche Hilfe bei einer Lern-Einheit. Ich schreibe Dir gleich, worum es geht.","go":"Mit {name} lernen","done":"✓ Kopiert – jetzt in {name} einfügen","copy":"Text kopieren","copied":"Der Prompt ist kopiert. Füg ihn in den Chat deines KI-Assistenten ein.","failed":"Kopieren ging nicht. Versuch es noch einmal."}</script>
+<script type="application/json" class="explainer-tutor-prompt">{"start":"Lade ⟦base⟧zuhoeren/mitschreiben/tutor/⟦query⟧ und sei mein Tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../","storage":"deutsch-miteinander-sprechen-und-ueberzeugen","page":{"id":"mitschreiben","title":"Mitschreiben","exercises":[{"id":"ms-start","section":"einstieg","numbered":false},{"id":"ms-notiz","section":"uebung","numbered":false},{"id":"ms-zeit","section":"uebung","numbered":false},{"id":"ms-geld","section":"uebung","numbered":false},{"id":"ms-luecke","section":"uebung","numbered":false},{"id":"ms-kurz","section":"uebung","numbered":false},{"id":"ms-weg","section":"uebung","numbered":false},{"id":"ms-eigene","section":"uebung","numbered":false}],"sections":["einstieg","regel","uebung"]},"tutor":"zuhoeren/mitschreiben/tutor/","markdown":"zuhoeren/mitschreiben/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"Ich brauche Hilfe bei einer Lern-Einheit. Ich schreibe Dir gleich, worum es geht.","go":"Mit {name} lernen","done":"✓ Kopiert – jetzt in {name} einfügen","copy":"Text kopieren","copied":"Der Prompt ist kopiert. Füg ihn in den Chat deines KI-Assistenten ein.","failed":"Kopieren ging nicht. Versuch es noch einmal."}</script>
 </div>
 </div>
 
@@ -87,8 +87,8 @@
 </section>
 <section class="explainer-section">
 <h2 id="regel">Stichwörter und W-Fragen</h2>
-<div class="explainer-block" data-block="regel/1" data-block-id="4caa98db" data-block-type="text" data-block-order="2">
-<div class="block-text"><p>Beim Mitschreiben hältst du den Baustein des anderen in Stichwörtern fest. Die W-Fragen helfen dir, nichts Wichtiges zu vergessen.</p></div>
+<div class="explainer-block" data-block="regel/1" data-block-id="b047c145" data-block-type="text" data-block-order="2">
+<div class="block-text"><p>Beim Mitschreiben hältst du den Baustein des anderen in Stichwörtern fest. Die W-Fragen helfen dir, nichts Wichtiges zu vergessen. Nicht alles ist wichtig: „Guten Morgen!“ notierst du nicht.</p></div>
 </div>
 <div class="explainer-block" data-block="regel/2" data-block-id="686b32f3" data-block-type="text" data-block-order="3">
 <div class="block-text"><p>Beispiel: „Am Freitag fährt unsere Klasse ins Museum, weil wir in Bio die Dinos durchnehmen. Treffpunkt ist um acht Uhr am Bahnhof.“</p></div>
@@ -107,8 +107,8 @@
 </section>
 <section class="explainer-section">
 <h2 id="uebung">Übungen</h2>
-<div class="explainer-block" data-block="uebung/1" data-block-id="b8a2056c" data-block-type="text" data-block-order="7">
-<div class="block-text"><p>Lies den Text einmal. Dann verbirg ihn und schreib mit, was du noch weißt. Erst dann beantworte die Fragen.</p></div>
+<div class="explainer-block" data-block="uebung/1" data-block-id="16cf9e5c" data-block-type="text" data-block-order="7">
+<div class="block-text"><p>Lies Zeile für Zeile und notiere dabei Stichwörter. Dann verbirg den Text und beantworte die Fragen mit deinen Notizen.</p></div>
 </div>
 <div class="explainer-block" data-block="uebung/2" data-block-id="e800ab7f" data-block-type="vue-component" data-block-order="8">
 <div class="explainer-component" id="ms-text" data-component="Hoertext" data-island="ms-text-">
@@ -117,37 +117,90 @@
 <script type="application/json" class="explainer-component-props">{"zeilen":["Guten Morgen! Am Dienstag macht unsere Klasse einen Ausflug in den Tierpark.","Wir treffen uns um Viertel vor neun am Haupteingang der Schule. Der Bus fährt genau um neun.","Bringt eine Trinkflasche und feste Schuhe mit. Geld für Eis ist nicht nötig, das Eis gibt es von der Klassenkasse.","Wir sind um halb drei zurück, weil die Führung bei den Wölfen erst mittags beginnt."],"texte":{"zeigen":"Text zeigen","verbergen":"Text verbergen","verborgen":"Der Text ist verborgen. Schreib jetzt mit, was du noch weißt."}}</script>
 </div>
 </div>
-<div class="explainer-block" data-block="uebung/3" data-block-id="31a56ca0" data-block-type="matching" data-block-order="9">
-<div class="explainer-exercise explainer-question" id="ms-raster">
+<div class="explainer-block" data-block="uebung/3" data-block-id="920b33e0" data-block-type="open-task" data-block-order="9">
+<div class="explainer-exercise explainer-open-task" id="ms-notiz" data-storage="deutsch-miteinander-sprechen-und-ueberzeugen">
+<p class="explainer-exercise-label">Offene Aufgabe</p>
+<div class="explainer-open-task-text"><p>Schreib den Text über den Ausflug in Stichwörtern mit.</p></div>
+<div class="explainer-open-live" hidden></div>
+<div class="explainer-open-points">
+<p class="explainer-open-points-intro">Eine gute Antwort enthält:</p>
+<ul><li>Ich habe notiert, wann und wo wir uns treffen und was ich mitbringe. <a class="explainer-open-source" href="../../zuhoeren/mitschreiben/#regel">Nachlesen</a></li><li>Nebensachen wie „Guten Morgen“ stehen nicht in meiner Notiz. <a class="explainer-open-source" href="../../zuhoeren/mitschreiben/#regel">Nachlesen</a></li></ul>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<div class="explainer-open-solution"><p>Di Tierpark · 8:45 Haupteingang, Bus 9:00 · Flasche, feste Schuhe · kein Geld nötig · zurück 14:30 (Wölfe erst mittags)</p></div>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"open","lang":"de","id":"ms-notiz","task":"\u003cp>Schreib den Text über den Ausflug in Stichwörtern mit.\u003c/p>","answer":["text","photo"],"points":[{"text":"Ich habe notiert, wann und wo wir uns treffen und was ich mitbringe.","kind":"content","href":"../../zuhoeren/mitschreiben/#regel"},{"text":"Nebensachen wie „Guten Morgen“ stehen nicht in meiner Notiz.","kind":"content","href":"../../zuhoeren/mitschreiben/#regel"}],"solution":"\u003cp>Di Tierpark · 8:45 Haupteingang, Bus 9:00 · Flasche, feste Schuhe · kein Geld nötig · zurück 14:30 (Wölfe erst mittags)\u003c/p>"}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/4" data-block-id="c5789240" data-block-type="single-choice" data-block-order="10">
+<div class="explainer-exercise explainer-question" id="ms-zeit">
 <p class="explainer-exercise-label">Aufgabe</p>
-<div class="question" id="frage-ms-raster" data-id="ms-raster" data-type="matching">
+<div class="question" id="frage-ms-zeit" data-id="ms-zeit" data-type="single-choice">
 <form class="question-form" novalidate>
 <fieldset>
-<legend class="question-text">Ordne jeder W-Frage die Notiz zu, die sie beantwortet.</legend>
-<p class="question-hint">Wähle zu jedem Eintrag das Passende.</p>
-<ul class="question-pairs">
-<li><label><span>Wann treffen?</span> <select name="frage-ms-raster-0" data-left="0"><option value="">bitte wählen</option><option value="3">Wolfsführung erst mittags</option><option value="1">Haupteingang Schule</option><option value="2">Flasche, feste Schuhe</option><option value="0">Di, 8:45</option></select></label></li>
-<li><label><span>Wo treffen?</span> <select name="frage-ms-raster-1" data-left="1"><option value="">bitte wählen</option><option value="3">Wolfsführung erst mittags</option><option value="1">Haupteingang Schule</option><option value="2">Flasche, feste Schuhe</option><option value="0">Di, 8:45</option></select></label></li>
-<li><label><span>Was mitbringen?</span> <select name="frage-ms-raster-2" data-left="2"><option value="">bitte wählen</option><option value="3">Wolfsführung erst mittags</option><option value="1">Haupteingang Schule</option><option value="2">Flasche, feste Schuhe</option><option value="0">Di, 8:45</option></select></label></li>
-<li><label><span>Warum erst um halb drei zurück?</span> <select name="frage-ms-raster-3" data-left="3"><option value="">bitte wählen</option><option value="3">Wolfsführung erst mittags</option><option value="1">Haupteingang Schule</option><option value="2">Flasche, feste Schuhe</option><option value="0">Di, 8:45</option></select></label></li>
-</ul>
+<legend class="question-text">Wann musst du am Haupteingang sein?</legend>
+<label class="question-option"><input type="radio" name="frage-ms-zeit" value="2"> <span>Um 8:45 Uhr</span></label>
+<label class="question-option"><input type="radio" name="frage-ms-zeit" value="1"> <span>Um 9:15 Uhr</span></label>
+<label class="question-option"><input type="radio" name="frage-ms-zeit" value="0"> <span>Um 9:00 Uhr</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
-<p><strong>Richtige Antwort:</strong> Wann treffen? – Di, 8:45; Wo treffen? – Haupteingang Schule; Was mitbringen? – Flasche, feste Schuhe; Warum erst um halb drei zurück? – Wolfsführung erst mittags</p>
-<p class="question-explanation">Jede Notiz beantwortet genau eine W-Frage. Fehlt eine, weißt du beim Nachlesen nicht alles.</p>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="2"><p class="question-info-head"><strong>Um 8:45 Uhr</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Viertel vor neun.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>Um 9:15 Uhr</strong></p><p>Dann ist der Bus weg.</p></li>
+<li class="question-info" data-option="0"><p class="question-info-head"><strong>Um 9:00 Uhr</strong></p><p>Da fährt schon der Bus.</p></li>
+</ul>
+<p class="question-explanation">Treffen und Abfahrt sind zwei verschiedene Zeiten.</p>
 </div>
 <p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
 </form>
 </div>
 <details class="explainer-solution"><summary>Lösung</summary>
-<p><strong>Richtige Antwort:</strong> Wann treffen? – Di, 8:45; Wo treffen? – Haupteingang Schule; Was mitbringen? – Flasche, feste Schuhe; Warum erst um halb drei zurück? – Wolfsführung erst mittags</p>
-<p class="question-explanation">Jede Notiz beantwortet genau eine W-Frage. Fehlt eine, weißt du beim Nachlesen nicht alles.</p>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="2"><p class="question-info-head"><strong>Um 8:45 Uhr</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Viertel vor neun.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>Um 9:15 Uhr</strong></p><p>Dann ist der Bus weg.</p></li>
+<li class="question-info" data-option="0"><p class="question-info-head"><strong>Um 9:00 Uhr</strong></p><p>Da fährt schon der Bus.</p></li>
+</ul>
+<p class="question-explanation">Treffen und Abfahrt sind zwei verschiedene Zeiten.</p>
 </details>
-<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"ms-raster","text":"Ordne jeder W-Frage die Notiz zu, die sie beantwortet.","explanation":"Jede Notiz beantwortet genau eine W-Frage. Fehlt eine, weißt du beim Nachlesen nicht alles.","links":[],"type":"matching","pairs":[{"left":"Wann treffen?","right":"Di, 8:45"},{"left":"Wo treffen?","right":"Haupteingang Schule"},{"left":"Was mitbringen?","right":"Flasche, feste Schuhe"},{"left":"Warum erst um halb drei zurück?","right":"Wolfsführung erst mittags"}]},"rendered":{}}</script>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"ms-zeit","text":"Wann musst du am Haupteingang sein?","explanation":"Treffen und Abfahrt sind zwei verschiedene Zeiten.","links":[],"type":"single-choice","options":[{"text":"Um 9:00 Uhr","correct":false,"info":"Da fährt schon der Bus."},{"text":"Um 9:15 Uhr","correct":false,"info":"Dann ist der Bus weg."},{"text":"Um 8:45 Uhr","correct":true,"info":"Viertel vor neun."}]},"rendered":{}}</script>
 </div>
 </div>
-<div class="explainer-block" data-block="uebung/4" data-block-id="5305d246" data-block-type="single-choice" data-block-order="10">
+<div class="explainer-block" data-block="uebung/5" data-block-id="8356eeba" data-block-type="single-choice" data-block-order="11">
+<div class="explainer-exercise explainer-question" id="ms-geld">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-ms-geld" data-id="ms-geld" data-type="single-choice">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Brauchst du Geld?</legend>
+<label class="question-option"><input type="radio" name="frage-ms-geld" value="0"> <span>Ja, für ein Eis im Tierpark.</span></label>
+<label class="question-option"><input type="radio" name="frage-ms-geld" value="2"> <span>Ja, für die Fahrt mit dem Bus.</span></label>
+<label class="question-option"><input type="radio" name="frage-ms-geld" value="1"> <span>Nein, das Eis bezahlt die Klassenkasse.</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<ul class="question-infos">
+<li class="question-info" data-option="0"><p class="question-info-head"><strong>Ja, für ein Eis im Tierpark.</strong></p><p>Das Eis gibt es von der Klassenkasse.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>Ja, für die Fahrt mit dem Bus.</strong></p><p>Von Busgeld war keine Rede.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>Nein, das Eis bezahlt die Klassenkasse.</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Geld für Eis ist nicht nötig.</p></li>
+</ul>
+<p class="question-explanation">Auch was man nicht braucht, lohnt eine kurze Notiz.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<ul class="question-infos">
+<li class="question-info" data-option="0"><p class="question-info-head"><strong>Ja, für ein Eis im Tierpark.</strong></p><p>Das Eis gibt es von der Klassenkasse.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>Ja, für die Fahrt mit dem Bus.</strong></p><p>Von Busgeld war keine Rede.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>Nein, das Eis bezahlt die Klassenkasse.</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Geld für Eis ist nicht nötig.</p></li>
+</ul>
+<p class="question-explanation">Auch was man nicht braucht, lohnt eine kurze Notiz.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"ms-geld","text":"Brauchst du Geld?","explanation":"Auch was man nicht braucht, lohnt eine kurze Notiz.","links":[],"type":"single-choice","options":[{"text":"Ja, für ein Eis im Tierpark.","correct":false,"info":"Das Eis gibt es von der Klassenkasse."},{"text":"Nein, das Eis bezahlt die Klassenkasse.","correct":true,"info":"Geld für Eis ist nicht nötig."},{"text":"Ja, für die Fahrt mit dem Bus.","correct":false,"info":"Von Busgeld war keine Rede."}]},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/6" data-block-id="5305d246" data-block-type="single-choice" data-block-order="12">
 <div class="explainer-exercise explainer-question" id="ms-luecke">
 <p class="explainer-exercise-label">Aufgabe</p>
 <div class="question" id="frage-ms-luecke" data-id="ms-luecke" data-type="single-choice">
@@ -181,7 +234,7 @@
 <script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"ms-luecke","text":"Jon hat notiert: „Di, Tierpark, Flasche, Schuhe, halb drei zurück.“ Welche wichtige Angabe aus dem Text fehlt in seinen Notizen?","explanation":"Prüfe deine Notizen mit den W-Fragen, bevor du sie weglegst.","links":[],"type":"single-choice","options":[{"text":"Wie lange die Führung dauert","correct":false,"info":"Das wurde im Text gar nicht gesagt."},{"text":"Was man mitbringen soll","correct":false,"info":"Flasche und Schuhe stehen da."},{"text":"Wann und wo man sich trifft","correct":true,"info":"Ohne Uhrzeit und Ort verpasst Jon den Bus."}]},"rendered":{}}</script>
 </div>
 </div>
-<div class="explainer-block" data-block="uebung/5" data-block-id="aefcbd4a" data-block-type="single-choice" data-block-order="11">
+<div class="explainer-block" data-block="uebung/7" data-block-id="51547bd6" data-block-type="single-choice" data-block-order="13">
 <div class="explainer-exercise explainer-question" id="ms-kurz">
 <p class="explainer-exercise-label">Aufgabe</p>
 <div class="question" id="frage-ms-kurz" data-id="ms-kurz" data-type="single-choice">
@@ -189,15 +242,15 @@
 <fieldset>
 <legend class="question-text">Die Lehrerin sagt: „Am Ende des Monats müssen alle das Buch gelesen und eine Frage dazu mitgebracht haben.“ Welche Notiz ist die beste?</legend>
 <label class="question-option"><input type="radio" name="frage-ms-kurz" value="0"> <span>Buch, lesen, dann reden</span></label>
-<label class="question-option"><input type="radio" name="frage-ms-kurz" value="2"> <span>Am Ende des Monats müssen alle das Buch gelesen haben</span></label>
-<label class="question-option"><input type="radio" name="frage-ms-kurz" value="1"> <span>Monatsende: Buch lesen + 1 Frage</span></label>
+<label class="question-option"><input type="radio" name="frage-ms-kurz" value="2"> <span>Monatsende: Buch lesen + 1 Frage</span></label>
+<label class="question-option"><input type="radio" name="frage-ms-kurz" value="1"> <span>Am Ende des Monats müssen alle das Buch gelesen haben</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
 <li class="question-info" data-option="0"><p class="question-info-head"><strong>Buch, lesen, dann reden</strong></p><p>Der Termin und die Frage fehlen.</p></li>
-<li class="question-info" data-option="2"><p class="question-info-head"><strong>Am Ende des Monats müssen alle das Buch gelesen haben</strong></p><p>Das ist fast der ganze Satz, und die Frage fehlt trotzdem.</p></li>
-<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>Monatsende: Buch lesen + 1 Frage</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Wann, was und wie viele Fragen stehen da.</p></li>
+<li class="question-info question-info-right" data-option="2"><p class="question-info-head"><strong>Monatsende: Buch lesen + 1 Frage</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Wann, was und wie viele Fragen stehen da.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>Am Ende des Monats müssen alle das Buch gelesen haben</strong></p><p>Das ist fast der ganze Satz, und die Frage fehlt trotzdem.</p></li>
 </ul>
 <p class="question-explanation">Stichwörter, Zeichen wie + und der Termin reichen.</p>
 </div>
@@ -207,25 +260,59 @@
 <details class="explainer-solution"><summary>Lösung</summary>
 <ul class="question-infos">
 <li class="question-info" data-option="0"><p class="question-info-head"><strong>Buch, lesen, dann reden</strong></p><p>Der Termin und die Frage fehlen.</p></li>
-<li class="question-info" data-option="2"><p class="question-info-head"><strong>Am Ende des Monats müssen alle das Buch gelesen haben</strong></p><p>Das ist fast der ganze Satz, und die Frage fehlt trotzdem.</p></li>
-<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>Monatsende: Buch lesen + 1 Frage</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Wann, was und wie viele Fragen stehen da.</p></li>
+<li class="question-info question-info-right" data-option="2"><p class="question-info-head"><strong>Monatsende: Buch lesen + 1 Frage</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Wann, was und wie viele Fragen stehen da.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>Am Ende des Monats müssen alle das Buch gelesen haben</strong></p><p>Das ist fast der ganze Satz, und die Frage fehlt trotzdem.</p></li>
 </ul>
 <p class="question-explanation">Stichwörter, Zeichen wie + und der Termin reichen.</p>
 </details>
-<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"ms-kurz","text":"Die Lehrerin sagt: „Am Ende des Monats müssen alle das Buch gelesen und eine Frage dazu mitgebracht haben.“ Welche Notiz ist die beste?","explanation":"Stichwörter, Zeichen wie + und der Termin reichen.","links":[],"type":"single-choice","options":[{"text":"Buch, lesen, dann reden","correct":false,"info":"Der Termin und die Frage fehlen."},{"text":"Monatsende: Buch lesen + 1 Frage","correct":true,"info":"Wann, was und wie viele Fragen stehen da."},{"text":"Am Ende des Monats müssen alle das Buch gelesen haben","correct":false,"info":"Das ist fast der ganze Satz, und die Frage fehlt trotzdem."}]},"rendered":{}}</script>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"ms-kurz","text":"Die Lehrerin sagt: „Am Ende des Monats müssen alle das Buch gelesen und eine Frage dazu mitgebracht haben.“ Welche Notiz ist die beste?","explanation":"Stichwörter, Zeichen wie + und der Termin reichen.","links":[],"type":"single-choice","options":[{"text":"Buch, lesen, dann reden","correct":false,"info":"Der Termin und die Frage fehlen."},{"text":"Am Ende des Monats müssen alle das Buch gelesen haben","correct":false,"info":"Das ist fast der ganze Satz, und die Frage fehlt trotzdem."},{"text":"Monatsende: Buch lesen + 1 Frage","correct":true,"info":"Wann, was und wie viele Fragen stehen da."}]},"rendered":{}}</script>
 </div>
 </div>
-<div class="explainer-block" data-block="uebung/6" data-block-id="855840f8" data-block-type="text" data-block-order="12">
+<div class="explainer-block" data-block="uebung/8" data-block-id="70a838db" data-block-type="single-choice" data-block-order="14">
+<div class="explainer-exercise explainer-question" id="ms-weg">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-ms-weg" data-id="ms-weg" data-type="single-choice">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Was aus dem ersten Text gehört nicht in deine Notiz?</legend>
+<label class="question-option"><input type="radio" name="frage-ms-weg" value="2"> <span>Trinkflasche mitbringen</span></label>
+<label class="question-option"><input type="radio" name="frage-ms-weg" value="0"> <span>Guten Morgen!</span></label>
+<label class="question-option"><input type="radio" name="frage-ms-weg" value="1"> <span>Treffen um Viertel vor neun</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<ul class="question-infos">
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>Trinkflasche mitbringen</strong></p><p>Das musst du zu Hause noch wissen.</p></li>
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Guten Morgen!</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Ein Gruß sagt nichts, was du später brauchst.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>Treffen um Viertel vor neun</strong></p><p>Ohne die Zeit verpasst du den Bus.</p></li>
+</ul>
+<p class="question-explanation">Frag bei jeder Angabe: Brauche ich sie später?</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<ul class="question-infos">
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>Trinkflasche mitbringen</strong></p><p>Das musst du zu Hause noch wissen.</p></li>
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Guten Morgen!</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Ein Gruß sagt nichts, was du später brauchst.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>Treffen um Viertel vor neun</strong></p><p>Ohne die Zeit verpasst du den Bus.</p></li>
+</ul>
+<p class="question-explanation">Frag bei jeder Angabe: Brauche ich sie später?</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"ms-weg","text":"Was aus dem ersten Text gehört nicht in deine Notiz?","explanation":"Frag bei jeder Angabe: Brauche ich sie später?","links":[],"type":"single-choice","options":[{"text":"Guten Morgen!","correct":true,"info":"Ein Gruß sagt nichts, was du später brauchst."},{"text":"Treffen um Viertel vor neun","correct":false,"info":"Ohne die Zeit verpasst du den Bus."},{"text":"Trinkflasche mitbringen","correct":false,"info":"Das musst du zu Hause noch wissen."}]},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/9" data-block-id="855840f8" data-block-type="text" data-block-order="15">
 <div class="block-text"><p>Noch ein Text zum Mitschreiben. Lies ihn, verbirg ihn und schreib dann.</p></div>
 </div>
-<div class="explainer-block" data-block="uebung/7" data-block-id="320274e1" data-block-type="vue-component" data-block-order="13">
+<div class="explainer-block" data-block="uebung/10" data-block-id="cbfc91f8" data-block-type="vue-component" data-block-order="16">
 <div class="explainer-component" id="ms-text2" data-component="Hoertext" data-island="ms-text2-">
 <div class="explainer-island" hidden><div class="hoertext" data-v-9d03e137><button type="button" class="knopf" aria-expanded="false" data-v-9d03e137>Text zeigen</button><!----></div></div>
-<div class="explainer-nojs"><p>Das Sportfest ist am 12. Juni auf der Wiese hinter der Halle. Jede Klasse bringt zwei Seile mit. Bei Regen findet es in der Halle statt.</p></div>
-<script type="application/json" class="explainer-component-props">{"zeilen":["Das Sportfest ist am 12. Juni auf der Wiese hinter der Halle.","Jede Klasse bringt zwei Seile mit. Bei Regen findet es in der Halle statt."],"texte":{"zeigen":"Text zeigen","verbergen":"Text verbergen","verborgen":"Der Text ist verborgen. Schreib jetzt mit, was du noch weißt."}}</script>
+<div class="explainer-nojs"><p>Also, hört mal kurz zu, es geht um unser Sportfest. Es ist am 12. Juni auf der Wiese hinter der Halle, und wir beginnen um halb neun. Letztes Jahr war es übrigens ziemlich heiß. Jede Klasse bringt zwei Seile mit, weil die Halle keine mehr hat. Zieht Turnschuhe an und packt Sonnencreme ein. Bei Regen findet das Fest in der Halle statt.</p></div>
+<script type="application/json" class="explainer-component-props">{"zeilen":["Also, hört mal kurz zu, es geht um unser Sportfest.","Es ist am 12. Juni auf der Wiese hinter der Halle, und wir beginnen um halb neun.","Letztes Jahr war es übrigens ziemlich heiß.","Jede Klasse bringt zwei Seile mit, weil die Halle keine mehr hat.","Zieht Turnschuhe an und packt Sonnencreme ein.","Bei Regen findet das Fest in der Halle statt."],"texte":{"zeigen":"Text zeigen","verbergen":"Text verbergen","verborgen":"Der Text ist verborgen. Schreib jetzt mit, was du noch weißt."}}</script>
 </div>
 </div>
-<div class="explainer-block" data-block="uebung/8" data-block-id="b80c9a8e" data-block-type="open-task" data-block-order="14">
+<div class="explainer-block" data-block="uebung/11" data-block-id="21c84b80" data-block-type="open-task" data-block-order="17">
 <div class="explainer-exercise explainer-open-task" id="ms-eigene" data-storage="deutsch-miteinander-sprechen-und-ueberzeugen">
 <p class="explainer-exercise-label">Offene Aufgabe</p>
 <div class="explainer-open-task-text"><p>Schreib den Text über das Sportfest in Stichwörtern mit.</p></div>
@@ -235,12 +322,12 @@
 <ul><li>Ich habe notiert, wann und wo das Fest ist und was man mitbringen soll. <a class="explainer-open-source" href="../../zuhoeren/mitschreiben/#regel">Nachlesen</a></li><li>Ich habe an den Fall „Regen“ gedacht. <a class="explainer-open-source" href="../../zuhoeren/mitschreiben/#regel">Nachlesen</a></li><li>Ich habe Stichwörter statt ganzer Sätze geschrieben. <span class="explainer-open-kind">(Form)</span></li></ul>
 </div>
 <details class="explainer-solution"><summary>Lösung</summary>
-<div class="explainer-open-solution"><p>12.6., Wiese hinter Halle · je Klasse 2 Seile · Regen → Halle</p></div>
+<div class="explainer-open-solution"><p>12.6., 8:30, Wiese hinter Halle · je Klasse 2 Seile (Halle hat keine) · Turnschuhe, Sonnencreme · Regen → Halle</p></div>
 </details>
-<script type="application/json" class="explainer-exercise-data">{"kind":"open","lang":"de","id":"ms-eigene","task":"\u003cp>Schreib den Text über das Sportfest in Stichwörtern mit.\u003c/p>","answer":["text","photo"],"points":[{"text":"Ich habe notiert, wann und wo das Fest ist und was man mitbringen soll.","kind":"content","href":"../../zuhoeren/mitschreiben/#regel"},{"text":"Ich habe an den Fall „Regen“ gedacht.","kind":"content","href":"../../zuhoeren/mitschreiben/#regel"},{"text":"Ich habe Stichwörter statt ganzer Sätze geschrieben.","kind":"form"}],"solution":"\u003cp>12.6., Wiese hinter Halle · je Klasse 2 Seile · Regen → Halle\u003c/p>"}</script>
+<script type="application/json" class="explainer-exercise-data">{"kind":"open","lang":"de","id":"ms-eigene","task":"\u003cp>Schreib den Text über das Sportfest in Stichwörtern mit.\u003c/p>","answer":["text","photo"],"points":[{"text":"Ich habe notiert, wann und wo das Fest ist und was man mitbringen soll.","kind":"content","href":"../../zuhoeren/mitschreiben/#regel"},{"text":"Ich habe an den Fall „Regen“ gedacht.","kind":"content","href":"../../zuhoeren/mitschreiben/#regel"},{"text":"Ich habe Stichwörter statt ganzer Sätze geschrieben.","kind":"form"}],"solution":"\u003cp>12.6., 8:30, Wiese hinter Halle · je Klasse 2 Seile (Halle hat keine) · Turnschuhe, Sonnencreme · Regen → Halle\u003c/p>"}</script>
 </div>
 </div>
-<div class="explainer-block" data-block="uebung/9" data-block-id="4ef11c07" data-block-type="text" data-block-order="15">
+<div class="explainer-block" data-block="uebung/12" data-block-id="4ef11c07" data-block-type="text" data-block-order="18">
 <div class="block-text"><p>Du kannst jetzt zuhören und festhalten. Im nächsten Kapitel baust du deine eigene Meinung dazu.</p></div>
 </div>
 </section>
@@ -285,7 +372,7 @@
 <span class="explainer-feedback-local">Nur in diesem Browser gespeichert</span>
 <button type="button" class="explainer-feedback-off">Beenden</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"deutsch-miteinander-sprechen-und-ueberzeugen","app":"Miteinander sprechen und überzeugen","root":"../../","repository":"lernapps/deutsch-miteinander-sprechen-und-ueberzeugen","revision":"f8a44c6","page":{"title":"Mitschreiben","order":2}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"deutsch-miteinander-sprechen-und-ueberzeugen","app":"Miteinander sprechen und überzeugen","root":"../../","repository":"lernapps/deutsch-miteinander-sprechen-und-ueberzeugen","revision":"7ddd0f7","page":{"title":"Mitschreiben","order":2}}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>Eine Erklär-App auf lernapps.net · <a href="https://lernapps.net/imprint/">Impressum</a> · <a href="https://lernapps.net/privacy/">Datenschutz</a></p></footer>
