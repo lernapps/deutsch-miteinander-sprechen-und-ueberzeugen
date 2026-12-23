@@ -1,7 +1,7 @@
 <script setup lang="ts">
 // K-10 Argumentationsbaukasten, zuerst gebaut in lernapps/deutsch-miteinander-sprechen-und-ueberzeugen (siehe
 // Argumentbaukasten.ts). Stecken: Baustein antippen, dann den Slot. Waage, Prüfen und Sortieren: Knöpfe je Zeile.
-import { computed, ref, watch } from "vue";
+import { computed, nextTick, ref, watch } from "vue";
 import {
   aufgabenText,
   generate,
@@ -127,6 +127,14 @@ function slotTippen(slot: Slot): void {
   setzen(neu);
 }
 
+const wurzel = ref<HTMLElement | null>(null);
+
+/** Ablegen über die Knöpfe unter der Karte: Der Fokus geht zum nächsten Baustein, sonst fiele er auf die Seite. */
+function ablegenDirekt(slot: Slot): void {
+  slotTippen(slot);
+  void nextTick(() => wurzel.value?.querySelector<HTMLElement>("button.karte")?.focus());
+}
+
 const schale = (seite: string) => task.value.karten.filter((b) => wahl.value[b.argumentId] === seite);
 const summe = (seite: string) => schale(seite).reduce((s, b) => s + (b.gewicht ?? 1), 0);
 const neigung = computed(() => {
@@ -143,7 +151,7 @@ const winkel = computed(() => Math.max(-9, Math.min(9, (summe("contra") - summe(
 </script>
 
 <template>
-  <div class="baukasten" @keydown.escape="gewaehlt = undefined">
+  <div ref="wurzel" class="baukasten" @keydown.escape="gewaehlt = undefined">
     <p>{{ titel }}</p>
 
     <div v-if="task.modus === 'stecken'" class="bau">
@@ -173,7 +181,7 @@ const winkel = computed(() => Math.max(-9, Math.min(9, (summe("contra") - summe(
             </button>
             <!-- die Plätze gleich unter der Karte: am Handy muss man nicht hochscrollen -->
             <span v-if="gewaehlt === b.id" class="knoepfe direkt">
-              <button v-for="s in SLOTS" :key="s" type="button" class="wahl" @click="slotTippen(s)">
+              <button v-for="s in SLOTS" :key="s" type="button" class="wahl" @click="ablegenDirekt(s)">
                 {{ slotName(t, s) }}
               </button>
             </span>

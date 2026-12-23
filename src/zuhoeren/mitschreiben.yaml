@@ -29,7 +29,7 @@ blocks:
     title: Stichwörter und W-Fragen
     blocks:
       - type: text
-        text: "Beim Mitschreiben hältst du den Baustein des anderen in Stichwörtern fest. Die W-Fragen helfen dir, nichts Wichtiges zu vergessen. Nicht alles ist wichtig: „Guten Morgen!“ notierst du nicht."
+        text: "Beim Mitschreiben hältst du den Baustein des anderen in Stichwörtern fest. Die W-Fragen helfen dir, nichts Wichtiges zu vergessen. Nicht alles ist wichtig: „Schön, dass ihr alle da seid“ notierst du nicht."
       - type: text
         text: "Beispiel: „Am Freitag fährt unsere Klasse ins Museum, weil wir in Bio die Dinos durchnehmen. Treffpunkt ist um acht Uhr am Bahnhof.“"
       - type: table

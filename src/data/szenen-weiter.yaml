@@ -15,7 +15,7 @@
   gruende:
     - "Er geht auf beide Anliegen ein."
     - "Er klingt ruhig und freundlich."
-    - "Er beendet den Streit schnell."
+    - "Er sorgt dafür, dass beide schnell Ruhe haben."
 - id: tablet
   frage: "Zwei Geschwister wollen das Tablet. Was sagt Sina jetzt am besten?"
   hinweis: "Frag: Lernt der andere aus dem Satz, was du brauchst?"
@@ -31,7 +31,7 @@
   gruende:
     - "Er geht auf beide Anliegen ein."
     - "Er klingt nett und ohne Vorwurf."
-    - "Er lässt keine Diskussion mehr zu."
+    - "Er sorgt dafür, dass beide nicht mehr diskutieren."
 - id: gruppe
   frage: "Gruppenarbeit: Lea hat allein weitergemacht. Was sagt Jon jetzt am besten?"
   hinweis: "Frag: Klärt der Satz, was passiert ist, oder verteilt er Schuld?"
@@ -47,7 +47,7 @@
   gruende:
     - "Er nutzt das neue Wissen für einen nächsten Schritt für alle gemeinsam."
     - "Er klingt ruhig und freundlich."
-    - "Er beendet das Gespräch schnell."
+    - "Er sorgt dafür, dass beide nicht mehr darüber reden."
 - id: fussball
   frage: "Zwei Klassen wollen auf das Feld. Was sagt Emil jetzt am besten?"
   hinweis: "Frag: Haben am Ende beide Gruppen etwas davon?"
@@ -63,4 +63,4 @@
   gruende:
     - "Er gibt beiden Gruppen Zeit auf dem Feld."
     - "Er klingt fair und höflich."
-    - "Er beendet den Streit noch in dieser Pause."
+    - "Er sorgt dafür, dass beide Gruppen sofort Ruhe geben."
