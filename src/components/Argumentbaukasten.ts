@@ -197,7 +197,7 @@ export function generate(seed: number, props: Props): Task {
       belegt.begruendung = gBsp;
     } else if (art === "beispiel-fremd") {
       fehler = "beispiel";
-      belegt.beispiel = zBsp;
+      belegt.beispiel = gBsp;
     } else {
       fehler = "beispiel";
       belegt.beispiel = waehle(stoerer, next);

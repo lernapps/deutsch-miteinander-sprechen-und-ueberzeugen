@@ -1,10 +1,10 @@
 # Texte des Argumentationsbaukastens (K-10). Ein Datensatz.
-- aufgabeStecken: "Steck ein Argument zur Frage „{frage}“. Such dir dafür oder dagegen aus. Tippe einen Baustein an, dann den Platz."
-  aufgabeSteckenPro: "Frage: „{frage}“ Du bist dafür. Steck ein Argument. Tippe einen Baustein an, dann den Platz."
-  aufgabeSteckenContra: "Frage: „{frage}“ Du bist dagegen. Steck ein Argument. Tippe einen Baustein an, dann den Platz."
+- aufgabeStecken: "Steck ein Argument zur Frage „{frage}“. Such dir dafür oder dagegen aus. Tippe einen Baustein an, dann ein Feld. Bausteine bleiben übrig, und es gibt mehr als eine Lösung."
+  aufgabeSteckenPro: "Frage: „{frage}“ Du bist dafür. Tippe einen Baustein an, dann ein Feld. Ein volles Feld leerst du durch Antippen. Bausteine bleiben übrig, und es gibt mehr als eine Lösung."
+  aufgabeSteckenContra: "Frage: „{frage}“ Du bist dagegen. Tippe einen Baustein an, dann ein Feld. Ein volles Feld leerst du durch Antippen. Bausteine bleiben übrig, und es gibt mehr als eine Lösung."
   aufgabeWaage: "Frage: „{frage}“ Leg jeden Grund auf die Waage: Spricht er dafür (Pro) oder dagegen (Contra)?"
-  aufgabePruefen: "Tausche nur einen Teil aus, damit alles zusammenpasst. Welchen?"
-  aufgabeSortieren: "Frage: „{frage}“ Was ist jeder Satz?"
+  aufgabePruefen: "Ein Teil dieses Arguments passt nicht zu den anderen. Welcher?"
+  aufgabeSortieren: "Frage: „{frage}“ Was ist jeder Satz? Die Sätze kommen von beiden Seiten, und jede Art kommt zweimal vor."
   vorrat: Bausteine
   argument: Dein Argument
   leer: "(leer)"
@@ -14,7 +14,7 @@
   slotBegruendung: Begründung
   frageBegruendung: Warum?
   slotBeispiel: Beispiel
-  frageBeispiel: Woran sieht man das?
+  frageBeispiel: "Woran sieht man, dass das stimmt?"
   seiteFuer: "Das Argument soll dafür sein: „{frage}“"
   seiteGegen: "Das Argument soll dagegen sein: „{frage}“"
   waagePro: Pro
@@ -26,14 +26,14 @@
   typBeispiel: Beispiel
   typStoerer: Überredung
   waehlen: "{slot} passt nicht"
-  unbeantwortet: Fülle alles aus. Dann kannst du prüfen.
-  falschTyp: "Platz {slot}: Frag dich „{frage}“. Der Satz „{text}“ beantwortet das nicht. Er ist eine andere Art Baustein."
+  unbeantwortet: "Wähle erst alles aus. Dann kannst du prüfen."
+  falschTyp: "Feld {slot}: Frag dich „{frage}“. Der Satz „{text}“ beantwortet das nicht. Er ist ein anderer Baustein."
   falschStoerer: "Das ist Überredung, kein Grund und kein Beispiel: {art}"
-  falschSeite: "Platz {slot}: „{text}“ spricht für die andere Seite. Frag: Passt der Satz zu dem, was du meinst?"
-  falschPaar: "Platz {slot}: „{text}“ erzählt von etwas anderem als deine Begründung. Frag: Zeigt der Fall, dass genau dieser Grund stimmt?"
+  falschSeite: "Feld {slot}: „{text}“ spricht für die andere Seite. Frag: Passt der Satz zu dem, was du meinst?"
+  falschPaar: "Feld {slot}: „{text}“ erzählt von etwas anderem als deine Begründung. Frag: Sieht man daran, dass genau diese Begründung stimmt?"
   falschWaage: "Lies noch einmal: „{text}“ Frag: Macht dieser Grund Lust, dafür zu stimmen, oder dagegen?"
   falschPruefen: "Prüf der Reihe nach: Ist die These eine Meinung? Passt die Begründung zu ihr und antwortet auf „Warum?“ Erst danach: Zeigt das Beispiel genau diese Begründung?"
-  falschSortieren: "Schau dir „{text}“ noch einmal an. These: Was meine ich? Begründung: Warum? Beispiel: ein Fall, in dem man es sieht."
+  falschSortieren: "Schau dir „{text}“ noch einmal an. These: Was meine ich? Begründung: Warum? Beispiel: etwas Erlebtes, an dem man sieht, dass die Begründung stimmt."
   drohung: Der Satz droht. Er sagt nicht, warum.
   schmeichelei: Der Satz schmeichelt. Er sagt nicht, warum.
   versprechen: Der Satz verspricht eine Belohnung. Er sagt nicht, warum.

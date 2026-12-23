@@ -263,6 +263,13 @@ const winkel = computed(() => Math.max(-9, Math.min(9, (summe("contra") - summe(
   }
 }
 
+/* schmal: die Felder stehen über den Bausteinen, damit man sie nach dem Antippen sieht */
+@media (max-width: 29.99rem) {
+  .bau > :last-child {
+    order: -1;
+  }
+}
+
 .kopf {
   font-weight: 700;
   margin: 0 0 0.4rem;

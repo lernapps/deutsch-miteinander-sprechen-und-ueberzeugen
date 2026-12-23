@@ -25,8 +25,8 @@ blocks:
             info: Das sagt, was ein Aquarium bringt. Ben kann prüfen, ob das stimmt.
           - text: Weil mein Onkel auch eins hat.
             correct: false
-            info: Das ist ein Fall, aber kein Grund. Ben weiß noch immer nicht, warum die Klasse eins braucht.
-        explanation: "Auf „Warum?“ antwortet eine Begründung. Dazu passt später ein Beispiel."
+            info: "Auch mit „weil“ ist das kein guter Grund: Dass der Onkel eins hat, sagt nicht, warum die Klasse eins braucht."
+        explanation: Auf „Warum?“ antwortet eine Begründung. Sie sagt, was das Aquarium bringt.
   - type: section
     id: regel
     title: Drei Bausteine
@@ -40,9 +40,13 @@ blocks:
         header: [Baustein und seine Frage, So klingt er]
         rowHeaders: true
         rows:
-          - ["These: Was meine ich?", "Wir sollten ein Aquarium haben."]
-          - ["Begründung: Warum?", "Fische zu beobachten macht ruhig."]
-          - ["Beispiel: Woran sieht man das?", "Beim Zahnarzt schauen alle still ins Becken."]
+          - ["These: Was meine ich?", "Wir sollten eine Lesestunde haben."]
+          - ["Begründung: Warum?", "Wer viel liest, lernt neue Wörter."]
+          - ["Beispiel: Woran sieht man, dass das stimmt?", "Seit dem Piratenbuch weiß Tom, was eine Kombüse ist."]
+      - type: text
+        text: |
+          Die **These** ist deine Meinung in einem Satz. Die **Begründung** sagt, warum. Das **Beispiel** erzählt etwas,
+          das passiert ist, oft mit Namen, Zeit oder Ort.
       - type: definition
         term: Argument
         explanation: These, Begründung und Beispiel, die zusammenpassen.
@@ -51,12 +55,12 @@ blocks:
           Zwischen den Bausteinen stehen **Verbindungswörter**: „weil“ und „denn“ vor der Begründung, „zum Beispiel“
           vor dem Beispiel.
       - type: note
-        title: Zwei Stolpersteine
+        title: Zwei häufige Fehler
         blocks:
           - type: text
             text: |
               Ein **Beispiel** erzählt nur einen Fall, es ersetzt keine Begründung. Und eine Begründung muss zu deiner
-              Seite passen: Wer **dafür** ist, sagt nicht, was dagegen spricht.
+              Meinung passen: Wer **dafür** ist, sagt nicht, was dagegen spricht.
   - type: section
     id: uebung
     title: Übungen
@@ -108,18 +112,18 @@ blocks:
               answer: { "these": "these-pro", "begruendung": "sofa-pro1-e", "beispiel": "sofa-pro1-b" }
       - type: single-choice
         id: mb-verbinden
-        text: "„Die Bücherei sollte länger offen sein. … viele erst nach dem Sport Zeit haben. … mein Bruder, der um vier noch Training hat.“ Welche Wörter passen?"
+        text: "„Die Bücherei sollte länger offen sein, … viele erst nach dem Sport Zeit haben. … hat mein Bruder um vier noch Training.“ Welche Wörter passen?"
         options:
-          - text: "Zum Beispiel / Weil"
+          - text: "zum Beispiel / Weil"
             correct: false
-            info: "Vor dem Grund steht „weil“, vor dem Fall „zum Beispiel“. Hier sind sie vertauscht."
-          - text: "Weil / Dagegen"
+            info: "Vor der Begründung steht „weil“, vor dem Beispiel „zum Beispiel“. Hier sind sie vertauscht."
+          - text: "weil / Dagegen"
             correct: false
-            info: "„Dagegen“ kündigt die Gegenseite an. Der Bruder spricht aber für die These."
-          - text: "Weil / Zum Beispiel"
+            info: "„Dagegen“ kündigt ein Argument der anderen Seite an. Der Bruder stützt aber die Meinung."
+          - text: "weil / Zum Beispiel"
             correct: true
-            info: "„weil“ leitet die Begründung ein, „Zum Beispiel“ den Fall."
-        explanation: Der Nebensatz mit „weil“ sagt, warum. Danach folgt der Fall.
+            info: "„weil“ leitet die Begründung ein, „Zum Beispiel“ das Beispiel."
+        explanation: Der Teilsatz mit „weil“ sagt, warum. Danach folgt ein Beispiel.
       - type: vue-component
         id: mb-pruefen
         component: Argumentbaukasten
@@ -138,11 +142,11 @@ blocks:
         id: mb-beispiel
         task: "Jemand sagt: „Wir sollten im Schulgarten mehr Blumen säen, weil dann Bienen Futter finden.“ Schreib selbst ein Beispiel dazu."
         points:
-          - text: Mein Beispiel erzählt einen Fall mit Ort oder Zeit, etwas, das man sehen kann.
+          - text: Mein Beispiel erzählt etwas, das passiert ist, mit Zeit oder Ort.
             source: /meinung/begruenden/#regel
           - text: Mein Fall zeigt genau die Begründung, dass Bienen Futter finden.
             source: /meinung/begruenden/#regel
-        solution: "Zum Beispiel: „Zum Beispiel saßen im Juni auf unserem Balkon den ganzen Nachmittag Bienen auf dem Lavendel.“"
+        solution: "Ein Beispiel wäre: „Im Juni saßen auf unserem Balkon den ganzen Nachmittag Bienen auf dem Lavendel.“"
       - type: open-task
         id: mb-eigene
         task: "Im Klassenrat: „Sollen wir die Hausaufgabenzeit auf den Vormittag legen?“ Sag deine Meinung laut oder schreib sie auf: These, Begründung, Beispiel."
