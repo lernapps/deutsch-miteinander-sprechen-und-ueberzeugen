@@ -149,19 +149,20 @@ blocks:
         solution: "Ein Beispiel wäre: „Im Juni saßen auf unserem Balkon den ganzen Nachmittag Bienen auf dem Lavendel.“"
       - type: open-task
         id: mb-eigene
-        task: "Im Klassenrat: „Sollen wir die Hausaufgabenzeit auf den Vormittag legen?“ Sag deine Meinung laut oder schreib sie auf: These, Begründung, Beispiel."
+        task: "Im Klassenrat: „Soll es in der Pause ein Handyverbot geben?“ Sag deine Meinung laut oder schreib sie auf: These, Begründung, Beispiel."
         points:
           - text: Meine These sagt klar, ob ich dafür oder dagegen bin.
             source: /meinung/begruenden/#regel
-          - text: Meine Begründung antwortet auf „Warum?“ und passt zu meiner Seite.
+          - text: Meine Begründung antwortet auf „Warum?“ und passt zu meiner Meinung.
             source: /meinung/begruenden/#regel
-          - text: Mein Beispiel zeigt an einem Fall, dass genau diese Begründung stimmt.
+          - text: Mein Beispiel zeigt an etwas Erlebtem, dass genau diese Begründung stimmt.
             source: /meinung/begruenden/#uebung
           - text: Ich habe die Teile mit Wörtern wie „weil“ oder „zum Beispiel“ verbunden.
             kind: form
         solution: |
-          Zum Beispiel: „Ich bin dagegen. Denn am Nachmittag habe ich Zeit, in Ruhe nachzudenken. Gestern habe ich
-          zum Beispiel eine halbe Stunde an einer Matheaufgabe geknobelt, bis ich sie verstanden hatte.“ Oder: „Ich bin dafür, weil zu Hause
-          oft Lärm ist. Bei uns läuft zum Beispiel am Nachmittag immer die Waschmaschine.“
+          Zum Beispiel: „Ich bin für ein Handyverbot, weil man dann mehr miteinander redet. Seit mein Handy in der
+          Pause im Ranzen bleibt, habe ich zwei Kinder aus der Parallelklasse kennengelernt.“ Oder: „Ich bin dagegen,
+          weil man manchmal zu Hause Bescheid geben muss. Letzte Woche fiel die letzte Stunde aus, und ich konnte
+          Papa anrufen.“
       - type: text
         text: "Jetzt kannst du ein Argument bauen. Später lernst du Sätze kennen, die wie Gründe klingen und keine sind."
