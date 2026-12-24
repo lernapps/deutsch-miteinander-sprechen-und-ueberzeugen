@@ -1,0 +1,141 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Konflikte im Gespräch lösen
+description: Ich-Botschaften nutzen, die Anliegen beider Seiten finden und gemeinsam eine Lösung suchen.
+competencies: [konflikte-im-gespraech-loesen]
+scope: |
+  Eine Ich-Botschaft sagt, was bei mir los ist und warum, zum Beispiel „Ich ärgere mich, wenn …, weil …“. Eine
+  Du-Botschaft wirft dem anderen etwas vor, auch in der Form „Ich finde, du bist …“. Hinter einem Streit steht auf
+  jeder Seite ein Anliegen, also das, was jemand braucht oder möchte. Schritte einer Klärung: zur Ruhe kommen, jeder
+  schildert seine Sicht, Anliegen nennen, Lösungen sammeln, eine wählen, die beide annehmen. Gesucht ist keine
+  Siegerin, sondern eine Lösung, die beide tragen. Dabei helfen die Gesprächsregeln.
+blocks:
+  - type: section
+    id: einstieg
+    title: Zwei Sätze
+    blocks:
+      - type: single-choice
+        id: kf-start
+        text: "Ben hat Noors Buch mit nach Hause genommen. Welcher Satz macht einen Streit am ehesten kleiner?"
+        options:
+          - text: "Du nimmst dir einfach, was du willst."
+            correct: false
+            info: Das ist ein Vorwurf. Wer angegriffen wird, verteidigt sich.
+          - text: "Jeder weiß, dass du unzuverlässig bist."
+            correct: false
+            info: "„Jeder weiß“ greift Ben noch stärker an."
+          - text: "Ich habe mein Buch gesucht, weil ich heute lesen wollte."
+            correct: true
+            info: Der Satz sagt, was bei Noor los ist. Darauf kann Ben eingehen.
+        explanation: Wer sagt, was bei ihm los ist, greift nicht an.
+  - type: section
+    id: ich
+    title: Ich-Botschaft
+    blocks:
+      - type: definition
+        term: Ich-Botschaft
+        explanation: "Ein Satz, der sagt, was bei mir los ist: was ich fühle oder brauche und warum."
+      - type: text
+        text: "Auch „Ich bin sauer, weil du immer so geizig bist“ ist eine Du-Botschaft: Das „weil“ urteilt über den anderen, statt zu sagen, was passiert und was du brauchst."
+      - type: definition
+        term: Anliegen
+        explanation: Das, was jemand braucht oder möchte, auch wenn er oder sie es nicht gleich sagt.
+      - type: table
+        caption: Du-Botschaft und Ich-Botschaft
+        header: [Du-Botschaft, Ich-Botschaft]
+        rows:
+          - ["Du bist so laut!", "Ich kann nicht lesen, weil es zu laut ist."]
+          - ["Ich finde, du bist gemein.", "Ich bin traurig, wenn ich nicht mitspielen darf."]
+      - type: text
+        text: |
+          **Eine Lösung für beide** gibt jedem das, was er braucht. Lea will lesen, Jon will rennen.
+
+          - **Gut:** „Ich lese auf der Bank am Zaun, ihr rennt auf der Wiese.“
+          - **Nachgeben:** „Dann lese ich eben nicht.“ Lea verliert.
+          - **Bestimmen oder losen:** Was beide brauchen, bleibt ungehört.
+
+          Frag dich: **Bekommt jeder, was er braucht?**
+      - type: note
+        title: Fünf Schritte zur Klärung
+        blocks:
+          - type: text
+            text: |
+              1. Zur Ruhe kommen: „Warte kurz.“
+              2. Sicht schildern: „Ich habe gesehen, …“
+              3. Anliegen nennen: „Ich brauche …“
+              4. Vorschläge sammeln: „Wir könnten …“
+              5. Wählen: „Passt das für dich?“
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: vue-component
+        id: kf-ich
+        component: Gespraechsszene
+        props:
+          modus: finden
+          szenen: { data: szenen-ich }
+          texte: { data: szenen-texte }
+        examples:
+          accepted:
+            - seed: 1
+              answer: { "zeile": 4 }
+          rejected:
+            - seed: 1
+              answer: { "zeile": 1 }
+      - type: matching
+        id: kf-anliegen
+        text: "Streit in der kurzen Pause: Vorher hatten alle zwei Stunden Mathe, und morgen ist ein Test. Was steckt hinter den Sätzen?"
+        pairs:
+          - left: "„Immer dieses Geschrei!“"
+            right: Ich will in Ruhe noch einmal lernen.
+          - left: "„Du willst uns alles verbieten!“"
+            right: Ich will mich nach dem langen Sitzen bewegen.
+          - left: "„So geht das nicht weiter.“"
+            right: Alle sollen ihre Pause nutzen können.
+          - left: "„Nie fragt mich jemand!“"
+            right: Ich will mitentscheiden.
+        explanation: Hinter einem Vorwurf steckt meist ein Anliegen. Erst wer es hört, findet eine Lösung.
+      - type: ordering
+        id: kf-schritte
+        text: Ordne die Schritte, mit denen Lea und Jon den Streit klären.
+        items:
+          - Beide warten einen Moment, bis sie ruhig sind.
+          - Lea und Jon schildern nacheinander, was passiert ist.
+          - Sie sagen, was sie brauchen.
+          - Sie sammeln Vorschläge für die Pause.
+          - Sie wählen einen Vorschlag, dem beide zustimmen.
+        explanation: Erst Ruhe, dann Sicht, Anliegen, Vorschläge und Wahl.
+      - type: vue-component
+        id: kf-weiter
+        component: Gespraechsszene
+        props:
+          modus: weiter
+          szenen: { data: szenen-weiter }
+          texte: { data: szenen-texte }
+        examples:
+          accepted:
+            - seed: 1
+              answer: { "satz": 0, "grund": 0 }
+          rejected:
+            - seed: 1
+              answer: { "satz": 1, "grund": 0 }
+      - type: open-task
+        id: kf-umschreiben
+        task: |
+          Mira baut am Basteltisch einen Papierturm. Tim schneidet am selben Tisch einen großen Bogen und stößt den Turm
+          zweimal um. Mira sagt: „Du machst immer alles kaputt!“ Forme daraus eine Ich-Botschaft und schlage eine Lösung
+          vor, die beide annehmen können.
+        points:
+          - text: Mein Satz beginnt mit dem, was bei Mira los ist, und sagt warum.
+            source: /konflikte/loesen/#ich
+          - text: Der Satz beschimpft Tim nicht, auch nicht mit „Ich finde, du …“.
+            source: /konflikte/loesen/#ich
+          - text: "Die Lösung berücksichtigt beide: Miras Turm bleibt stehen, und Tim hat Platz zum Schneiden."
+            source: /konflikte/loesen/#ich
+          - text: Ich habe den Satz laut gesprochen oder in ganzen Sätzen aufgeschrieben.
+            kind: form
+        solution: |
+          „Ich bin enttäuscht, wenn mein Turm umfällt, weil ich lange daran gebaut habe. Kannst du am freien Tisch
+          schneiden? Dort hast du Platz für deinen Bogen.“
+      - type: text
+        text: Jetzt kannst du einen Streit sachlich angehen. Im nächsten Kapitel schreibst du deine Meinung auf.

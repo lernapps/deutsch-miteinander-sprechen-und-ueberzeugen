@@ -1,0 +1,134 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Gesprächsregeln
+description: Gesprächsregeln nennen, erklären, warum sie helfen, und Regelbrüche in Gesprächen finden.
+competencies: [gespraechsregeln]
+scope: |
+  Sechs Gesprächsregeln: Andere ausreden lassen (sonst geht ein Gedanke verloren), sich melden und warten (sonst
+  kommen nur die Lautesten dran), beim Thema bleiben (sonst wird nichts entschieden), an das Gesagte anknüpfen (sonst
+  reden alle aneinander vorbei), niemanden auslachen (sonst traut sich keiner mehr), freundlich bleiben (sonst streitet
+  man über den Ton statt über die Sache). Anknüpfen heißt: erst aufgreifen, was der andere gesagt hat, dann etwas
+  Eigenes hinzufügen.
+blocks:
+  - type: section
+    id: einstieg
+    title: Was geht hier schief?
+    blocks:
+      - type: single-choice
+        id: gr-start
+        text: "Im Klassenrat reden fünf Kinder gleichzeitig über den Ausflug. Nach zehn Minuten ist noch nichts entschieden. Was fehlt?"
+        options:
+          - text: Eine Regel, wer wann spricht und dass alle zuhören.
+            correct: true
+            info: Wenn nur einer spricht und die anderen zuhören, kann man aufeinander antworten.
+          - text: Alle sollten noch lauter reden, damit man sie hört.
+            correct: false
+            info: Lauter werden hilft niemandem. Wenn alle laut sind, versteht man noch weniger.
+          - text: Ein Thema mit weniger Möglichkeiten zum Streiten.
+            correct: false
+            info: Das Thema ist nicht das Problem. Auch ein einfaches Thema geht so unter.
+        explanation: Gesprächsregeln sorgen dafür, dass jeder Gedanke gehört wird.
+  - type: section
+    id: regel
+    title: Sechs Regeln
+    blocks:
+      - type: text
+        text: Ein Gespräch ist wie ein gemeinsamer Bau. Jeder Beitrag kommt nacheinander dazu und soll zum vorigen passen. Dabei helfen Regeln.
+      - type: table
+        caption: Gesprächsregeln und was ohne sie passiert
+        header: [Regel, Ohne sie]
+        rowHeaders: true
+        rows:
+          - [Andere ausreden lassen, Ein Gedanke bleibt halb fertig.]
+          - [Sich melden und warten, Nur die Lautesten kommen dran.]
+          - [Beim Thema bleiben, Am Ende ist nichts entschieden.]
+          - [An das Gesagte anknüpfen, Alle reden aneinander vorbei.]
+          - [Niemanden auslachen, Keiner traut sich mehr.]
+          - [Freundlich bleiben, Man streitet über den Ton statt über die Sache.]
+      - type: example
+        title: Anknüpfen
+        blocks:
+          - type: text
+            text: |
+              Mats: „Ich bin für einen Kaktus, weil er wenig Wasser braucht.“
+
+              **So knüpft Gesa an:** „Stimmt, das ist praktisch. Ein Farn sieht aber gemütlicher aus.“
+
+              **So nicht:** „Farn!“ Hier geht Gesa gar nicht auf Mats ein.
+      - type: note
+        title: Leicht verwechselt
+        blocks:
+          - type: text
+            text: |
+              „Ausreden lassen“ heißt: Ich unterbreche nicht, wenn jemand mitten im Satz ist. „Sich melden“ heißt: Ich
+              warte, bis ich das Wort bekomme, auch wenn gerade niemand redet.
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: vue-component
+        id: gr-szene
+        component: Gespraechsszene
+        props:
+          modus: finden
+          szenen: { data: szenen-regeln }
+          regeln: { data: gespraechsregeln }
+          texte: { data: szenen-texte }
+        examples:
+          accepted:
+            - seed: 1
+              answer: { "zeile": 2, "regel": "anknuepfen" }
+          rejected:
+            - seed: 1
+              answer: { "zeile": 1, "regel": "anknuepfen" }
+      - type: matching
+        id: gr-folgen
+        text: Was passiert, wenn jemand so handelt? Ordne die Folge zu.
+        pairs:
+          - left: Paul kichert, als Tim von seiner Angst beim Schwimmen erzählt.
+            right: Ein Kind erzählt beim nächsten Mal nichts mehr.
+          - left: Lea erzählt beim Thema Wandertag von ihrem Fahrrad.
+            right: Die Klasse entscheidet in dieser Stunde nichts.
+          - left: Jon ruft seine Idee dazwischen, obwohl er nicht dran ist.
+            right: Leisere kommen gar nicht zu Wort.
+          - left: Mira fängt an zu reden, während Ben noch seinen Grund erklärt.
+            right: Ein Gedanke bleibt halb fertig.
+          - left: Gesa sagt nur ihre eigene Idee und geht auf niemanden ein.
+            right: Alle reden aneinander vorbei.
+          - left: Emil nennt Sinas Vorschlag dumm.
+            right: Man streitet über den Ton statt über die Sache.
+        explanation: Zu jeder Regel gehört eine Folge. Wer die Folge kennt, weiß auch, warum die Regel gut ist.
+      - type: single-choice
+        id: gr-anknuepfen
+        text: "Sina sagt: „Wir sollten die Bücherei öfter besuchen, weil man dort neue Comics findet.“ Welche Antwort knüpft an?"
+        options:
+          - text: "Ich war gestern beim Zahnarzt, der hatte auch Comics."
+            correct: false
+            info: Das greift ein Wort auf, führt aber vom Vorschlag weg.
+          - text: "Neue Comics locken. Aber wann haben wir dafür Zeit?"
+            correct: true
+            info: Er nimmt Sinas Grund auf und bringt eine neue Frage zum Thema.
+          - text: "Die Bücherei ist doch immer offen, ich finde das gut."
+            correct: false
+            info: Der Satz lobt nur und antwortet nicht auf Sinas Grund.
+        explanation: Anknüpfen heißt, den Gedanken des anderen aufzunehmen und weiterzuführen.
+      - type: open-task
+        id: gr-umschreiben
+        task: |
+          Schreib diese Szene so um, dass sie gelingt, oder sprich sie mit jemandem. Jon: „Wir spielen Völkerball.“
+          Aylin: „Immer bestimmst du alles!“ Jon: „Dann spiel halt allein.“
+        points:
+          - text: Niemand beleidigt die Idee, sondern sagt, was daran nicht klappt.
+            source: /gespraech/regeln/#regel
+          - text: Jeder Satz greift etwas auf, was vorher gesagt wurde.
+            source: /gespraech/regeln/#regel
+          - text: Am Ende gibt es einen nächsten Schritt, dem beide zustimmen.
+            source: /gespraech/regeln/#uebung
+          - text: Meine Sätze sind vollständig und höflich.
+            kind: form
+        solution: |
+          Jon: „Ich schlage Völkerball vor, weil viele mitspielen können.“
+          Aylin: „Dass viele mitspielen können, finde ich gut. Mir tun aber die harten Bälle weh. Geht auch ein weicher?“
+          Jon: „Gut, wir nehmen den weichen Ball. Spielst du mit?“
+          Aylin: „Ja, so machen wir es.“
+      - type: text
+        text: Als Nächstes übst du, richtig zuzuhören.

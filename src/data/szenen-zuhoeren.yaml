@@ -1,0 +1,40 @@
+# Gespräche: Wo zeigt sich Zuhören? Für diese App geschrieben (CC BY 4.0). Vier Zeilen je Szene.
+- id: ferien
+  frage: "Welche Sprechblase zeigt aktives Zuhören?"
+  zeile: 3
+  hinweis: Zuhören zeigt sich daran, dass jemand den Inhalt aufnimmt und nachfragt oder wiedergibt.
+  zeilen:
+    - { wer: Lea, text: "In den Ferien habe ich bei meiner Oma ein Baumhaus gebaut, mit einer Leiter." }
+    - { wer: Ben, text: "Ein Baumhaus? Ich habe auch eins gebaut, meines hat sogar ein Dach und zwei Fenster." }
+    - { wer: Mira, text: "Du hast ein Baumhaus gebaut? Wie hoch ist die Leiter?" }
+    - { wer: Jon, text: "Gleich klingelt es." }
+- id: rad
+  frage: "Welche Sprechblase zeigt aktives Zuhören?"
+  zeile: 3
+  hinweis: Wer gibt wieder oder fragt nach?
+  zeilen:
+    - { wer: Tim, text: "Mein Rad hat einen Platten, ich komme später." }
+    - { wer: Paul, text: "Räder sind nervig." }
+    - { wer: Ida, text: "Du meinst also, du kommst später, weil dein Rad einen Platten hat?" }
+    - { wer: Sina, text: "Ein Platten? Mein Rad hatte auch mal einen, das war auf dem Weg zum Schwimmen." }
+- id: hamster
+  frage: "Welche Sprechblase zeigt aktives Zuhören?"
+  zeile: 4
+  hinweis: Passt die Antwort zu dem, was erzählt wurde?
+  zeilen:
+    - { wer: Noor, text: "Mein Hamster frisst seit gestern nichts. Ich mache mir Sorgen." }
+    - {
+        wer: Emil,
+        text: "Du hast Sorgen? Ich auch, ich hatte nämlich mal einen Fisch, der nie fressen wollte, und dann war er krank.",
+      }
+    - { wer: Gesa, text: "Hast du schon gelernt?" }
+    - { wer: Mats, text: "Er frisst nichts mehr, und du hast Angst um ihn. Warst du schon beim Tierarzt?" }
+- id: vortrag
+  frage: "Welche Sprechblase zeigt aktives Zuhören?"
+  zeile: 2
+  hinweis: Fragt die Sprechblase etwas, das aus dem Gesagten folgt?
+  zeilen:
+    - { wer: Aylin, text: "Wir haben das Plakat in zwei Teile geteilt: Tiere im Wald und Tiere im Wasser." }
+    - { wer: Tim, text: "Und wer von euch macht den Teil mit den Wassertieren?" }
+    - { wer: Lea, text: "Plakate sind viel Arbeit." }
+    - { wer: Ben, text: "Tiere im Wasser? Ich war im Sommer im Meer und habe dort eine riesige Qualle gesehen." }

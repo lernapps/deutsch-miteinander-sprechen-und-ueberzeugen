@@ -1,0 +1,43 @@
+# Du-Botschaften und Ich-Botschaften. Für diese App geschrieben (CC BY 4.0). Vier Zeilen je Szene.
+- id: stift
+  frage: "Tippe die Ich-Botschaft an."
+  zeile: 3
+  hinweis: Eine Ich-Botschaft sagt, was bei mir los ist, und nicht, wie der andere ist.
+  zeilen:
+    - { wer: Paul, text: "Du nimmst immer meine Stifte!" }
+    - { wer: Lea, text: "Ich finde, du bist geizig." }
+    - { wer: Paul, text: "Ich ärgere mich, wenn mein Stift weg ist, weil ich ihn dann suchen muss." }
+    - { wer: Lea, text: "Ich bin sauer, weil du immer so geizig bist und nie jemandem etwas von deinen Sachen leihst." }
+- id: laerm
+  frage: "Tippe die Ich-Botschaft an."
+  zeile: 1
+  hinweis: Achte darauf, ob der Satz bei dem bleibt, was man selbst fühlt und warum.
+  zeilen:
+    - { wer: Noor, text: "Mir ist es beim Lernen zu laut, und ich komme dann nicht voran." }
+    - { wer: Ben, text: "Du hörst nie auf zu quatschen, du Nervensäge." }
+    - { wer: Noor, text: "Ich finde, du bist rücksichtslos." }
+    - {
+        wer: Ben,
+        text: "Ich ärgere mich, weil du immer so rücksichtslos bist und dich nie für jemand anderen interessierst.",
+      }
+- id: aufstellen
+  frage: "Tippe die Ich-Botschaft an."
+  zeile: 4
+  hinweis: "„Ich finde, du …“ ist noch keine Ich-Botschaft."
+  zeilen:
+    - { wer: Gesa, text: "Du lässt mich beim Ball nie mitspielen." }
+    - { wer: Jon, text: "Ich finde, du bist ganz schön empfindlich." }
+    - { wer: Gesa, text: "Ich bin traurig, weil du so gemein bist und beim Wählen immer nur an deine Freunde denkst." }
+    - { wer: Gesa, text: "Ich fühle mich ausgeschlossen, wenn die Mannschaften ohne mich gewählt werden." }
+- id: zimmer
+  frage: "Tippe die Ich-Botschaft an."
+  zeile: 2
+  hinweis: Eine Ich-Botschaft greift den anderen nicht an.
+  zeilen:
+    - { wer: Mira, text: "Du räumst nie auf!" }
+    - { wer: Mira, text: "Ich möchte das Zimmer ordentlich haben, weil ich sonst meine Sachen nicht finde." }
+    - {
+        wer: Sina,
+        text: "Ich bin genervt, weil du so unordentlich bist und nie auch nur ein Buch ins Regal zurückstellst.",
+      }
+    - { wer: Mira, text: "Ich sage dir, du bist schrecklich unordentlich." }

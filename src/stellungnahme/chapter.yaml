@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Schriftlich Stellung nehmen
+summary: Deine Meinung mit Argumenten aufschreiben, so dass jemand sie gern liest.
+pages: [aufbau, schreiben]
+selfAssessment:
+  pages:
+    - exercises:
+        - /stellungnahme/aufbau/#sa-teile
+        - /stellungnahme/aufbau/#sa-wort
+    - exercises:
+        - /stellungnahme/schreiben/#sn-begruendung
+        - /stellungnahme/schreiben/#sn-schluss

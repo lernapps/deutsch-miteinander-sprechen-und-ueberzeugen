@@ -1,0 +1,66 @@
+# Konfliktszenen: welcher nächste Satz hilft, und warum. Für diese App geschrieben (CC BY 4.0). Der erste Satz und der
+# erste Grund sind jeweils richtig; die Komponente mischt sie.
+- id: beet
+  frage: "Schulgarten: Ida will Erdbeeren, Tim will Kürbis. Was sagt Tim jetzt am besten?"
+  hinweis: "Frag: Hilft dieser Satz, das Problem zu lösen, oder macht er den Streit größer?"
+  zeilen:
+    - { wer: Ida, text: "Das Beet ist für Erdbeeren!" }
+    - { wer: Tim, text: "Nein, Kürbisse sind viel cooler." }
+    - { wer: Frau Kern, text: "Sagt einmal, warum euch das wichtig ist." }
+    - { wer: Ida, text: "Ich will etwas, das wir in der Pause essen können." }
+  saetze:
+    - "Ich will vor allem im Herbst etwas Großes ernten. Geht eine Hälfte für Erdbeeren und eine für Kürbis?"
+    - "Ich verstehe, dass du etwas essen willst. Trotzdem nehmen wir Kürbis, der ist fürs Herbstfest besser."
+    - "Frau Kern soll entscheiden, was ins Beet kommt. Dann ist es für alle gerecht."
+  gruende:
+    - "Er geht auf beide Anliegen ein."
+    - "Er klingt ruhig und freundlich."
+    - "Er sorgt dafür, dass beide schnell Ruhe haben."
+- id: tablet
+  frage: "Zwei Geschwister wollen das Tablet. Was sagt Sina jetzt am besten?"
+  hinweis: "Frag: Lernt der andere aus dem Satz, was du brauchst?"
+  zeilen:
+    - { wer: Mats, text: "Ich habe das Tablet zuerst gehabt." }
+    - { wer: Sina, text: "Du hast es schon eine halbe Stunde!" }
+    - { wer: Mats, text: "Ich brauche es für mein Referat." }
+    - { wer: Sina, text: "Ich will vor dem Essen noch mit Oma telefonieren." }
+  saetze:
+    - "Wann muss dein Referat fertig sein? Ich telefoniere um fünf, du kannst es bis dahin haben."
+    - "Ich sehe, dein Referat ist wichtig. Dann telefoniere ich eben gar nicht mit Oma."
+    - "Wir teilen genau: Jeder bekommt das Tablet für zehn Minuten, ohne Ausnahme."
+  gruende:
+    - "Er geht auf beide Anliegen ein."
+    - "Er klingt nett und ohne Vorwurf."
+    - "Er sorgt dafür, dass beide nicht mehr diskutieren."
+- id: gruppe
+  frage: "Gruppenarbeit: Lea hat allein weitergemacht. Was sagt Jon jetzt am besten?"
+  hinweis: "Frag: Klärt der Satz, was passiert ist, oder verteilt er Schuld?"
+  zeilen:
+    - { wer: Jon, text: "Du hast das Plakat einfach ohne uns fertig gemacht." }
+    - { wer: Lea, text: "Ihr habt ja nichts getan." }
+    - { wer: Jon, text: "Ich war am Dienstag krank." }
+    - { wer: Lea, text: "Das wusste ich nicht. Ich hatte Angst, wir schaffen es nicht." }
+  saetze:
+    - "Dann lass uns jetzt aufteilen, wer welchen Teil noch ergänzt."
+    - "Schon gut. Lass einfach alles so, wie du es gemacht hast."
+    - "Na gut, aber beim nächsten Mal fragst du vorher, sonst mache ich nicht mehr mit."
+  gruende:
+    - "Er nutzt das neue Wissen für einen nächsten Schritt für alle gemeinsam."
+    - "Er klingt ruhig und freundlich."
+    - "Er sorgt dafür, dass beide nicht mehr darüber reden."
+- id: fussball
+  frage: "Zwei Klassen wollen auf das Feld. Was sagt Emil jetzt am besten?"
+  hinweis: "Frag: Haben am Ende beide Gruppen etwas davon?"
+  zeilen:
+    - { wer: Emil, text: "Wir waren zuerst da!" }
+    - { wer: Aylin, text: "Ihr habt gestern schon gespielt." }
+    - { wer: Emil, text: "Wir wollen für das Turnier üben." }
+    - { wer: Aylin, text: "Und wir haben nur heute Zeit." }
+  saetze:
+    - "Wie wäre es: Heute spielt ihr, und wir üben morgen und am Freitag. Passt das?"
+    - "Lass uns knobeln. Wer gewinnt, bekommt heute das ganze Feld."
+    - "Dann spielt ihr eben, und wir üben gar nicht mehr für das Turnier."
+  gruende:
+    - "Er gibt beiden Gruppen Zeit auf dem Feld."
+    - "Er klingt fair und höflich."
+    - "Er sorgt dafür, dass beide Gruppen sofort Ruhe geben."

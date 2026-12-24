@@ -1,0 +1,186 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Überzeugen oder überreden
+description: Überzeugen und Überreden unterscheiden und ein Anliegen mit Gründen vortragen.
+competencies: [ueberzeugen-ueberreden]
+scope: |
+  Überzeugen heißt: Ich nenne Gründe, der andere prüft sie und stimmt aus Einsicht zu. Überreden heißt: Ich dränge den
+  anderen, ohne einen Grund zu nennen, zum Beispiel mit Drohung, Schmeichelei, Versprechen, „alle machen das“ oder
+  einer bloßen Behauptung. Überredung passt in keinen Platz eines Arguments. Die Waage zeigt, was für und was gegen
+  einen Vorschlag spricht. Ein Anliegen überzeugend vortragen heißt: sagen, was ich möchte, eine Begründung, ein
+  Beispiel, ohne Druck.
+blocks:
+  - type: section
+    id: einstieg
+    title: Gleicher Wunsch, zwei Wege
+    blocks:
+      - type: single-choice
+        id: ue-start
+        text: "Jana möchte länger aufbleiben. Welcher Satz bringt die Eltern am ehesten zum Nachdenken?"
+        options:
+          - text: "Am Samstag kann ich ausschlafen, weil keine Schule ist."
+            correct: true
+            info: Die Eltern können prüfen, ob das stimmt und reicht.
+          - text: "Wenn ich nicht darf, rede ich heute nicht mehr mit euch."
+            correct: false
+            info: Das ist Druck. Die Eltern erfahren nicht, warum das gut wäre.
+          - text: "Ihr seid doch die nettesten Eltern der ganzen Straße."
+            correct: false
+            info: Das schmeichelt. Am Schlaf ändert es nichts.
+        explanation: Wer überzeugt, gibt dem anderen etwas zum Prüfen.
+  - type: section
+    id: regel
+    title: Grund oder Druck
+    blocks:
+      - type: text
+        text: |
+          Du weißt schon: Ein Argument hat These, Begründung und Beispiel. Damit kannst du **überzeugen**. Wer dagegen
+          **überredet**, will, dass der andere nachgibt, ohne nachzudenken.
+      - type: definition
+        term: Überredung
+        explanation: Ein Satz, der zum Zustimmen drängt, aber keinen Grund nennt.
+      - type: table
+        caption: Fünf Arten der Überredung
+        header: [Art, So klingt sie]
+        rowHeaders: true
+        rows:
+          - [Drohung, "Wenn nicht, dann rede ich nie wieder mit dir."]
+          - [Schmeichelei, "Du bist doch die Klügste hier."]
+          - [Versprechen, "Du bekommst auch mein Eis."]
+          - [Alle machen das, "Alle in der Klasse dürfen das."]
+          - [Behauptung ohne Grund, "Das ist einfach das Beste."]
+      - type: text
+        text: |
+          Die **Waage** hilft beim Entscheiden. In die eine Schale kommen die Gründe dafür (**Pro**), in die andere die Gründe dagegen
+          (**Contra**). „Ein Garten macht Arbeit“ ist zum Beispiel Contra. Wo mehr liegt, dahin neigt sie sich. Zählen allein reicht aber nicht: Ein wichtiger Grund kann schwerer wiegen als zwei kleine. In der Übung zählt jeder Grund gleich.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Frag bei jedem Satz: **Nennt er einen Grund, oder macht er nur Druck?** Auch ein netter Satz kann nur Druck
+              sein.
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: vue-component
+        id: ue-sortieren
+        component: Argumentbaukasten
+        props:
+          modus: sortieren
+          typen: begruendung,stoerer
+          streitfragen: { data: streitfragen }
+          texte: { data: baukasten-texte }
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                {
+                  "sofa-s1": "stoerer",
+                  "sofa-contra1-b": "begruendung",
+                  "sofa-s4": "stoerer",
+                  "sofa-pro2-b": "begruendung",
+                }
+          rejected:
+            - seed: 1
+              answer:
+                {
+                  "sofa-s1": "begruendung",
+                  "sofa-contra1-b": "begruendung",
+                  "sofa-s4": "stoerer",
+                  "sofa-pro2-b": "begruendung",
+                }
+      - type: matching
+        id: ue-art
+        text: Welche Art der Überredung ist das?
+        pairs:
+          - left: "„Du leihst mir das Buch, weil ich dir sonst nie wieder helfe.“"
+            right: Drohung
+          - left: "„So gut wie du erklärt das sonst niemand, also mach meine Aufgabe.“"
+            right: Schmeichelei
+          - left: "„Ich räume auch eine Woche lang dein Fach auf.“"
+            right: Versprechen
+          - left: "„Die anderen in der Straße dürfen das längst.“"
+            right: Alle machen das
+          - left: "„Das muss so sein, das sieht man doch.“"
+            right: Behauptung ohne Grund
+        explanation: "Auch ein Satz mit „weil“ kann eine Drohung sein. Frag, ob er zur Sache etwas sagt."
+      - type: vue-component
+        id: ue-waage
+        component: Argumentbaukasten
+        props:
+          modus: waage
+          streitfragen: { data: streitfragen }
+          texte: { data: baukasten-texte }
+        examples:
+          accepted:
+            - seed: 1
+              answer: { "sofa-pro1": "pro", "sofa-contra2": "contra", "sofa-pro2": "pro" }
+          rejected:
+            - seed: 1
+              answer: { "sofa-pro1": "contra", "sofa-contra2": "contra", "sofa-pro2": "pro" }
+      - type: multiple-choice
+        id: ue-brief
+        text: |
+          Jonas schreibt an seine Eltern: „Ich möchte im Verein Fußball spielen. Alle aus meiner Klasse dürfen das auch. Ich
+          bewege mich dann zweimal in der Woche. Ihr seid doch die besten Eltern, sagt Ja. Neulich war ich nach dem
+          Probetraining so müde, dass ich sofort einschlief.“ Welche Sätze überreden nur?
+        options:
+          - text: "Alle aus meiner Klasse dürfen das auch."
+            correct: true
+            info: "Das ist „alle machen das“. Es sagt nicht, was der Verein Jonas bringt."
+          - text: "Ich bewege mich dann zweimal in der Woche."
+            correct: false
+            info: Das ist eine Begründung, die Eltern können sie prüfen.
+          - text: "Ihr seid doch die besten Eltern, sagt Ja."
+            correct: true
+            info: Das ist Schmeichelei.
+          - text: "Neulich war ich nach dem Probetraining so müde, dass ich sofort einschlief."
+            correct: false
+            info: Das ist ein Beispiel. Es zeigt, dass Jonas sich beim Training auspowert.
+        explanation: In einem Text kann beides stecken. Nimm die Überredung heraus, dann bleiben Gründe übrig.
+      - type: vue-component
+        id: ue-stecken
+        component: Argumentbaukasten
+        props:
+          modus: stecken
+          mitStoerer: true
+          streitfragen: { data: streitfragen }
+          texte: { data: baukasten-texte }
+        examples:
+          accepted:
+            - seed: 1
+              answer: { "these": "these-pro", "begruendung": "sofa-pro1-b", "beispiel": "sofa-pro1-e" }
+          rejected:
+            - seed: 1
+              answer: { "these": "these-pro", "begruendung": "sofa-pro1-e", "beispiel": "sofa-pro1-b" }
+      - type: vue-component
+        id: ue-pruefen
+        component: Argumentbaukasten
+        props:
+          modus: pruefen
+          mitStoerer: true
+          streitfragen: { data: streitfragen }
+          texte: { data: baukasten-texte }
+        examples:
+          accepted:
+            - seed: 1
+              answer: { "slot": "beispiel" }
+          rejected:
+            - seed: 1
+              answer: { "slot": "these" }
+      - type: open-task
+        id: ue-anliegen
+        task: "Du möchtest mit der Klasse einen Ausflug in den Zoo oder ins Museum machen. Überzeuge deine Lehrerin in drei bis vier Sätzen, ohne sie zu überreden."
+        points:
+          - text: Ich sage klar, was ich möchte.
+            source: /ueberzeugen/ueberreden/#regel
+          - text: Ich nenne mindestens eine Begründung und ein Beispiel.
+            source: /ueberzeugen/ueberreden/#regel
+          - text: Kein Satz droht, schmeichelt, verspricht oder beruft sich auf „alle“.
+            source: /ueberzeugen/ueberreden/#regel
+          - text: Ich habe die Sätze höflich und vollständig formuliert.
+            kind: form
+        solution: |
+          „Ich würde gern mit der Klasse ins Naturkundemuseum gehen. Dort sieht man, was wir in Bio gerade lernen. Als ich
+          letztes Jahr vor dem Dinosaurierskelett stand, habe ich erst verstanden, wie groß ein Oberschenkelknochen sein kann.“

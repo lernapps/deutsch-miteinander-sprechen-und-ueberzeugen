@@ -1,0 +1,182 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Meinung begründen
+description: Meinung, Begründung und Beispiel unterscheiden und zu einem Argument zusammenstecken.
+competencies: [meinung-begruenden-muendlich]
+scope: |
+  Ein Argument hat drei Teile. Die These sagt, was ich meine. Die Begründung beantwortet „Warum?“. Das Beispiel
+  erzählt einen Fall, an dem man sieht, dass die Begründung stimmt. Die Begründung muss zur Seite der These passen
+  (dafür oder dagegen), das Beispiel zu genau dieser Begründung. Typische Fehler: ein Beispiel statt einer
+  Begründung, eine Begründung der Gegenseite, die Meinung nur wiederholen. Verbindungswörter: „weil“ und „denn“ leiten
+  eine Begründung ein, „zum Beispiel“ ein Beispiel.
+blocks:
+  - type: section
+    id: einstieg
+    title: Erst raten
+    blocks:
+      - type: single-choice
+        id: mb-warum
+        text: "Leo sagt im Klassenrat: „Unsere Klasse braucht ein Aquarium.“ Ben fragt: „Warum?“ Was antwortet Leo, wenn er Ben überzeugen will?"
+        options:
+          - text: Weil man Fische beobachten und dabei ruhig werden kann.
+            correct: true
+            info: Das sagt, was ein Aquarium bringt. Ben kann prüfen, ob das stimmt.
+          - text: Weil ein Aquarium einfach in ein Klassenzimmer gehört.
+            correct: false
+            info: Das behauptet nur noch einmal, dass es hingehört. Ein Grund fehlt.
+          - text: Weil mein Onkel auch eins hat.
+            correct: false
+            info: "Auch mit „weil“ ist das kein guter Grund: Dass der Onkel eins hat, sagt nicht, warum die Klasse eins braucht."
+        explanation: Auf „Warum?“ antwortet eine Begründung. Sie sagt, was das Aquarium bringt.
+  - type: section
+    id: regel
+    title: Drei Bausteine
+    blocks:
+      - type: text
+        text: |
+          Du kannst gleich aus deiner Meinung ein **Argument** bauen. Es hat drei Bausteine, und jeder beantwortet eine
+          eigene Frage.
+      - type: table
+        caption: Die drei Bausteine eines Arguments
+        header: [Baustein und seine Frage, So klingt er]
+        rowHeaders: true
+        rows:
+          - ["These: Was meine ich?", "Wir sollten eine Lesestunde haben."]
+          - ["Begründung: Warum?", "Wer viel liest, lernt neue Wörter."]
+          - ["Beispiel: Woran sieht man, dass das stimmt?", "Seit dem Piratenbuch weiß Tom, was eine Kombüse ist."]
+      - type: text
+        text: |
+          Die **These** ist deine Meinung in einem Satz. Die **Begründung** sagt, warum. Das **Beispiel** erzählt etwas,
+          das passiert ist, oft mit Namen, Zeit oder Ort.
+      - type: definition
+        term: Argument
+        explanation: These, Begründung und Beispiel, die zusammenpassen.
+      - type: text
+        text: |
+          Zwischen den Bausteinen stehen **Verbindungswörter**: „weil“ und „denn“ vor der Begründung, „zum Beispiel“
+          vor dem Beispiel.
+      - type: note
+        title: Zwei häufige Fehler
+        blocks:
+          - type: text
+            text: |
+              Ein **Beispiel** ersetzt keine Begründung. Nur die Meinung zu wiederholen, ist auch keine: „… weil Lesen einfach
+              gut ist.“ Und wer **dafür** ist, nennt keinen Grund dagegen.
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: vue-component
+        id: mb-sortieren
+        component: Argumentbaukasten
+        props:
+          modus: sortieren
+          streitfragen: { data: streitfragen }
+          texte: { data: baukasten-texte }
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                {
+                  "sofa-contra1-b": "begruendung",
+                  "sofa-pro1-e": "beispiel",
+                  "sofa-contra2-e": "beispiel",
+                  "these-contra": "these",
+                  "these-pro": "these",
+                  "sofa-pro1-b": "begruendung",
+                }
+          rejected:
+            - seed: 1
+              answer:
+                {
+                  "sofa-contra1-b": "these",
+                  "sofa-pro1-e": "beispiel",
+                  "sofa-contra2-e": "beispiel",
+                  "these-contra": "these",
+                  "these-pro": "these",
+                  "sofa-pro1-b": "begruendung",
+                }
+      - type: vue-component
+        id: mb-stecken
+        component: Argumentbaukasten
+        props:
+          modus: stecken
+          seiteVorgeben: true
+          streitfragen: { data: streitfragen }
+          texte: { data: baukasten-texte }
+        examples:
+          accepted:
+            - seed: 1
+              answer: { "these": "these-pro", "begruendung": "sofa-pro1-b", "beispiel": "sofa-pro1-e" }
+          rejected:
+            - seed: 1
+              answer: { "these": "these-pro", "begruendung": "sofa-pro1-e", "beispiel": "sofa-pro1-b" }
+      - type: single-choice
+        id: mb-verbinden
+        text: "„Die Bücherei sollte länger offen sein, … viele erst nach dem Sport Zeit haben. … hat mein Bruder um vier noch Training.“ Welche Wörter passen?"
+        options:
+          - text: "weil / Zum Beispiel"
+            correct: true
+            info: "„weil“ leitet die Begründung ein, „Zum Beispiel“ das Beispiel."
+          - text: "zum Beispiel / Weil"
+            correct: false
+            info: "Vor der Begründung steht „weil“, vor dem Beispiel „zum Beispiel“. Hier sind sie vertauscht."
+          - text: "weil / Dagegen"
+            correct: false
+            info: "„Dagegen“ kündigt ein Argument der anderen Seite an. Der Bruder stützt aber die Meinung."
+        explanation: Der Teilsatz mit „weil“ sagt, warum. Danach folgt ein Beispiel.
+      - type: single-choice
+        id: mb-denn
+        text: "„Wir brauchen mehr Bänke, … viele Kinder haben in der Pause keinen Platz.“ Welches Wort passt?"
+        options:
+          - text: "weil"
+            correct: false
+            info: "Nach „weil“ steht das Verb am Ende: „weil viele Kinder keinen Platz haben“."
+          - text: "trotzdem"
+            correct: false
+            info: "„trotzdem“ leitet keine Begründung ein."
+          - text: "denn"
+            correct: true
+            info: "Nach „denn“ bleibt das Verb an zweiter Stelle."
+        explanation: "„weil“ und „denn“ begründen beide, aber mit verschiedener Wortstellung."
+      - type: vue-component
+        id: mb-pruefen
+        component: Argumentbaukasten
+        props:
+          modus: pruefen
+          streitfragen: { data: streitfragen }
+          texte: { data: baukasten-texte }
+        examples:
+          accepted:
+            - seed: 1
+              answer: { "slot": "beispiel" }
+          rejected:
+            - seed: 1
+              answer: { "slot": "these" }
+      - type: open-task
+        id: mb-beispiel
+        task: "Jemand sagt: „Wir sollten im Schulgarten mehr Blumen säen, weil dann Bienen Futter finden.“ Schreib selbst ein Beispiel dazu."
+        points:
+          - text: Mein Beispiel erzählt etwas, das passiert ist, mit Zeit oder Ort.
+            source: /meinung/begruenden/#regel
+          - text: Mein Fall zeigt genau die Begründung, dass Bienen Futter finden.
+            source: /meinung/begruenden/#regel
+        solution: "Ein Beispiel wäre: „Im Juni saßen auf unserem Balkon den ganzen Nachmittag Bienen auf dem Lavendel.“"
+      - type: open-task
+        id: mb-eigene
+        task: "Im Klassenrat: „Soll es in der Pause ein Handyverbot geben?“ Sag deine Meinung laut oder schreib sie auf: These, Begründung, Beispiel."
+        points:
+          - text: Meine These sagt klar, ob ich dafür oder dagegen bin.
+            source: /meinung/begruenden/#regel
+          - text: Meine Begründung antwortet auf „Warum?“ und passt zu meiner Meinung.
+            source: /meinung/begruenden/#regel
+          - text: Mein Beispiel zeigt an etwas Erlebtem, dass genau diese Begründung stimmt.
+            source: /meinung/begruenden/#uebung
+          - text: Ich habe die Teile mit Wörtern wie „weil“ oder „zum Beispiel“ verbunden.
+            kind: form
+        solution: |
+          Zum Beispiel: „Ich bin für ein Handyverbot, weil man dann mehr miteinander redet. Seit mein Handy in der
+          Pause im Ranzen bleibt, habe ich zwei Kinder aus der Parallelklasse kennengelernt.“ Oder: „Ich bin dagegen,
+          weil man manchmal zu Hause Bescheid geben muss. Letzte Woche fiel die letzte Stunde aus, und ich konnte
+          Papa anrufen.“
+      - type: text
+        text: "Jetzt kannst du ein Argument bauen. Später lernst du Sätze kennen, die wie Gründe klingen und keine sind."

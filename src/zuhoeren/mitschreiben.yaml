@@ -1,0 +1,181 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Mitschreiben
+description: Beim Zuhören Stichwörter notieren und das Wichtigste festhalten.
+competencies: [mitschreiben]
+scope: |
+  Beim Mitschreiben notiert man Stichwörter statt ganzer Sätze. Die W-Fragen (Wer? Was? Wann? Wo? Warum?) sind ein
+  Raster. Abkürzungen und Pfeile sparen Zeit. Wichtiges steht zuerst, Nebensächliches lässt man weg.
+blocks:
+  - type: section
+    id: einstieg
+    title: Was bleibt?
+    blocks:
+      - type: single-choice
+        id: ms-start
+        text: "Die Lehrerin sagt: „Der Ausflug ins Museum ist am Freitag, Treffpunkt um acht Uhr am Bahnhof.“ Welche Notiz reicht?"
+        options:
+          - text: "Fr, 8 Uhr, Bahnhof → Museum"
+            correct: true
+            info: Wann, wo und wohin stehen da, in wenigen Zeichen.
+          - text: "Der Ausflug ins Museum ist am Freitag, Treffpunkt um acht Uhr am Bahnhof."
+            correct: false
+            info: Das ist der ganze Satz. Wer so schreibt, verpasst den nächsten.
+          - text: "Museum, bald, früh"
+            correct: false
+            info: "„bald“ und „früh“ sagen nicht, wann. Die Notiz hilft dir nicht."
+        explanation: Notiere so wenig wie möglich und so genau wie nötig.
+  - type: section
+    id: regel
+    title: Stichwörter und W-Fragen
+    blocks:
+      - type: text
+        text: "Beim Mitschreiben hältst du den Baustein des anderen in Stichwörtern fest. Die W-Fragen helfen dir, nichts Wichtiges zu vergessen. Nicht alles ist wichtig: „Schön, dass ihr alle da seid“ notierst du nicht."
+      - type: text
+        text: "Beispiel: „Am Freitag fährt unsere Klasse ins Museum, weil wir in Bio die Dinos durchnehmen. Treffpunkt ist um acht Uhr am Bahnhof.“"
+      - type: table
+        caption: Das W-Fragen-Raster
+        header: [Frage, Notiz im Beispiel]
+        rowHeaders: true
+        rows:
+          - [Wer?, Klasse]
+          - [Was?, Ausflug Museum]
+          - [Wann?, "Fr, 8 Uhr"]
+          - [Wo?, Treff Bahnhof]
+          - [Warum?, "Bio: Dinos"]
+      - type: note
+        title: So sparst du Zeit
+        blocks:
+          - type: text
+            text: "Stichwörter statt Sätze, Abkürzungen (Fr, z. B., ca.) und Pfeile (→ für „führt zu“)."
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: text
+        text: Lies Zeile für Zeile und notiere dabei Stichwörter. Dann verbirg den Text und beantworte die Fragen mit deinen Notizen.
+      - type: vue-component
+        id: ms-text
+        component: Hoertext
+        props:
+          zeilen:
+            - "Guten Morgen! Am Dienstag macht unsere Klasse einen Ausflug in den Tierpark."
+            - "Wir treffen uns um Viertel vor neun am Haupteingang der Schule. Der Bus fährt genau um neun."
+            - "Bringt eine Trinkflasche und feste Schuhe mit. Geld für Eis ist nicht nötig, das Eis gibt es von der Klassenkasse."
+            - "Wir sind um halb drei zurück, weil die Führung bei den Wölfen erst mittags beginnt."
+          texte:
+            zeigen: Text zeigen
+            verbergen: Text verbergen
+            verborgen: Der Text ist verborgen. Ergänze jetzt deine Notizen.
+        nojs: |
+          Guten Morgen! Am Dienstag macht unsere Klasse einen Ausflug in den Tierpark. Wir treffen uns um Viertel vor neun am Haupteingang der Schule. Der Bus fährt genau um neun. Bringt eine Trinkflasche und feste Schuhe mit. Geld für Eis ist nicht nötig, das Eis gibt es von der Klassenkasse. Wir sind um halb drei zurück, weil die Führung bei den Wölfen erst mittags beginnt.
+      - type: open-task
+        id: ms-notiz
+        task: Schreib den Text über den Ausflug in Stichwörtern mit.
+        points:
+          - text: Ich habe notiert, wann und wo wir uns treffen und was ich mitbringe.
+            source: /zuhoeren/mitschreiben/#regel
+          - text: Nebensachen wie „Guten Morgen“ stehen nicht in meiner Notiz.
+            source: /zuhoeren/mitschreiben/#regel
+        solution: "Di Tierpark · 8:45 Haupteingang, Bus 9:00 · Flasche, feste Schuhe · kein Geld nötig · zurück 14:30 (Wölfe erst mittags)"
+      - type: single-choice
+        id: ms-zeit
+        text: "Wann musst du am Haupteingang sein?"
+        options:
+          - text: "Um 9:00 Uhr"
+            correct: false
+            info: "Da fährt schon der Bus."
+          - text: "Um 9:15 Uhr"
+            correct: false
+            info: "Dann ist der Bus weg."
+          - text: "Um 8:45 Uhr"
+            correct: true
+            info: "Viertel vor neun."
+        explanation: "Treffen und Abfahrt sind zwei verschiedene Zeiten."
+      - type: single-choice
+        id: ms-geld
+        text: "Brauchst du Geld?"
+        options:
+          - text: "Ja, für ein Eis im Tierpark."
+            correct: false
+            info: "Das Eis gibt es von der Klassenkasse."
+          - text: "Nein, das Eis bezahlt die Klassenkasse."
+            correct: true
+            info: "Geld für Eis ist nicht nötig."
+          - text: "Ja, für die Fahrt mit dem Bus."
+            correct: false
+            info: "Von Busgeld war keine Rede."
+        explanation: "Auch was man nicht braucht, lohnt eine kurze Notiz."
+      - type: single-choice
+        id: ms-luecke
+        text: "Jon hat notiert: „Di, Tierpark, Flasche, Schuhe, halb drei zurück.“ Welche wichtige Angabe aus dem Text fehlt in seinen Notizen?"
+        options:
+          - text: Wie lange die Führung dauert
+            correct: false
+            info: Das wurde im Text gar nicht gesagt.
+          - text: Was man mitbringen soll
+            correct: false
+            info: "Flasche und Schuhe stehen da."
+          - text: Wann und wo man sich trifft
+            correct: true
+            info: "Ohne Uhrzeit und Ort verpasst Jon den Bus."
+        explanation: Prüfe deine Notizen mit den W-Fragen, bevor du sie weglegst.
+      - type: single-choice
+        id: ms-kurz
+        text: "Die Lehrerin sagt: „Am Ende des Monats müssen alle das Buch gelesen und eine Frage dazu mitgebracht haben.“ Welche Notiz ist die beste?"
+        options:
+          - text: "Buch, lesen, dann reden"
+            correct: false
+            info: Der Termin und die Frage fehlen.
+          - text: "Am Ende des Monats müssen alle das Buch gelesen haben"
+            correct: false
+            info: Das ist fast der ganze Satz, und die Frage fehlt trotzdem.
+          - text: "Monatsende: Buch lesen + 1 Frage"
+            correct: true
+            info: Wann, was und wie viele Fragen stehen da.
+        explanation: Stichwörter, Zeichen wie + und der Termin reichen.
+      - type: single-choice
+        id: ms-weg
+        text: "Was aus dem ersten Text gehört nicht in deine Notiz?"
+        options:
+          - text: "Guten Morgen!"
+            correct: true
+            info: "Ein Gruß sagt nichts, was du später brauchst."
+          - text: "Treffen um Viertel vor neun"
+            correct: false
+            info: "Ohne die Zeit verpasst du den Bus."
+          - text: "Trinkflasche mitbringen"
+            correct: false
+            info: "Das musst du zu Hause noch wissen."
+        explanation: "Frag bei jeder Angabe: Brauche ich sie später?"
+      - type: text
+        text: Noch ein Text zum Mitschreiben. Lies ihn, verbirg ihn und schreib dann.
+      - type: vue-component
+        id: ms-text2
+        component: Hoertext
+        props:
+          zeilen:
+            - "Also, hört mal kurz zu, es geht um unser Sportfest."
+            - "Es ist am 12. Juni auf der Wiese hinter der Halle, und wir beginnen um halb neun."
+            - "Letztes Jahr war es übrigens ziemlich heiß."
+            - "Jede Klasse bringt zwei Seile mit, weil die Halle keine mehr hat."
+            - "Zieht Turnschuhe an und packt Sonnencreme ein."
+            - "Bei Regen findet das Fest in der Halle statt."
+          texte:
+            zeigen: Text zeigen
+            verbergen: Text verbergen
+            verborgen: Der Text ist verborgen. Schreib jetzt mit, was du noch weißt.
+        nojs: |
+          Also, hört mal kurz zu, es geht um unser Sportfest. Es ist am 12. Juni auf der Wiese hinter der Halle, und wir beginnen um halb neun. Letztes Jahr war es übrigens ziemlich heiß. Jede Klasse bringt zwei Seile mit, weil die Halle keine mehr hat. Zieht Turnschuhe an und packt Sonnencreme ein. Bei Regen findet das Fest in der Halle statt.
+      - type: open-task
+        id: ms-eigene
+        task: Schreib den Text über das Sportfest in Stichwörtern mit.
+        points:
+          - text: Ich habe notiert, wann und wo das Fest ist und was man mitbringen soll.
+            source: /zuhoeren/mitschreiben/#regel
+          - text: Ich habe an den Fall „Regen“ gedacht.
+            source: /zuhoeren/mitschreiben/#regel
+          - text: Ich habe Stichwörter statt ganzer Sätze geschrieben.
+            kind: form
+        solution: "12.6., 8:30, Wiese hinter Halle · je Klasse 2 Seile (Halle hat keine) · Turnschuhe, Sonnencreme · Regen → Halle"
+      - type: text
+        text: Du kannst jetzt zuhören und festhalten. Im nächsten Kapitel baust du deine eigene Meinung dazu.

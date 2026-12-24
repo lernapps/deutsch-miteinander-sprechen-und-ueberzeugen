@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Überzeugen
+summary: Wer überzeugt, nennt Gründe. Wer überredet, drängt, schmeichelt oder verspricht.
+pages: [ueberreden]
+selfAssessment:
+  pages:
+    - exercises:
+        - /ueberzeugen/ueberreden/#ue-art
+        - /ueberzeugen/ueberreden/#ue-sortieren
+        - /ueberzeugen/ueberreden/#ue-stecken

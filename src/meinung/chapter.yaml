@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Meinung begründen
+summary: Aus einer Meinung wird ein Argument, wenn eine Begründung und ein Beispiel dazukommen.
+pages: [begruenden]
+selfAssessment:
+  pages:
+    - exercises:
+        - /meinung/begruenden/#mb-stecken
+        - /meinung/begruenden/#mb-pruefen
+        - /meinung/begruenden/#mb-denn

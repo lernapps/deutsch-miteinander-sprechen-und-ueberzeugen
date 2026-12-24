@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+subject: deutsch
+title: Miteinander sprechen und überzeugen
+intro: |
+  Wie redet man so, dass alle zu Wort kommen? Wie hört man richtig zu? Und wie überzeugst du andere, ohne zu drängen?
+  Hier übst du das in Szenen aus dem Klassenrat, vom Pausenhof und von zu Hause. Dein Werkzeug ist der
+  Argumentationsbaukasten: Du steckst Meinung, Begründung und Beispiel zusammen.
+languages: [de]
+chapters: [gespraech, zuhoeren, meinung, ueberzeugen, konflikte, stellungnahme]
+sources:
+  - title: Lernlandkarte Deutsch (lernapps.net)
+    url: https://lernapps.net/apps/map/deutsch/
+scope:
+  text: |
+    Die App übt das Miteinanderreden und Überzeugen: Gesprächsregeln nennen und erklären, aktiv zuhören (nachfragen,
+    in eigenen Worten wiedergeben), beim Zuhören Stichwörter notieren, eine Meinung mit Begründung und Beispiel
+    stützen, Überzeugen von Überreden unterscheiden, einen Streit sachlich klären und schriftlich Stellung nehmen.
+    Ein Argument besteht aus These (Was meine ich?), Begründung (Warum?) und Beispiel (Woran sieht man das?).
+  out:
+    - Vorträge, Körpersprache und Stimme
+    - Diskussionen leiten, Argumente ordnen, Leserbriefe
+    - das Kommunikationsmodell

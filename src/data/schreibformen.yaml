@@ -1,0 +1,30 @@
+# Schreibform für den Schreibfahrplan (K-01). Für diese App geschrieben (CC BY 4.0). Jede Karte: Ich-Form, Präsens,
+# eine Tätigkeit.
+- id: stellungnahme
+  name: Stellungnahme
+  checkliste:
+    - Steht meine Meinung klar am Anfang?
+    - Hat jedes Argument eine Begründung und ein Beispiel?
+    - Verbinden Wörter die Teile?
+    - Fasst der Schluss zusammen oder nennt er einen Wunsch?
+    - Passt die Sprache zu dem, der den Text liest?
+  auftraege:
+    - id: st-schulhof
+      anlass: Die Klasse darf wünschen, was auf den Schulhof kommt.
+      adressat: die Schulleitung
+      schreibform: Stellungnahme
+    - id: st-lesen
+      anlass: In der Klasse wird gefragt, ob es eine Lesezeit am Morgen geben soll.
+      adressat: deine Klassenlehrerin oder dein Klassenlehrer
+      schreibform: Stellungnahme
+  karten:
+    - { id: st-k1, text: "Ich überlege, wer meine Stellungnahme liest.", stationen: [1] }
+    - { id: st-k2, text: "Ich kläre, was ich mit meinem Text erreichen will.", stationen: [1] }
+    - { id: st-k3, text: "Ich sammle Argumente und wähle die stärksten aus.", stationen: [2] }
+    - { id: st-k4, text: "Ich lege für jedes Argument ein Beispiel fest.", stationen: [2] }
+    - { id: st-k5, text: "Ich notiere meine Meinung in einem Stichwort.", stationen: [2] }
+    - { id: st-k6, text: "Ich beginne mit der Streitfrage und meiner Meinung.", stationen: [3] }
+    - { id: st-k7, text: "Ich verbinde die Teile mit Wörtern wie „außerdem“ und „deshalb“.", stationen: [3, 4] }
+    - { id: st-k8, text: "Ich beende meinen Text mit einem Wunsch.", stationen: [3] }
+    - { id: st-k9, text: "Ich prüfe meinen Text Frage für Frage mit der Checkliste.", stationen: [4] }
+    - { id: st-k10, text: "Ich ersetze Wörter, die für die Leser zu locker klingen.", stationen: [4] }

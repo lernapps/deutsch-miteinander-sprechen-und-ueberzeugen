@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Miteinander reden
+summary: Ein Gespräch gelingt, wenn alle zu Wort kommen und aneinander anschließen.
+pages: [regeln]
+selfAssessment:
+  pages:
+    - exercises:
+        - /gespraech/regeln/#gr-szene
+        - /gespraech/regeln/#gr-anknuepfen
