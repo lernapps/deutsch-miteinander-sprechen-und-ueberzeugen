@@ -125,20 +125,20 @@ Material, inhaltlicher Checkliste und Musterlösung. Keine Skizzen nötig.
 ### Tasks
 
 - [x] (skipped: Branch ueberarbeitung von main besteht (Auftrag)) `git switch -c increment/<NN>-<short name>` from `main`. Commit this plan on it.
-- [ ] Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
+- [x] Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
       findings before any content. The update replaces the `lernapps-*` skills: read again those you use.
-- [ ] Load skill `lernapps-explainer` and the content guide.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-explainer` and the content guide.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] gespraechsregeln: Seite gespraech/regeln neu (ohne Sub-Agent)
-- [ ] aktiv-zuhoeren: Seite zuhoeren/aktiv neu (ohne Sub-Agent)
-- [ ] mitschreiben: Seite zuhoeren/mitschreiben neu (ohne Sub-Agent)
-- [ ] meinung-begruenden-muendlich: Seite meinung/begruenden neu (Musterseite) (ohne Sub-Agent)
-- [ ] ueberzeugen-ueberreden: Seite ueberzeugen/ueberreden neu (ohne Sub-Agent)
-- [ ] konflikte-im-gespraech-loesen: Seite konflikte/loesen neu (ohne Sub-Agent)
-- [ ] schriftlich-stellung-nehmen: Seiten stellungnahme/aufbau und schreiben neu (ohne Sub-Agent)
+- [x] gespraechsregeln: Seite gespraech/regeln neu (ohne Sub-Agent)
+- [x] aktiv-zuhoeren: Seite zuhoeren/aktiv neu (ohne Sub-Agent)
+- [x] mitschreiben: Seite zuhoeren/mitschreiben neu (ohne Sub-Agent)
+- [x] meinung-begruenden-muendlich: Seite meinung/begruenden neu (Musterseite) (ohne Sub-Agent)
+- [x] ueberzeugen-ueberreden: Seite ueberzeugen/ueberreden neu (ohne Sub-Agent)
+- [x] konflikte-im-gespraech-loesen: Seite konflikte/loesen neu (ohne Sub-Agent)
+- [x] schriftlich-stellung-nehmen: Seiten stellungnahme/aufbau und schreiben neu (ohne Sub-Agent)
 <!-- tasks: slices (7 added): one per competency, as written in Plan -->
 - [ ] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
 - [ ] Do the learner check of skill `lernapps-learner-check` on each new or changed chapter or round, with its

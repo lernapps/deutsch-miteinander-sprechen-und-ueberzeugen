@@ -1,15 +1,68 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Aktiv zuhören
-description: Nachfragen und das Gehörte in eigenen Worten wiedergeben.
+description: An zwei Antworten merken, was richtiges Zuhören ausmacht, und Gehörtes wiedergeben und nachfragen.
 competencies: [aktiv-zuhoeren]
 scope: |
   Aktiv zuhören heißt: ansehen, nicken, ausreden lassen, gezielt nachfragen und das Gehörte in eigenen Worten
-  wiedergeben. Eine gute Wiedergabe lässt nichts Wichtiges weg und erfindet nichts dazu, zum Beispiel „Du meinst also,
-  dass …“. Eine gute Nachfrage bezieht sich auf das Gesagte und will mehr wissen.
+  wiedergeben. Eine gute Wiedergabe lässt nichts Wichtiges weg, auch keine Bedingung, und erfindet nichts dazu, zum
+  Beispiel „Du meinst also, dass …“. Eine gute Nachfrage bezieht sich auf das Gesagte und will etwas wissen, was noch
+  offen ist. Ein „Mhm“ allein zeigt nicht, dass etwas angekommen ist.
 blocks:
+  - type: text
+    text: |
+      Selbst wenn alle sich melden und keiner dazwischenruft, kann ein Gespräch schiefgehen: Du erzählst, dass du heute
+      nicht zum Fußball kommst, und morgen heißt es, du hättest keine Lust. Wer richtig zuhört, merkt so einen Irrtum
+      sofort.
   - type: section
     id: einstieg
-    title: Wer hört zu?
+    title: Zwei Antworten
+    blocks:
+      - type: example
+        title: Ida sagt ab (ausgedacht)
+        blocks:
+          - type: text
+            text: |
+              Ida: „Ich komme nicht zum Fußball, weil ich meine Schuhe vergessen habe.“
+
+              Tim: „Schade, dass du keine Lust hast.“
+
+              Ben: „Du spielst nicht mit, weil dir die Schuhe fehlen? Ich habe ein zweites Paar dabei.“
+      - type: single-choice
+        id: az-fund
+        text: "Ben konnte Ida helfen, Tim nicht. Woran liegt das?"
+        options:
+          - text: Ben hat zuerst nachgesprochen, was Ida wirklich gesagt hat.
+            correct: true
+            info: "So hat er den echten Grund, die Schuhe, behalten, und Ida hätte ihn verbessern können."
+          - text: Ben hat freundlicher und mit weniger Vorwurf gesprochen.
+            correct: false
+            info: "Freundlich war Tim auch. Er hat aber etwas ganz anderes verstanden."
+          - text: Ben kennt Ida länger und weiß mehr über ihre Sachen.
+            correct: false
+            info: Davon steht nirgends etwas. Ben nutzt nur, was Ida gerade gesagt hat.
+        explanation: Wer das Gehörte wiedergibt, zeigt, was er verstanden hat, und kann Fehler sofort entdecken.
+  - type: section
+    id: regel
+    title: Wiedergeben und nachfragen
+    blocks:
+      - type: text
+        text: |
+          Ben tut, was man **aktives Zuhören** nennt. Er gibt wieder, was er gehört hat, und zwar so, dass Ida „Ja,
+          genau“ oder „Nein, so war das nicht“ sagen kann. Tim erfindet etwas dazu. Auch Weglassen ist ein Fehler:
+          Sagt jemand „Ich komme nur, wenn ich vorher mit den Hausaufgaben fertig bin“, gehört das „nur wenn“ unbedingt
+          in die Wiedergabe.
+
+          Ist etwas offen, hilft eine **Nachfrage**, die an das Gesagte anschließt, etwa „Welche Schuhe brauchst du?“.
+          „Warum bist du immer so vergesslich?“ ist keine, sie greift an. Zuhören sieht man auch: Du schaust die Person
+          an, nickst und lässt sie ausreden. Ein „Mhm“ ohne Inhalt beweist noch nichts.
+
+          **Merke: Sag in eigenen Worten, was du gehört hast, und frag nach, was noch fehlt.**
+      - type: definition
+        term: Wiedergabe
+        explanation: Das Gehörte in eigenen Worten sagen, ohne etwas Wichtiges wegzulassen oder dazuzuerfinden.
+  - type: section
+    id: uebung
+    title: Zuhören erkennen und anwenden
     blocks:
       - type: vue-component
         id: az-szene
@@ -25,39 +78,6 @@ blocks:
           rejected:
             - seed: 1
               answer: { "zeile": 1 }
-  - type: section
-    id: regel
-    title: So hörst du zu
-    blocks:
-      - type: text
-        text: Wer zuhört, baut den Baustein des anderen in eigenen Worten nach. Dann merkt man, ob alles richtig angekommen ist.
-      - type: table
-        caption: Zeichen des aktiven Zuhörens
-        header: [Du tust, Es zeigt]
-        rows:
-          - [Ansehen und nicken, Ich bin bei dir.]
-          - [Ausreden lassen, Dein Gedanke ist mir wichtig.]
-          - [Gezielt nachfragen, Ich will es genau wissen.]
-          - [In eigenen Worten wiedergeben, "Prüf, ob ich dich richtig verstanden habe."]
-      - type: definition
-        term: Wiedergabe
-        explanation: "Das Gehörte in eigenen Worten sagen, zum Beispiel „Du meinst also, dass …“, ohne etwas wegzulassen oder dazuzuerfinden."
-      - type: example
-        title: Gut und nicht gut
-        blocks:
-          - type: text
-            text: |
-              Ida: „Ich komme nicht zum Fußball, weil ich meine Schuhe vergessen habe.“
-
-              **Gut:** „Du spielst also nicht mit, weil dir die Schuhe fehlen?“
-
-              **Nicht gut:** „Du hast also keine Lust.“ Das hat Ida nie gesagt.
-
-              **Gute Nachfrage:** „Welche Schuhe brauchst du denn?“ **Keine:** „Warum bist du immer so vergesslich?“
-  - type: section
-    id: uebung
-    title: Übungen
-    blocks:
       - type: single-choice
         id: az-wiedergabe
         text: "Ben sagt: „Ich finde den Ausflug gut, aber nur, wenn wir um drei zurück sind, weil ich Klavier habe.“ Welche Wiedergabe stimmt?"
@@ -103,21 +123,31 @@ blocks:
             correct: false
             info: Sie wechselt das Thema, statt bei Tims Beitrag zu bleiben.
         explanation: Zuhören heißt, beim Gesagten zu bleiben.
+  - type: section
+    id: selbst
+    title: Aylins Nachricht
+    blocks:
       - type: open-task
-        id: az-eigene
+        id: az-aylin
         task: |
-          Jon sagt: „Ich will nicht, dass wir immer dasselbe spielen. Ich kenne das Spiel schon, und beim letzten Mal
-          hat keiner auf meine Idee gehört.“ Gib Jon in eigenen Worten wieder und frage einmal nach. Sag es laut oder
-          schreib es auf.
+          Du machst mit Aylin ein Plakat. Sie schreibt dir (ausgedacht): „Ich weiß nicht, ob ich das mit dem Plakat noch
+          schaffe. Am Mittwoch muss ich auf meinen Bruder aufpassen, und beim letzten Treffen haben wir nur über die
+          Überschrift geredet. Wenn wir uns am Dienstag treffen, mache ich die Bilder.“
+
+          Dein Freund Jon liest mit und rät: „Antworte: Also bist du raus.“ Schreib deine Antwort an Aylin: eine
+          Wiedergabe und eine Nachfrage. Erklär Jon dann in einem Satz, was an seinem Vorschlag falsch ist.
         points:
-          - text: Meine Wiedergabe nennt beide Gründe, ohne etwas dazuzuerfinden.
+          - text: "Meine Wiedergabe nennt beide Sorgen: am Mittwoch der Bruder, beim letzten Mal nur die Überschrift."
             source: /zuhoeren/aktiv/#regel
-          - text: Meine Nachfrage bezieht sich auf etwas, das Jon gesagt hat.
+          - text: "Sie enthält die Bedingung mit Angebot: Treffen wir uns am Dienstag, macht Aylin die Bilder."
             source: /zuhoeren/aktiv/#regel
-          - text: Ich habe eigene Worte benutzt und in ganzen Sätzen gesprochen oder geschrieben.
-            kind: form
+          - text: Meine Nachfrage will etwas wissen, was offen ist, etwa die Uhrzeit am Dienstag oder was noch fehlt.
+            source: /zuhoeren/aktiv/#regel
+          - text: "„Also bist du raus“ erfindet etwas: Aylin sagt nicht ab, sie macht ein Angebot."
+            source: /zuhoeren/aktiv/#regel
         solution: |
-          „Du hast keine Lust mehr auf dasselbe Spiel, und du hast das Gefühl, dass deine Idee beim letzten Mal
-          untergegangen ist. Was für ein Spiel hattest du vorgeschlagen?“
-      - type: text
-        text: Als Nächstes hältst du das Gehörte schriftlich fest.
+          „Du weißt nicht, ob du es schaffst, weil du am Mittwoch auf deinen Bruder aufpasst und wir beim letzten Mal
+          nur über die Überschrift geredet haben. Aber wenn wir uns am Dienstag treffen, machst du die Bilder, richtig?
+          Wann am Dienstag hast du Zeit?“
+
+          „Jon, Aylin hat gar nicht abgesagt. Sie bietet an, die Bilder zu machen.“

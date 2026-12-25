@@ -1,17 +1,22 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Meinung begründen
-description: Meinung, Begründung und Beispiel unterscheiden und zu einem Argument zusammenstecken.
+description: An einer Frage im Klassenrat merken, was eine Meinung stützt, und ein Argument bauen.
 competencies: [meinung-begruenden-muendlich]
 scope: |
-  Ein Argument hat drei Teile. Die These sagt, was ich meine. Die Begründung beantwortet „Warum?“. Das Beispiel
-  erzählt einen Fall, an dem man sieht, dass die Begründung stimmt. Die Begründung muss zur Seite der These passen
-  (dafür oder dagegen), das Beispiel zu genau dieser Begründung. Typische Fehler: ein Beispiel statt einer
-  Begründung, eine Begründung der Gegenseite, die Meinung nur wiederholen. Verbindungswörter: „weil“ und „denn“ leiten
-  eine Begründung ein, „zum Beispiel“ ein Beispiel.
+  Ein Argument hat drei Teile. Die These sagt, was ich meine. Die Begründung beantwortet „Warum?“ und lässt sich
+  prüfen. Das Beispiel erzählt einen Fall, an dem man sieht, dass die Begründung stimmt. Die Begründung muss zur Seite
+  der These passen (dafür oder dagegen), das Beispiel zu genau dieser Begründung. Typische Fehler: ein Beispiel statt
+  einer Begründung, eine Begründung der Gegenseite, die Meinung nur wiederholen, etwas nennen, das mit der Sache nichts
+  zu tun hat. Verbindungswörter: „weil“ und „denn“ leiten eine Begründung ein, „zum Beispiel“ ein Beispiel.
 blocks:
+  - type: text
+    text: |
+      Du kannst jetzt zuhören und festhalten, was andere sagen. Jetzt bist du dran: Du willst im Klassenrat etwas
+      erreichen, zum Beispiel ein Aquarium. Sagst du nur „Ich will das“, stimmen bloß die zu, die es sowieso wollen. Wer
+      die anderen gewinnen will, muss ihnen etwas zum Nachdenken geben.
   - type: section
     id: einstieg
-    title: Erst raten
+    title: Leo will ein Aquarium
     blocks:
       - type: single-choice
         id: mb-warum
@@ -29,41 +34,29 @@ blocks:
         explanation: Auf „Warum?“ antwortet eine Begründung. Sie sagt, was das Aquarium bringt.
   - type: section
     id: regel
-    title: Drei Bausteine
+    title: Was Leos Antwort trägt
     blocks:
       - type: text
         text: |
-          Du kannst gleich aus deiner Meinung ein **Argument** bauen. Es hat drei Bausteine, und jeder beantwortet eine
-          eigene Frage.
-      - type: table
-        caption: Die drei Bausteine eines Arguments
-        header: [Baustein und seine Frage, So klingt er]
-        rowHeaders: true
-        rows:
-          - ["These: Was meine ich?", "Wir sollten eine Lesestunde haben."]
-          - ["Begründung: Warum?", "Wer viel liest, lernt neue Wörter."]
-          - ["Beispiel: Woran sieht man, dass das stimmt?", "Seit dem Piratenbuch weiß Tom, was eine Kombüse ist."]
-      - type: text
-        text: |
-          Die **These** ist deine Meinung in einem Satz. Die **Begründung** sagt, warum. Das **Beispiel** erzählt etwas,
-          das passiert ist, oft mit Namen, Zeit oder Ort.
+          Nur bei der ersten Antwort kann Ben nachdenken: Wird man beim Fische-Beobachten wirklich ruhig? Die Antwort sagt
+          etwas über das Aquarium, das stimmen oder nicht stimmen kann. Das ist eine **Begründung**. „Es gehört einfach
+          hin“ wiederholt nur, was Leo will. Dass sein Onkel eins hat, sagt nichts darüber, was die Klasse davon hätte.
+
+          Was Leo will, heißt **These**: „Unsere Klasse braucht ein Aquarium.“ Ben glaubt die Begründung vielleicht noch
+          nicht. Dann hilft ein **Beispiel**, also etwas, das passiert ist: „Als ich beim Zahnarzt den Fischen zugeschaut
+          habe, war ich nach ein paar Minuten ganz ruhig.“ Mit „weil“ oder „denn“ kündigst du die Begründung an, mit „zum
+          Beispiel“ den Fall.
+
+          Zwei Dinge gehen leicht schief: Ein Beispiel allein ist noch keine Begründung. Und wer **dafür** ist, darf
+          keinen Grund nennen, der **dagegen** spricht.
+
+          **Merke: Die Begründung antwortet auf „Warum?“, und das Beispiel zeigt genau diese Begründung.**
       - type: definition
         term: Argument
         explanation: These, Begründung und Beispiel, die zusammenpassen.
-      - type: text
-        text: |
-          Zwischen den Bausteinen stehen **Verbindungswörter**: „weil“ und „denn“ vor der Begründung, „zum Beispiel“
-          vor dem Beispiel.
-      - type: note
-        title: Zwei häufige Fehler
-        blocks:
-          - type: text
-            text: |
-              Ein **Beispiel** ersetzt keine Begründung. Nur die Meinung zu wiederholen, ist auch keine: „… weil Lesen einfach
-              gut ist.“ Und wer **dafür** ist, nennt keinen Grund dagegen.
   - type: section
     id: uebung
-    title: Übungen
+    title: Bauen und prüfen
     blocks:
       - type: vue-component
         id: mb-sortieren
@@ -154,29 +147,43 @@ blocks:
               answer: { "slot": "these" }
       - type: open-task
         id: mb-beispiel
-        task: "Jemand sagt: „Wir sollten im Schulgarten mehr Blumen säen, weil dann Bienen Futter finden.“ Schreib selbst ein Beispiel dazu."
+        task: "Jemand sagt: „Wir sollten im Schulgarten mehr Blumen säen, weil dann Bienen Futter finden.“ Jemand anderes zweifelt: „Kommen denn wirklich Bienen?“ Schreib ein Beispiel dazu, das den Zweifel ausräumt."
         points:
-          - text: Mein Beispiel erzählt etwas, das passiert ist, mit Zeit oder Ort.
+          - text: Mein Beispiel erzählt von Bienen an Blumen, nicht nur davon, dass Blumen schön sind.
             source: /meinung/begruenden/#regel
-          - text: Mein Fall zeigt genau die Begründung, dass Bienen Futter finden.
+          - text: Es erzählt etwas, das passiert ist, mit Ort oder Zeit.
             source: /meinung/begruenden/#regel
-        solution: "Ein Beispiel wäre: „Im Juni saßen auf unserem Balkon den ganzen Nachmittag Bienen auf dem Lavendel.“"
+        solution: "Zum Beispiel: „Im Juni saßen auf unserem Balkon den ganzen Nachmittag Bienen auf dem Lavendel.“"
+  - type: section
+    id: selbst
+    title: Antwort an Mats
+    blocks:
       - type: open-task
-        id: mb-eigene
-        task: "Im Klassenrat: „Soll es in der Pause ein Handyverbot geben?“ Sag deine Meinung laut oder schreib sie auf: These, Begründung, Beispiel."
+        id: mb-mats
+        task: |
+          Mats hat der Klassenzeitung einen Zettel geschrieben (ausgedacht): „Ich will ein Handyverbot in der Pause!
+          Handys sind einfach blöd. Außerdem hat die Schule von meiner Cousine auch eins.“
+
+          Die Redaktion bittet dich, ihm zu antworten. Du hast dafür zwei Beobachtungen von gestern: Auf der Mauer saßen
+          sechs Kinder, vier davon schauten die ganze Pause aufs Handy. Und Paul rief in der Pause zu Hause an, weil er
+          sein Sportzeug vergessen hatte.
+
+          Sag Mats zuerst, warum seine beiden Sätze noch niemanden überzeugen. Nenne dann dein eigenes Argument, dafür
+          oder dagegen. Sprich es oder schreib es.
         points:
-          - text: Meine These sagt klar, ob ich dafür oder dagegen bin.
+          - text: "„Handys sind blöd“ sagt nur noch einmal, was Mats will. Es antwortet nicht auf „Warum?“."
             source: /meinung/begruenden/#regel
-          - text: Meine Begründung antwortet auf „Warum?“ und passt zu meiner Meinung.
+          - text: Dass die Schule der Cousine ein Verbot hat, sagt nicht, was das Verbot bei uns besser macht.
             source: /meinung/begruenden/#regel
-          - text: Mein Beispiel zeigt an etwas Erlebtem, dass genau diese Begründung stimmt.
-            source: /meinung/begruenden/#uebung
-          - text: Ich habe die Teile mit Wörtern wie „weil“ oder „zum Beispiel“ verbunden.
-            kind: form
+          - text: "Mein Argument hat eine klare These und eine Begründung für genau diese Seite, etwa: miteinander reden (dafür) oder zu Hause Bescheid sagen können (dagegen)."
+            source: /meinung/begruenden/#regel
+          - text: "Mein Beispiel zeigt genau meine Begründung: die vier Kinder auf der Mauer zum Reden, Pauls Anruf zum Bescheidsagen."
+            source: /meinung/begruenden/#regel
         solution: |
-          Zum Beispiel: „Ich bin für ein Handyverbot, weil man dann mehr miteinander redet. Seit mein Handy in der
-          Pause im Ranzen bleibt, habe ich zwei Kinder aus der Parallelklasse kennengelernt.“ Oder: „Ich bin dagegen,
-          weil man manchmal zu Hause Bescheid geben muss. Letzte Woche fiel die letzte Stunde aus, und ich konnte
-          Papa anrufen.“
-      - type: text
-        text: "Jetzt kannst du ein Argument bauen. Später lernst du Sätze kennen, die wie Gründe klingen und keine sind."
+          „Mats, dass du Handys blöd findest, ist deine Meinung, aber noch kein Grund. Und was an der Schule deiner
+          Cousine gilt, sagt nicht, was uns ein Verbot bringt. Ich bin auch für ein Verbot, weil wir dann mehr
+          miteinander reden. Gestern saßen zum Beispiel sechs Kinder auf der Mauer, und vier von ihnen haben nur auf ihr
+          Handy geschaut.“
+
+          Dagegen ginge auch: „… Ich bin gegen ein Verbot, weil man manchmal zu Hause Bescheid sagen muss. Gestern hat
+          Paul zum Beispiel wegen seines Sportzeugs angerufen.“

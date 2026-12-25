@@ -1,17 +1,21 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Überzeugen oder überreden
-description: Überzeugen und Überreden unterscheiden und ein Anliegen mit Gründen vortragen.
+description: An Janas Bitte merken, welche Sätze Gründe sind, und ein Anliegen ohne Druck vortragen.
 competencies: [ueberzeugen-ueberreden]
 scope: |
   Überzeugen heißt: Ich nenne Gründe, der andere prüft sie und stimmt aus Einsicht zu. Überreden heißt: Ich dränge den
-  anderen, ohne einen Grund zu nennen, zum Beispiel mit Drohung, Schmeichelei, Versprechen, „alle machen das“ oder
-  einer bloßen Behauptung. Überredung passt in keinen Platz eines Arguments. Die Waage zeigt, was für und was gegen
+  anderen, ohne einen Grund zur Sache zu nennen, zum Beispiel mit Drohung, Schmeichelei, Versprechen, „alle machen das“
+  oder einer bloßen Behauptung. Überredung passt in keinen Platz eines Arguments. Die Waage zeigt, was für und was gegen
   einen Vorschlag spricht. Ein Anliegen überzeugend vortragen heißt: sagen, was ich möchte, eine Begründung, ein
-  Beispiel, ohne Druck.
+  Beispiel, ohne Druck, und einen Einwand des anderen ernst nehmen.
 blocks:
+  - type: text
+    text: |
+      Du kannst ein Argument bauen. Aber nicht jeder Satz, der Zustimmung will, ist eins. Wenn du den Unterschied merkst,
+      lässt du dich nicht so leicht zu etwas drängen, und deine eigenen Bitten klingen ehrlicher.
   - type: section
     id: einstieg
-    title: Gleicher Wunsch, zwei Wege
+    title: Jana will länger aufbleiben
     blocks:
       - type: single-choice
         id: ue-start
@@ -33,11 +37,12 @@ blocks:
     blocks:
       - type: text
         text: |
-          Du weißt schon: Ein Argument hat These, Begründung und Beispiel. Damit kannst du **überzeugen**. Wer dagegen
-          **überredet**, will, dass der andere nachgibt, ohne nachzudenken.
+          Nur der erste Satz sagt etwas über die Sache: Morgen ist keine Schule. Die Eltern können prüfen, ob das stimmt
+          und ob es reicht. Damit **überzeugt** Jana. Die beiden anderen Sätze bringen die Eltern dazu nachzugeben, ohne
+          dass sie nachdenken müssen. Das ist **Überredung**, und sie kommt in mehreren Arten:
       - type: definition
         term: Überredung
-        explanation: Ein Satz, der zum Zustimmen drängt, aber keinen Grund nennt.
+        explanation: Ein Satz, der zum Zustimmen drängt, aber keinen Grund zur Sache nennt.
       - type: table
         caption: Fünf Arten der Überredung
         header: [Art, So klingt sie]
@@ -50,18 +55,14 @@ blocks:
           - [Behauptung ohne Grund, "Das ist einfach das Beste."]
       - type: text
         text: |
-          Die **Waage** hilft beim Entscheiden. In die eine Schale kommen die Gründe dafür (**Pro**), in die andere die Gründe dagegen
-          (**Contra**). „Ein Garten macht Arbeit“ ist zum Beispiel Contra. Wo mehr liegt, dahin neigt sie sich. Zählen allein reicht aber nicht: Ein wichtiger Grund kann schwerer wiegen als zwei kleine. In der Übung zählt jeder Grund gleich.
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: |
-              Frag bei jedem Satz: **Nennt er einen Grund, oder macht er nur Druck?** Auch ein netter Satz kann nur Druck
-              sein.
+          Bei einer Entscheidung gibt es meist auch Gründe dagegen. Die **Waage** hält beide Seiten: Gründe dafür heißen
+          **Pro**, Gründe dagegen **Contra**. Wer überzeugen will, nimmt auch die Contra-Seite ernst und antwortet darauf.
+          Ein wichtiger Grund kann schwerer wiegen als zwei kleine; in der Übung zählt aber jeder gleich.
+
+          **Merke: Frag bei jedem Satz: Sagt er etwas über die Sache, oder macht er nur Druck?**
   - type: section
     id: uebung
-    title: Übungen
+    title: Trennen und wiegen
     blocks:
       - type: vue-component
         id: ue-sortieren
@@ -169,18 +170,32 @@ blocks:
           rejected:
             - seed: 1
               answer: { "slot": "these" }
+  - type: section
+    id: selbst
+    title: Pauls Nachricht
+    blocks:
       - type: open-task
-        id: ue-anliegen
-        task: "Du möchtest mit der Klasse einen Ausflug in den Zoo oder ins Museum machen. Überzeuge deine Lehrerin in drei bis vier Sätzen, ohne sie zu überreden."
+        id: ue-paul
+        task: |
+          Paul hat eine Nachricht an seine Mutter getippt und fragt dich vorher um Rat (ausgedacht): „Mama, ich will mit
+          ins Zeltlager. Wenn ich nicht darf, räume ich nie mehr auf. Im Zelt lernt man, zusammen etwas aufzubauen. Alle
+          aus meiner Klasse fahren mit. Du bist doch die coolste Mama.“
+
+          Er weiß auch, was Mama sorgt: „Und wenn es die ganze Woche regnet?“
+
+          Schreib die Nachricht für Paul neu. Sag ihm außerdem in einem Satz, warum du die Drohung gestrichen hast.
         points:
-          - text: Ich sage klar, was ich möchte.
+          - text: Die Drohung „nie mehr aufräumen“, die Schmeichelei „coolste Mama“ und „alle fahren mit“ stehen nicht mehr drin.
             source: /ueberzeugen/ueberreden/#regel
-          - text: Ich nenne mindestens eine Begründung und ein Beispiel.
+          - text: Pauls Grund, dass man beim Zelten lernt, zusammen etwas aufzubauen, hat jetzt ein Beispiel.
+            source: /meinung/begruenden/#regel
+          - text: Die Nachricht antwortet auf Mamas Sorge vor Regen, etwa mit Regenjacke, dichtem Zelt oder einem festen Raum.
             source: /ueberzeugen/ueberreden/#regel
-          - text: Kein Satz droht, schmeichelt, verspricht oder beruft sich auf „alle“.
+          - text: "Mein Satz an Paul sagt: Eine Drohung nennt keinen Grund, warum das Zeltlager gut wäre."
             source: /ueberzeugen/ueberreden/#regel
-          - text: Ich habe die Sätze höflich und vollständig formuliert.
-            kind: form
         solution: |
-          „Ich würde gern mit der Klasse ins Naturkundemuseum gehen. Dort sieht man, was wir in Bio gerade lernen. Als ich
-          letztes Jahr vor dem Dinosaurierskelett stand, habe ich erst verstanden, wie groß ein Oberschenkelknochen sein kann.“
+          „Mama, ich möchte gern mit ins Zeltlager, weil man dort lernt, zusammen etwas aufzubauen. Beim Projekttag haben
+          wir zu zweit ein Zelt aufgestellt, und allein hätte ich es nicht geschafft. Zum Regen: Ich nehme die Regenjacke
+          und eine Plane mit. Können wir vorher nachfragen, ob es bei Regen einen festen Raum gibt?“
+
+          „Paul, deine Drohung sagt Mama nicht, warum das Zeltlager gut ist. Sie ärgert sie nur.“
