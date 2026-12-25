@@ -23,9 +23,22 @@ Unit app (`subject: deutsch`), strands sprechen-zuhoeren and schreiben. Per chap
 
 ## Content structure
 
-Pages: a first task before the explanation, then rule with example, counter-example and typical mistake, then
-exercises from recognise to assign to formulate; the last exercise of a page is an `open-task` with checklist and
-model solution. Pages of chapters 4-6 start with a short look back at what they need. At most 350 words to read.
+Every page, in this order (rules of epic #488, addendum 7):
+
+1. First paragraph, no heading: connects to the previous page and says in a situation from the child's life what the
+   page is for. Never „Hier lernst du“.
+2. A find: a short scene, note or two answers in which the child notices something, with one question about it.
+3. One explanation in flowing text that explains exactly that find, with at most one **Merke:** sentence at its end.
+   No second box with the same content (table, then note, then mistakes). A `definition` only for a new term.
+4. Practice: apply and give reasons, not guess labels; no matching that only asks a table of the same page back.
+5. Last section `selbst`: one `open-task` with a situation, an addressee and printed material, that asks for more than
+   the closed exercises (transfer, telling apart, judging); 3 to 5 points naming the content that must be in the answer
+   for this material; a model solution that meets exactly these points (and a second one where both sides are right).
+
+Scenes, notes and letters are marked „(ausgedacht)“. The pages form one path: a talk goes wrong → people talk past
+each other → what was heard gets lost → you give reasons → sentences that only sound like reasons → two need
+different things → the reader is not there, so you write → you check the text with the reader's eyes. A new page says
+where it sits on this path. At most 350 words of explanation; long material gets `# reading-text`.
 
 ## Terminology
 
@@ -45,6 +58,7 @@ Argumentationsbaukasten. One name per thing; no grade level in any text.
 - `Hoertext`: shows and hides a text on a button; no timer, no audio.
 - Built-in blocks: `single-choice` always with 3 options and the right one in varying places; `multiple-choice`,
   `matching`, `ordering`, `true-false`, `open-task`.
+- Every explained test or move is practised (for example the counter-reason: `sn-gegen`).
 - Every wrong answer says why: which question or rule the choice fails. Distractors come from the same situation.
 
 ## Figures
