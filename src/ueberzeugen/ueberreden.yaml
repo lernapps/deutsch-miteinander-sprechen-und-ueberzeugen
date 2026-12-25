@@ -95,7 +95,7 @@ blocks:
         id: ue-art
         text: Welche Art der Überredung ist das?
         pairs:
-          - left: "„Du leihst mir das Buch, weil ich dir sonst nie wieder helfe.“"
+          - left: "„Ich sag’s ganz lieb: Leih mir das Buch, sonst lade ich dich nicht ein.“"
             right: Drohung
           - left: "„So gut wie du erklärt das sonst niemand, also mach meine Aufgabe.“"
             right: Schmeichelei
@@ -124,8 +124,8 @@ blocks:
         id: ue-brief
         text: |
           Jonas schreibt an seine Eltern: „Ich möchte im Verein Fußball spielen. Alle aus meiner Klasse dürfen das auch. Ich
-          bewege mich dann zweimal in der Woche. Ihr seid doch die besten Eltern, sagt Ja. Neulich war ich nach dem
-          Probetraining so müde, dass ich sofort einschlief.“ Welche Sätze überreden nur?
+          bewege mich dann zweimal in der Woche. Ihr seid doch die besten Eltern, sagt Ja. Beim Probetraining bin ich neulich
+          so viel gerannt wie sonst die ganze Woche nicht.“ Welche Sätze überreden nur?
         options:
           - text: "Alle aus meiner Klasse dürfen das auch."
             correct: true
@@ -136,9 +136,9 @@ blocks:
           - text: "Ihr seid doch die besten Eltern, sagt Ja."
             correct: true
             info: Das ist Schmeichelei.
-          - text: "Neulich war ich nach dem Probetraining so müde, dass ich sofort einschlief."
+          - text: "Beim Probetraining bin ich neulich so viel gerannt wie sonst die ganze Woche nicht."
             correct: false
-            info: Das ist ein Beispiel. Es zeigt, dass Jonas sich beim Training auspowert.
+            info: Das ist ein Beispiel. Es zeigt, wie viel Bewegung das Training bringt.
         explanation: In einem Text kann beides stecken. Nimm die Überredung heraus, dann bleiben Gründe übrig.
       - type: vue-component
         id: ue-stecken
@@ -181,9 +181,9 @@ blocks:
           ins Zeltlager. Wenn ich nicht darf, räume ich nie mehr auf. Im Zelt lernt man, zusammen etwas aufzubauen. Alle
           aus meiner Klasse fahren mit. Du bist doch die coolste Mama.“
 
-          Er weiß auch, was Mama sorgt: „Und wenn es die ganze Woche regnet?“
+          Er weiß auch, was Mama Sorgen macht: „Und wenn es die ganze Woche regnet?“
 
-          Schreib die Nachricht für Paul neu. Sag ihm außerdem in einem Satz, warum du die Drohung gestrichen hast.
+          Schreib die Nachricht für Paul neu und gib seinem Grund ein Beispiel (denk dir eins aus). Sag ihm außerdem in einem Satz, warum du die Drohung gestrichen hast.
         points:
           - text: Die Drohung „nie mehr aufräumen“, die Schmeichelei „coolste Mama“ und „alle fahren mit“ stehen nicht mehr drin.
             source: /ueberzeugen/ueberreden/#regel

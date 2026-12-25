@@ -131,7 +131,7 @@ blocks:
           Gesa: „Übrigens, wer hat mein Mäppchen?“
 
           Schreib Ayla in vier oder fünf Sätzen: drei Stellen, an denen etwas schiefging, und was dadurch jeweils
-          verloren ging. Schreib dazu einen Satz, mit dem Ben an Sina hätte anknüpfen können.
+          verloren ging. Schreib dazu, was Ben hätte sagen können, um an Sina anzuknüpfen.
         points:
           - text: "Ben ruft in Sinas Satz hinein: Was man beim Quiz machen könnte, bleibt ungesagt."
             source: /gespraech/regeln/#regel
@@ -139,7 +139,7 @@ blocks:
             source: /gespraech/regeln/#regel
           - text: "Gesa fragt nach dem Mäppchen: Das gehört nicht zur Party, also kommt die Klasse der Entscheidung nicht näher."
             source: /gespraech/regeln/#regel
-          - text: "Mein Satz für Ben greift zuerst Sinas Grund auf (auch wer nicht tanzt, kann mitmachen) und bringt dann die Musik dazu."
+          - text: "Was Ben sagen könnte, greift zuerst Sinas Vorschlag oder Grund auf und führt ihn dann weiter, etwa mit Musik oder einer Frage zum Quiz."
             source: /gespraech/regeln/#regel
         solution: |
           „Liebe Ayla, Ben hat Sina unterbrochen, deshalb weiß keiner, wie ihr Quiz gehen sollte. Mats hat gesagt, Quiz

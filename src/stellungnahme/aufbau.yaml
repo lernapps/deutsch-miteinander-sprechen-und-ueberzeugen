@@ -25,8 +25,9 @@ blocks:
               **Zettel A:** „Bank!!! Unbedingt. Gestern kalter Boden. Ihr wisst schon.“
 
               **Zettel B:** „Sollen wir auf dem Schulhof eine Bank bekommen? Ich finde ja. Auf einer Bank kann man sich
-              ausruhen. Gestern saß ich nach dem Sport auf dem kalten Boden. Darum wünsche ich mir eine Bank vor den
-              Sommerferien.“
+              ausruhen. Gestern saß ich nach dem Sport auf dem kalten Boden. Außerdem
+              kann man dort in Ruhe reden. Am Dienstag standen Mira und ich die ganze Pause neben den Fahrrädern, um etwas zu
+              besprechen. Darum wünsche ich mir eine Bank vor den Sommerferien.“
       - type: multiple-choice
         id: sa-fund
         text: "Was muss die Schulleiterin bei Zettel A raten?"
@@ -37,7 +38,7 @@ blocks:
           - text: Warum der kalte Boden für eine Bank spricht.
             correct: true
             info: "Der Zettel nennt nur den Boden. Dass man sich nicht ausruhen kann, steht nicht da."
-          - text: Ob dir die Sache wichtig ist.
+          - text: Ob der Person die Sache wichtig ist.
             correct: false
             info: Das zeigen die Ausrufezeichen und „Unbedingt“ deutlich. Es ist aber noch kein Grund.
           - text: Ob der Boden gestern kalt war.
@@ -105,7 +106,7 @@ blocks:
         items:
           - Sollte unsere Klasse eine Lesezeit am Morgen bekommen?
           - Ich bin dafür.
-          - "Ein Grund ist, dass man ruhig in den Unterricht startet. Als wir Montag lasen, war es danach still."
+          - "Ein Grund ist, dass man ruhig in den Unterricht startet. Als wir am Montag lasen, war es danach still."
           - "Außerdem kommt man jeden Tag ein Stück weiter. Mira hat so in zwei Wochen ihren Krimi geschafft."
           - Deshalb wünsche ich mir zehn Minuten Lesen am Morgen.
         explanation: Streitfrage, Meinung, Argument, noch ein Argument, Schluss mit Wunsch.
@@ -178,7 +179,7 @@ blocks:
           Die Klasse darf sich etwas für den Schulhof wünschen, und du bist für einen Kletterbaum. In der Klassenumfrage
           (ausgedacht) stand:
 
-          „Nach Mathe sitzen alle steif auf der Mauer.“ · „Wer dagegen ist, ist langweilig.“ · „An der Kletterwand im Park
+          „Nach dem Toben in der Pause sind alle wacher.“ · „Wer dagegen ist, darf nicht mehr mitspielen.“ · „An der Kletterwand im Park
           warten wir aufeinander und helfen uns.“ · „Alle anderen Schulen haben einen.“ · „Bewegung macht wach.“ · „Ein
           Baum braucht weichen Boden darunter.“
 
@@ -187,17 +188,17 @@ blocks:
         points:
           - text: "Die Streitfrage (Kletterbaum auf dem Schulhof?) und meine Meinung dafür stehen zuerst."
             source: /stellungnahme/aufbau/#regel
-          - text: "Ein Argument ist Bewegung, mit dem Beispiel: nach Mathe sitzen alle steif auf der Mauer."
+          - text: "Ein Argument ist Bewegung: Bewegung macht wach, und nach dem Toben in der Pause sind alle wacher."
             source: /stellungnahme/aufbau/#regel
-          - text: "Ein zweites ist Zusammenhelfen, mit der Kletterwand im Park als Beispiel und einer Begründung wie: Klettern übt, aufeinander zu achten."
+          - text: "Ein zweites hat auch Begründung und Beispiel, etwa: Beim Klettern übt man, sich zu helfen, wie an der Kletterwand im Park."
             source: /stellungnahme/aufbau/#regel
-          - text: "Gestrichen sind „ist langweilig“ (macht Gegner klein) und „alle anderen Schulen“ (alle machen das), beides nennt keinen Grund zur Sache."
+          - text: "Gestrichen sind „darf nicht mehr mitspielen“ (Drohung) und „alle anderen Schulen“ (alle machen das), beides nennt keinen Grund zur Sache."
             source: /ueberzeugen/ueberreden/#regel
           - text: Mein Schluss nennt einen Wunsch, zum Beispiel einen Kletterbaum mit weichem Boden.
             source: /stellungnahme/aufbau/#regel
         solution: |
           Streitfrage: Soll der Schulhof einen Kletterbaum bekommen? Meinung: dafür.
-          Argument 1: Bewegung macht wach, weil man nach langem Sitzen müde ist; Beispiel: nach Mathe alle steif auf der Mauer.
-          Argument 2: Klettern übt, sich zu helfen; Beispiel: an der Kletterwand im Park warten wir aufeinander.
+          Argument 1: Bewegung macht wach; Beispiel: nach dem Toben in der Pause sind alle wacher.
+          Argument 2: Beim Klettern übt man, sich zu helfen; Beispiel: an der Kletterwand im Park warten wir aufeinander.
           Schluss: Wunsch nach einem Kletterbaum mit weichem Boden.
-          Gestrichen: „langweilig“ (macht Gegner klein) und „alle anderen Schulen“ (kein Grund zur Sache).
+          Gestrichen: „darf nicht mehr mitspielen“ (Drohung) und „alle anderen Schulen“ (kein Grund zur Sache).

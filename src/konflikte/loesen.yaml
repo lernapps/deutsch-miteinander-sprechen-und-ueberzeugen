@@ -120,8 +120,8 @@ blocks:
         task: |
           Mira baut am Basteltisch einen Papierturm. Tim schneidet am selben Tisch einen großen Bogen und stößt den Turm
           zweimal um. Mira ruft: „Du machst immer alles kaputt!“ Tim ruft zurück: „Ich muss bis zur Pause fertig sein!
-          Stell deinen Turm doch woanders hin!“ Am Fenster steht noch ein freier Tisch. Dort zieht es, leichte Sachen
-          wackeln.
+          Stell deinen Turm doch woanders hin!“ Am Fenster steht noch ein freier Tisch. Dort zieht es: Ein hoher
+          Papierturm würde umkippen.
 
           Du sollst schlichten. Schreib: das Anliegen von Mira und von Tim, eine Ich-Botschaft, die Mira sagen kann, eine
           Lösung für beide und einen Satz, warum Losen um den Tisch keine gute Lösung wäre.
@@ -130,12 +130,12 @@ blocks:
             source: /konflikte/loesen/#ich
           - text: Miras Satz sagt, was bei ihr los ist und warum, ohne „du machst“ oder „ich finde, du“.
             source: /konflikte/loesen/#ich
-          - text: "Die Lösung gibt beiden, was sie brauchen, und passt zum Fenstertisch: Am wackeligen Platz soll nicht der Turm stehen, Tim kann dort schneiden."
+          - text: "Die Lösung gibt beiden, was sie brauchen, ohne den Turm in den Zug zu stellen, etwa: Tim schneidet am Fenstertisch und beschwert den Bogen."
             source: /konflikte/loesen/#ich
           - text: "Beim Losen geht einer leer aus: Wer verliert, bekommt nicht, was er braucht."
             source: /konflikte/loesen/#ich
         solution: |
           „Mira möchte, dass ihr Turm stehen bleibt, Tim möchte bis zur Pause fertig sein. Mira kann sagen: ‚Ich bin
           traurig, wenn mein Turm umfällt, weil ich lange daran gebaut habe.‘ Vorschlag: Tim schneidet am freien Tisch am
-          Fenster, dort stört ihn das bisschen Zug nicht, und Miras Turm bleibt am Basteltisch. Losen wäre schlecht, weil
+          Fenster und legt ein Buch auf seinen Bogen, und Miras Turm bleibt am Basteltisch. Losen wäre schlecht, weil
           der Verlierer nicht bekommt, was er braucht.“

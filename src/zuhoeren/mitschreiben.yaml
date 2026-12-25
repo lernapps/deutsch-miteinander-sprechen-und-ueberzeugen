@@ -77,11 +77,11 @@ blocks:
         id: ms-notiz
         task: Schreib den Text über den Ausflug in Stichwörtern mit.
         points:
-          - text: "Wann und wo: Dienstag, 8:45 am Haupteingang der Schule, der Bus fährt um 9:00."
+          - text: "Wann und wo: Dienstag, 8:45 am Haupteingang der Schule, Bus um 9:00 in den Tierpark."
             source: /zuhoeren/mitschreiben/#regel
-          - text: "Mitbringen: Trinkflasche und feste Schuhe."
+          - text: "Mitbringen: Trinkflasche und feste Schuhe, Geld für Eis ist nicht nötig."
             source: /zuhoeren/mitschreiben/#regel
-          - text: Nebensachen wie „Guten Morgen“ stehen nicht in meiner Notiz.
+          - text: "Zurück um 14:30, und Nebensachen wie „Guten Morgen“ stehen nicht da."
             source: /zuhoeren/mitschreiben/#regel
         solution: "Di Tierpark · 8:45 Haupteingang, Bus 9:00 · Flasche, feste Schuhe · kein Geld nötig · zurück 14:30 (Wölfe erst mittags)"
       - type: single-choice

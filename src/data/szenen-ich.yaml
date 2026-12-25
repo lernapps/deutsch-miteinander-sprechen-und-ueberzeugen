@@ -13,7 +13,7 @@
   zeile: 1
   hinweis: Achte darauf, ob der Satz bei dem bleibt, was man selbst fühlt und warum.
   zeilen:
-    - { wer: Noor, text: "Mir ist es beim Lernen zu laut, und ich komme dann nicht voran." }
+    - { wer: Noor, text: "Ich komme beim Lernen nicht voran, wenn du so laut redest." }
     - { wer: Ben, text: "Du hörst nie auf zu quatschen, du Nervensäge." }
     - { wer: Noor, text: "Ich finde, du bist rücksichtslos." }
     - {
@@ -35,7 +35,7 @@
   hinweis: Eine Ich-Botschaft greift den anderen nicht an.
   zeilen:
     - { wer: Mira, text: "Du räumst nie auf!" }
-    - { wer: Mira, text: "Ich möchte das Zimmer ordentlich haben, weil ich sonst meine Sachen nicht finde." }
+    - { wer: Mira, text: "Ich möchte, dass du die Bücher zurückstellst, weil ich sonst meine nicht finde." }
     - {
         wer: Sina,
         text: "Ich bin genervt, weil du so unordentlich bist und nie auch nur ein Buch ins Regal zurückstellst.",
