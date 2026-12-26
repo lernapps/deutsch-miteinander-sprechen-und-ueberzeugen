@@ -8,6 +8,7 @@ import {
   slotFrage,
   slotName,
   SLOTS,
+  slotsVon,
   typName,
   type Answer,
   type Slot,
@@ -43,6 +44,7 @@ const props = defineProps<{
   /** @verbatim */
   frage?: string;
   seiteVorgeben?: boolean;
+  zwei?: boolean;
   mitStoerer?: boolean;
   /** @verbatim */
   typen?: string;
@@ -63,6 +65,10 @@ const props = defineProps<{
     frageBegruendung: string;
     slotBeispiel: string;
     frageBeispiel: string;
+    aufgabeZweiPro: string;
+    aufgabeZweiContra: string;
+    slotBegruendung2: string;
+    slotBeispiel2: string;
     seiteFuer: string;
     seiteGegen: string;
     waagePro: string;
@@ -111,7 +117,7 @@ watch(
 function setzen(neu: Answer): void {
   wahl.value = neu;
   const x = task.value;
-  const n = x.modus === "stecken" ? SLOTS.length : x.modus === "pruefen" ? 1 : x.karten.length;
+  const n = x.modus === "stecken" ? slotsVon(x).length : x.modus === "pruefen" ? 1 : x.karten.length;
   emit("answer", Object.keys(neu).length === n ? { ...neu } : undefined);
 }
 
@@ -158,7 +164,7 @@ const winkel = computed(() => Math.max(-9, Math.min(9, (summe("contra") - summe(
       <div role="group" :aria-label="t.argument">
         <p class="kopf">{{ t.argument }}</p>
         <ul>
-          <li v-for="s in SLOTS" :key="s">
+          <li v-for="s in slotsVon(task)" :key="s">
             <button type="button" class="slot" :class="{ belegt: wahl[s] !== undefined }" @click="slotTippen(s)">
               <strong>{{ slotName(t, s) }}</strong>
               <span class="leise">{{ slotFrage(t, s) }}</span>
@@ -181,7 +187,7 @@ const winkel = computed(() => Math.max(-9, Math.min(9, (summe("contra") - summe(
             </button>
             <!-- die Plätze gleich unter der Karte: am Handy muss man nicht hochscrollen -->
             <span v-if="gewaehlt === b.id" class="knoepfe direkt">
-              <button v-for="s in SLOTS" :key="s" type="button" class="wahl" @click="ablegenDirekt(s)">
+              <button v-for="s in slotsVon(task)" :key="s" type="button" class="wahl" @click="ablegenDirekt(s)">
                 {{ slotName(t, s) }}
               </button>
             </span>
@@ -212,7 +218,7 @@ const winkel = computed(() => Math.max(-9, Math.min(9, (summe("contra") - summe(
     <ul v-else-if="task.modus === 'pruefen'">
       <li v-for="s in SLOTS" :key="s" class="zeile">
         <span
-          ><strong>{{ slotName(t, s) }}</strong> ({{ slotFrage(t, s) }}) {{ task.belegt?.[s].text }}</span
+          ><strong>{{ slotName(t, s) }}</strong> ({{ slotFrage(t, s) }}) {{ task.belegt?.[s]?.text }}</span
         >
         <button type="button" class="wahl" :aria-pressed="wahl['slot'] === s" @click="setzen({ slot: s })">
           <span v-if="wahl['slot'] === s" aria-hidden="true">➜ </span>{{ fuellen(t.waehlen, { slot: slotName(t, s) }) }}

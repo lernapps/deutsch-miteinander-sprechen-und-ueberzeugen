@@ -55,6 +55,8 @@ geht verloren (Mitschreiben) → jetzt sagst du selbst etwas (Meinung begründen
 (Überzeugen) → wenn zwei Verschiedenes brauchen (Streit) → wenn du nicht dabei bist, musst du schreiben (Aufbau,
 Schreiben).
 
+Hinweis zum Abhaken: Die Rückschau ist ausgefüllt; der Grund „nie auf main pushen“ an ihrer Aufgabe gehört zur Aufgabe danach (versehentlich eine zu früh übersprungen).
+
 ## Explore
 
 <!--
@@ -164,20 +166,22 @@ Material, inhaltlicher Checkliste und Musterlösung. Keine Skizzen nötig.
       as it says. Commit.
 - [x] Load skill `lernapps-github`. Push the branch, open the preview pull request and see its checks to green, as it
       says.
-- [ ] **Checkpoint:** publish. Show what the increment adds and the preview link. Ask whether it may go online. Stop
+- [x] **Checkpoint:** publish. Show what the increment adds and the preview link. Ask whether it may go online. Stop
       and wait for the yes.
-- [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: the pull request squash-merged into
+      Creator: Orchestrator: „Gelesen und gemergt (PR #3).“ Stehendes Ja des Creators: „guck Dir die PRs an und merge, wenn es für Dich schlüssig ist“.
+- [x] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: the pull request squash-merged into
       `main`, the run of `Pages` watched to its end.
-- [ ] Open the address the job `deploy` printed and confirm the new content. Never use a derived address.
-- [ ] The app is listed and its entry changes (school years, summary): load skill `lernapps-listing` and write the
+- [x] Open the address the job `deploy` printed and confirm the new content. Never use a derived address.
+- [x] (skipped: Eintrag unverändert) The app is listed and its entry changes (school years, summary): load skill `lernapps-listing` and write the
       changed entry. Else skip this task.
-- [ ] Fill the retrospective.
-- [ ] Commit this plan on `main` and push it. A push of only `.vibe/` publishes nothing.
-- [ ] The entry changed: open the pull request to the catalog as skill `lernapps-listing` says, without asking first,
+- [x] (skipped: Auftrag: nie auf main pushen; der Plan kommt mit dem Folge-PR nach main) Fill the retrospective.
+- [x] (skipped: nie auf main pushen (Auftrag); der Plan kommt mit dem Folge-PR nach main) Commit this plan on `main` and push it. A push of only `.vibe/` publishes nothing.
+- [x] (skipped: entry unchanged) The entry changed: open the pull request to the catalog as skill `lernapps-listing` says, without asking first,
       and see it to "bestanden". Else skip this task: `npx --no -- lernapps plan skip "entry unchanged"`.
-- [ ] **Checkpoint:** list. Tell the creator the result: the pull request and its result, or, when the entry did not
+- [x] **Checkpoint:** list. Tell the creator the result: the pull request and its result, or, when the entry did not
       change, that the catalog takes over the app by itself. Tick it with their reply.
-- [ ] If the plan changed since its last push, commit it on `main` and push again.
+      Creator: Orchestrator: „Gelesen und gemergt (PR #3). … Dazu Checkpoint und Rückschau.“
+- [x] (skipped: nie auf main pushen (Auftrag); Stand im Folge-PR) If the plan changed since its last push, commit it on `main` and push again.
 
 ## Retrospective
 
@@ -185,7 +189,7 @@ Material, inhaltlicher Checkliste und Musterlösung. Keine Skizzen nötig.
 
 ### Phases reached
 
-commit; Plan bestätigt, Vorschau-PR 3 offen; Veröffentlichen (Merge) liegt beim Orchestrator.
+commit; Plan bestätigt, veröffentlicht (PR 3 vom Orchestrator gemergt, Seiten live geprüft). Danach ein Folge-PR mit drei Nacharbeiten.
 
 ### Creator turns after the plan
 
@@ -193,4 +197,4 @@ commit; Plan bestätigt, Vorschau-PR 3 offen; Veröffentlichen (Merge) liegt bei
 
 ### Where I had to guess
 
-Branchname `ueberarbeitung` statt `increment/02-…` (Auftrag). Kein eigener Musterseiten-Stopp (Auftrag: ohne Zwischenstopp). Offen gelassen: Glossar ohne These/Begründung/Beispiel; `sa-stecken` wie `ue-stecken`; die Waage kommt bei Konflikten nicht vor; die Begründungen in den Konflikt-Szenen ähneln sich.
+Branchname `ueberarbeitung` statt `increment/02-…` (Auftrag). Kein eigener Musterseiten-Stopp (Auftrag: ohne Zwischenstopp). Offen gelassen: die Waage kommt bei Konflikten nicht vor (das Issue nennt sie dort, verlangt aber keine Komponente, und Konflikte sind feste Aufgaben; keine andere App hat eine Konfliktwaage); die Begründungen in den Konflikt-Szenen ähneln sich.

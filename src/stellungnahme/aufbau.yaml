@@ -166,16 +166,31 @@ blocks:
         component: Argumentbaukasten
         props:
           modus: stecken
+          zwei: true
           mitStoerer: true
           streitfragen: { data: streitfragen }
           texte: { data: baukasten-texte }
         examples:
           accepted:
             - seed: 1
-              answer: { "these": "these-pro", "begruendung": "sofa-pro1-b", "beispiel": "sofa-pro1-e" }
+              answer:
+                {
+                  "these": "these-pro",
+                  "begruendung": "sofa-pro1-b",
+                  "beispiel": "sofa-pro1-e",
+                  "begruendung2": "sofa-pro2-b",
+                  "beispiel2": "sofa-pro2-e",
+                }
           rejected:
             - seed: 1
-              answer: { "these": "these-pro", "begruendung": "sofa-pro1-e", "beispiel": "sofa-pro1-b" }
+              answer:
+                {
+                  "these": "these-pro",
+                  "begruendung": "sofa-pro1-b",
+                  "beispiel": "sofa-pro2-e",
+                  "begruendung2": "sofa-pro2-b",
+                  "beispiel2": "sofa-pro1-e",
+                }
   - type: section
     id: selbst
     title: Planen für den Kletterbaum

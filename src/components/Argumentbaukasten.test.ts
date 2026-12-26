@@ -61,11 +61,34 @@ test("stecken: jedes passende Argument gilt, auch das der Gegenseite, wenn keine
   }
 });
 
+test("stecken mit zwei Argumenten: beide Reihenfolgen gelten, vertauschte Beispiele und doppelte Begründung nicht", () => {
+  for (const seed of seeds) {
+    const p = props("stecken", { zwei: true, mitStoerer: true });
+    const task = generate(seed, p);
+    const l = solution(task);
+    expect(task.seite).toBeTruthy();
+    expect(check(task, l), `seed ${seed}`).toBe(true);
+    const { these, begruendung, beispiel, begruendung2, beispiel2 } = l as Record<string, string>;
+    const tausch = {
+      these,
+      begruendung: begruendung2,
+      beispiel: beispiel2,
+      begruendung2: begruendung,
+      beispiel2: beispiel,
+    };
+    expect(check(task, tausch as Record<string, string>)).toBe(true);
+    expect(check(task, { ...l, beispiel: beispiel2!, beispiel2: beispiel! })).toBe(false);
+    expect(check(task, { ...l, begruendung2: begruendung!, beispiel2: beispiel! })).toBe(false);
+    expect(check(task, wrong(task))).toBe(false);
+    expect(reason(task, wrong(task), p)).toBeTruthy();
+  }
+});
+
 test("pruefen: genau ein Teil passt nicht, und jede Stelle kommt vor", () => {
   const fehler = new Set<string>();
   for (const seed of seeds) {
     const task = generate(seed, props("pruefen"));
-    const { these, begruendung, beispiel } = task.belegt!;
+    const { these, begruendung, beispiel } = task.belegt as Required<NonNullable<typeof task.belegt>>;
     const passt = [
       these.typ === "these",
       begruendung.typ === "begruendung" && begruendung.seite === task.seite,
