@@ -74,6 +74,12 @@ keinen Grund nennen, der **dagegen** spricht.
 
 - Aufgabe `mb-sortieren` (unten)
 
+- **These**: Deine Meinung in einem Satz.
+
+- **Begründung**: Die Antwort auf „Warum?“, die man prüfen kann.
+
+- **Beispiel**: Ein Fall, an dem man sieht, dass die Begründung stimmt.
+
 - Aufgabe `mb-stecken` (unten)
 
 - Aufgabe `mb-verbinden` (unten)
@@ -159,8 +165,7 @@ keinen Grund nennen, der **dagegen** spricht.
   - Nr. 15: Frage: „Soll der Pausenhof ein Klettergerüst bekommen?“ Du bist dafür. Tippe einen Baustein an, dann ein Feld. Ein volles Feld leerst du durch Antippen. Bausteine bleiben übrig, und es gibt mehr als eine Lösung. - „Wer sich in der Pause bewegt, kann danach besser stillsitzen.“ - „Gestern waren nach dem Toben in der Pause alle in der Lesestunde ruhig.“ - „Auf dem kleinen Hof bliebe dann kaum Platz zum Ballspielen.“ - „Der Pausenhof soll ein Klettergerüst bekommen.“ - „Schon jetzt stoßen die Fußballer beim Spielen an die Tischtennisplatte.“ - „Tim traute sich im Sommer erst zwei Sprossen hoch und im Herbst schon bis ganz oben.“ - „Zum Klettern braucht man Mut und Geschick, und beides kann man üben.“ - „Der Pausenhof soll kein Klettergerüst bekommen.“ → Lösung: - These: „Der Pausenhof soll ein Klettergerüst bekommen.“ - Begründung: „Wer sich in der Pause bewegt, kann danach besser stillsitzen.“ - Beispiel: „Gestern waren nach dem Toben in der Pause alle in der Lesestunde ruhig.“
   - Nr. 16: Frage: „Soll die Schülerbücherei ein Sofa bekommen?“ Du bist dafür. Tippe einen Baustein an, dann ein Feld. Ein volles Feld leerst du durch Antippen. Bausteine bleiben übrig, und es gibt mehr als eine Lösung. - „Die Bücherei soll kein Sofa bekommen.“ - „Gestern hockten Jon und Aylin auf dem Boden, um zusammen einen Atlas anzusehen.“ - „Auf einem weichen Platz liest man länger.“ - „Ein Sofa nimmt Platz für Regale weg.“ - „Als letzte Woche das neue Regal kam, passte es nur noch in die Leseecke, wo das Sofa hinsoll.“ - „Zu Hause liest Mira auf der Couch ganze Kapitel, am Küchentisch nur eine Seite.“ - „Die Bücherei soll ein Sofa bekommen.“ - „Auf einem Sofa können zwei Kinder gemeinsam in ein Buch schauen.“ → Lösung: - These: „Die Bücherei soll ein Sofa bekommen.“ - Begründung: „Auf einem weichen Platz liest man länger.“ - Beispiel: „Zu Hause liest Mira auf der Couch ganze Kapitel, am Küchentisch nur eine Seite.“
   - Nr. 17: Frage: „Soll die Schülerbücherei ein Sofa bekommen?“ Du bist dafür. Tippe einen Baustein an, dann ein Feld. Ein volles Feld leerst du durch Antippen. Bausteine bleiben übrig, und es gibt mehr als eine Lösung. - „Als letzte Woche das neue Regal kam, passte es nur noch in die Leseecke, wo das Sofa hinsoll.“ - „Gestern hockten Jon und Aylin auf dem Boden, um zusammen einen Atlas anzusehen.“ - „Auf einem weichen Platz liest man länger.“ - „Ein Sofa nimmt Platz für Regale weg.“ - „Auf einem Sofa können zwei Kinder gemeinsam in ein Buch schauen.“ - „Die Bücherei soll kein Sofa bekommen.“ - „Zu Hause liest Mira auf der Couch ganze Kapitel, am Küchentisch nur eine Seite.“ - „Die Bücherei soll ein Sofa bekommen.“ → Lösung: - These: „Die Bücherei soll ein Sofa bekommen.“ - Begründung: „Auf einem weichen Platz liest man länger.“ - Beispiel: „Zu Hause liest Mira auf der Couch ganze Kapitel, am Küchentisch nur eine Seite.“
-  - Nr. 18: Frage: „Braucht das Lehrerzimmer ein Trampolin?“ Du bist dagegen. Tippe einen Baustein an, dann ein Feld. Ein volles Feld leerst du durch Antippen. Bausteine bleiben übrig, und es gibt mehr als eine Lösung. - „Beim Hüpfen kippen volle Tassen um.“ - „Nach zehn Sprüngen wusste Frau Dachs sofort wieder, wo ihr Schlüssel lag.“ - „Gestern passte zwischen Kopierer und Kaffeemaschine nicht einmal ein Stuhl.“ - „Das Lehrerzimmer braucht ein Trampolin.“ - „Das Lehrerzimmer braucht kein Trampolin.“ - „Für ein Trampolin ist im Lehrerzimmer zu wenig Platz.“ - „Gestern schwappte schon beim Zuschlagen der Tür Tee über die Hefte.“ - „Bewegung macht müde Köpfe wach.“ → Lösung: - These: „Das Lehrerzimmer braucht kein Trampolin.“ - Begründung: „Beim Hüpfen kippen volle Tassen um.“ - Beispiel: „Gestern schwappte schon beim Zuschlagen der Tür Tee über die Hefte.“
-- Hier stehen die Nummern 1 bis 18 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 17 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe mb-verbinden
 
@@ -214,7 +219,8 @@ keinen Grund nennen, der **dagegen** spricht.
   - Nr. 15: Das Argument soll dafür sein: „Soll der Pausenhof ein Klettergerüst bekommen?“ Ein Teil dieses Arguments passt nicht zu den anderen. Welcher? - These: „Der Pausenhof soll ein Klettergerüst bekommen.“ - Begründung: „Auf dem kleinen Hof bliebe dann kaum Platz zum Ballspielen.“ - Beispiel: „Gestern waren nach dem Toben in der Pause alle in der Lesestunde ruhig.“ → Lösung: Begründung
   - Nr. 16: Das Argument soll dafür sein: „Soll die Schülerbücherei ein Sofa bekommen?“ Ein Teil dieses Arguments passt nicht zu den anderen. Welcher? - These: „Die Bücherei soll ein Sofa bekommen.“ - Begründung: „Ein Sofa nimmt Platz für Regale weg.“ - Beispiel: „Gestern hockten Jon und Aylin auf dem Boden, um zusammen einen Atlas anzusehen.“ → Lösung: Begründung
   - Nr. 17: Das Argument soll dafür sein: „Soll die Schülerbücherei ein Sofa bekommen?“ Ein Teil dieses Arguments passt nicht zu den anderen. Welcher? - These: „Als letzte Woche das neue Regal kam, passte es nur noch in die Leseecke, wo das Sofa hinsoll.“ - Begründung: „Auf einem Sofa können zwei Kinder gemeinsam in ein Buch schauen.“ - Beispiel: „Gestern hockten Jon und Aylin auf dem Boden, um zusammen einen Atlas anzusehen.“ → Lösung: These
-- Hier stehen die Nummern 1 bis 17 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+  - Nr. 18: Das Argument soll dagegen sein: „Braucht das Lehrerzimmer ein Trampolin?“ Ein Teil dieses Arguments passt nicht zu den anderen. Welcher? - These: „Das Lehrerzimmer braucht kein Trampolin.“ - Begründung: „Beim Hüpfen kippen volle Tassen um.“ - Beispiel: „Gestern passte zwischen Kopierer und Kaffeemaschine nicht einmal ein Stuhl.“ → Lösung: Beispiel
+- Hier stehen die Nummern 1 bis 18 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe mb-beispiel
 
