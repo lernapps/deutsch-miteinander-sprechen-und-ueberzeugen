@@ -1,69 +1,79 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Gesprächsregeln
-description: Gesprächsregeln nennen, erklären, warum sie helfen, und Regelbrüche in Gesprächen finden.
+description: An einem Klassenrat ohne Ergebnis merken, was Gesprächsregeln retten, und Regelbrüche finden.
 competencies: [gespraechsregeln]
 scope: |
-  Sechs Gesprächsregeln: Andere ausreden lassen (sonst geht ein Gedanke verloren), sich melden und warten (sonst
-  kommen nur die Lautesten dran), beim Thema bleiben (sonst wird nichts entschieden), an das Gesagte anknüpfen (sonst
-  reden alle aneinander vorbei), niemanden auslachen (sonst traut sich keiner mehr), freundlich bleiben (sonst streitet
-  man über den Ton statt über die Sache). Anknüpfen heißt: erst aufgreifen, was der andere gesagt hat, dann etwas
-  Eigenes hinzufügen.
+  Sechs Gesprächsregeln, jede rettet etwas: andere ausreden lassen (den Gedanken dessen, der gerade spricht), sich
+  melden und warten (den Platz derer, die noch nicht dran waren), beim Thema bleiben (die Entscheidung), an das Gesagte
+  anknüpfen (die Antwort: erst aufgreifen, dann Eigenes hinzufügen), niemanden auslachen und freundlich bleiben (den
+  Mut mitzureden und das Reden über die Sache). Auslachen ist ein Sonderfall von Unfreundlichkeit.
 blocks:
+  - type: text
+    text: |
+      Bald entscheidet deine Klasse wieder etwas: Wohin geht der Ausflug? Wer gießt die Pflanzen? Wenn du weißt, woran
+      Gespräche scheitern, kannst du dafür sorgen, dass dein Vorschlag überhaupt gehört wird.
   - type: section
     id: einstieg
-    title: Was geht hier schief?
+    title: Zehn Minuten, kein Ergebnis
     blocks:
-      - type: single-choice
-        id: gr-start
-        text: "Im Klassenrat reden fünf Kinder gleichzeitig über den Ausflug. Nach zehn Minuten ist noch nichts entschieden. Was fehlt?"
+      - type: example
+        title: Klassenrat (ausgedacht)
+        blocks:
+          - type: text
+            text: |
+              Frau Kern: „Wohin soll der Ausflug gehen?“
+
+              Noor: „Zur Burg, weil man von oben weit sehen kann und –“
+
+              Jon: „Zoo!“
+
+              Emil: „Burg ist doch Babykram.“
+
+              Mira: „Habt ihr gesehen? Ich habe neue Turnschuhe!“
+
+              (Kurz ist es still. Noor holt gerade Luft.)
+
+              Jon: „Zoo!“
+      - type: multiple-choice
+        id: gr-verloren
+        text: "Am Ende steht nichts fest. Was ist unterwegs verloren gegangen?"
         options:
-          - text: Eine Regel, wer wann spricht und dass alle zuhören.
+          - text: Ein Teil von Noors Grund, warum es die Burg sein soll.
             correct: true
-            info: Wenn nur einer spricht und die anderen zuhören, kann man aufeinander antworten.
-          - text: Alle sollten noch lauter reden, damit man sie hört.
+            info: Jon ruft dazwischen, und Noors Satz bleibt mittendrin stehen.
+          - text: Eine Antwort auf Noors Gedanken, die weiterführt.
+            correct: true
+            info: Jon ruft nur „Zoo!“, Emil macht die Burg schlecht, Mira redet von Schuhen.
+          - text: Jons Wunsch, dass es in den Zoo gehen soll.
             correct: false
-            info: Lauter werden hilft niemandem. Wenn alle laut sind, versteht man noch weniger.
-          - text: Ein Thema mit weniger Möglichkeiten zum Streiten.
+            info: Den hat die Klasse sogar zweimal gehört. Verloren ging er nicht.
+          - text: Die Frage, die Frau Kern am Anfang gestellt hat.
             correct: false
-            info: Das Thema ist nicht das Problem. Auch ein einfaches Thema geht so unter.
-        explanation: Gesprächsregeln sorgen dafür, dass jeder Gedanke gehört wird.
+            info: Noor und Jon antworten darauf, die Frage ist angekommen.
+        explanation: Nicht zu wenige Ideen waren das Problem. Sie sind nur nicht aufeinander getroffen.
   - type: section
     id: regel
-    title: Sechs Regeln
+    title: Jede Regel rettet etwas
     blocks:
       - type: text
-        text: Ein Gespräch ist wie ein gemeinsamer Bau. Jeder Beitrag kommt nacheinander dazu und soll zum vorigen passen. Dabei helfen Regeln.
-      - type: table
-        caption: Gesprächsregeln und was ohne sie passiert
-        header: [Regel, Ohne sie]
-        rowHeaders: true
-        rows:
-          - [Andere ausreden lassen, Ein Gedanke bleibt halb fertig.]
-          - [Sich melden und warten, Nur die Lautesten kommen dran.]
-          - [Beim Thema bleiben, Am Ende ist nichts entschieden.]
-          - [An das Gesagte anknüpfen, Alle reden aneinander vorbei.]
-          - [Niemanden auslachen, Keiner traut sich mehr.]
-          - [Freundlich bleiben, Man streitet über den Ton statt über die Sache.]
-      - type: example
-        title: Anknüpfen
-        blocks:
-          - type: text
-            text: |
-              Mats: „Ich bin für einen Kaktus, weil er wenig Wasser braucht.“
+        text: |
+          Sieh nach, wodurch etwas verloren ging. Jon redet mitten in Noors Satz: **Andere ausreden lassen** rettet den
+          Gedanken dessen, der gerade spricht. **Sich melden und warten** schützt die anderen, die noch nicht dran waren:
+          Wer einfach losruft, nimmt ihnen den Platz, auch wenn gerade niemand redet. Mira erzählt von Schuhen: **Beim
+          Thema bleiben** sorgt dafür, dass am Ende etwas entschieden ist. Jon wiederholt nur „Zoo!“. **An das Gesagte
+          anknüpfen** heißt, erst aufzugreifen, was jemand gesagt hat, und dann Eigenes dazuzutun, zum Beispiel: „Weit
+          sehen ist toll, aber im Zoo sieht man Tiere aus der Nähe.“
 
-              **So knüpft Gesa an:** „Stimmt, das ist praktisch. Ein Farn sieht aber gemütlicher aus.“
+          Emil nennt die Burg Babykram. Wer so abgestempelt wird, sagt beim nächsten Mal lieber nichts. Darum gilt
+          **freundlich bleiben**, damit ihr über die Sache streitet und nicht über den Ton. Besonders gilt **niemanden
+          auslachen**: Das ist die verletzendste Art, unfreundlich zu sein.
 
-              **So nicht:** „Farn!“ Hier geht Gesa gar nicht auf Mats ein.
-      - type: note
-        title: Leicht verwechselt
-        blocks:
-          - type: text
-            text: |
-              „Ausreden lassen“ heißt: Ich unterbreche nicht, wenn jemand mitten im Satz ist. „Sich melden“ heißt: Ich
-              warte, bis ich das Wort bekomme, auch wenn gerade niemand redet.
+          Manchmal passen zwei Regeln zu einem Fehler. Dann zählt jede von beiden.
+
+          **Merke: Frag bei jedem Fehler im Gespräch, was dabei verloren geht. Die passende Regel rettet genau das.**
   - type: section
     id: uebung
-    title: Übungen
+    title: Regeln anwenden
     blocks:
       - type: vue-component
         id: gr-szene
@@ -80,23 +90,20 @@ blocks:
           rejected:
             - seed: 1
               answer: { "zeile": 1, "regel": "anknuepfen" }
-      - type: matching
-        id: gr-folgen
-        text: Was passiert, wenn jemand so handelt? Ordne die Folge zu.
-        pairs:
-          - left: Paul kichert, als Tim von seiner Angst beim Schwimmen erzählt.
-            right: Ein Kind erzählt beim nächsten Mal nichts mehr.
-          - left: Lea erzählt beim Thema Wandertag von ihrem Fahrrad.
-            right: Die Klasse entscheidet in dieser Stunde nichts.
-          - left: Jon ruft seine Idee dazwischen, obwohl er nicht dran ist.
-            right: Leisere kommen gar nicht zu Wort.
-          - left: Mira fängt an zu reden, während Ben noch seinen Grund erklärt.
-            right: Ein Gedanke bleibt halb fertig.
-          - left: Gesa sagt nur ihre eigene Idee und geht auf niemanden ein.
-            right: Alle reden aneinander vorbei.
-          - left: Emil nennt Sinas Vorschlag dumm.
-            right: Man streitet über den Ton statt über die Sache.
-        explanation: Zu jeder Regel gehört eine Folge. Wer die Folge kennt, weiß auch, warum die Regel gut ist.
+      - type: single-choice
+        id: gr-warum
+        text: "Lea meint: „Sich melden ist unnötig, wenn gerade niemand redet.“ Was spricht dagegen?"
+        options:
+          - text: Wer langsamer nachdenkt, kommt nie dran, weil andere sofort losreden.
+            correct: true
+            info: Die Regel hält den Platz frei für die, die noch nicht so weit sind.
+          - text: Wer ohne Meldung redet, spricht fast immer über etwas anderes.
+            correct: false
+            info: Man kann ohne Meldung genau beim Thema sein. Darum geht es bei dieser Regel nicht.
+          - text: Ohne Meldung versteht man die einzelnen Wörter nicht mehr.
+            correct: false
+            info: Wenn nur einer spricht, versteht man ihn auch ohne Meldung.
+        explanation: Sich melden regelt, wer als Nächstes darf, nicht nur, dass nacheinander geredet wird.
       - type: single-choice
         id: gr-anknuepfen
         text: "Sina sagt: „Wir sollten die Bücherei öfter besuchen, weil man dort neue Comics findet.“ Welche Antwort knüpft an?"
@@ -106,29 +113,41 @@ blocks:
             info: Das greift ein Wort auf, führt aber vom Vorschlag weg.
           - text: "Neue Comics locken. Aber wann haben wir dafür Zeit?"
             correct: true
-            info: Er nimmt Sinas Grund auf und bringt eine neue Frage zum Thema.
+            info: Die Antwort nimmt Sinas Grund auf und bringt eine neue Frage zum Thema.
           - text: "Die Bücherei ist doch immer offen, ich finde das gut."
             correct: false
             info: Der Satz lobt nur und antwortet nicht auf Sinas Grund.
         explanation: Anknüpfen heißt, den Gedanken des anderen aufzunehmen und weiterzuführen.
+  - type: section
+    id: selbst
+    title: Ayla war krank
+    blocks:
       - type: open-task
-        id: gr-umschreiben
+        id: gr-brief
         task: |
-          Schreib diese Szene so um, dass sie gelingt, oder sprich sie mit jemandem. Jon: „Wir spielen Völkerball.“
-          Aylin: „Immer bestimmst du alles!“ Jon: „Dann spiel halt allein.“
+          Ayla war krank und fragt dich: „Warum steht für die Klassenparty wieder nichts fest?“ So lief das Gespräch
+          (ausgedacht):
+
+          Herr Aziz: „Was wünscht ihr euch für die Klassenparty?“
+          Sina: „Ich fände ein Quiz gut, weil da auch mitmachen kann, wer nicht tanzt. Man könnte –“
+          Ben: „MUSIK! Wir brauchen Musik!“
+          Mats: „Quiz ist was für Streber.“
+          Emil: „Moment. Sina, meinst du ein Quiz mit zwei Mannschaften?“
+          Gesa: „Übrigens, wer hat mein Mäppchen?“
+
+          Schreib Ayla in vier oder fünf Sätzen: drei Stellen, an denen etwas schiefging, und was dadurch jeweils
+          verloren ging. Schreib dazu, was Ben hätte sagen können, um an Sina anzuknüpfen.
         points:
-          - text: Niemand beleidigt die Idee, sondern sagt, was daran nicht klappt.
+          - text: "Ben ruft in Sinas Satz hinein: Was man beim Quiz machen könnte, bleibt ungesagt."
             source: /gespraech/regeln/#regel
-          - text: Jeder Satz greift etwas auf, was vorher gesagt wurde.
+          - text: "Mats macht das Quiz mit „Streber“ schlecht: Sina traut sich vielleicht nicht mehr, etwas vorzuschlagen."
             source: /gespraech/regeln/#regel
-          - text: Am Ende gibt es einen nächsten Schritt, dem beide zustimmen.
-            source: /gespraech/regeln/#uebung
-          - text: Meine Sätze sind vollständig und höflich.
-            kind: form
+          - text: "Gesa fragt nach dem Mäppchen: Das gehört nicht zur Party, also kommt die Klasse der Entscheidung nicht näher."
+            source: /gespraech/regeln/#regel
+          - text: "Was Ben sagen könnte, greift zuerst Sinas Vorschlag oder Grund auf und führt ihn dann weiter, etwa mit Musik oder einer Frage zum Quiz."
+            source: /gespraech/regeln/#regel
         solution: |
-          Jon: „Ich schlage Völkerball vor, weil viele mitspielen können.“
-          Aylin: „Dass viele mitspielen können, finde ich gut. Mir tun aber die harten Bälle weh. Geht auch ein weicher?“
-          Jon: „Gut, wir nehmen den weichen Ball. Spielst du mit?“
-          Aylin: „Ja, so machen wir es.“
-      - type: text
-        text: Als Nächstes übst du, richtig zuzuhören.
+          „Liebe Ayla, Ben hat Sina unterbrochen, deshalb weiß keiner, wie ihr Quiz gehen sollte. Mats hat gesagt, Quiz
+          sei was für Streber, und so etwas macht Mut kaputt. Dann hat Gesa nach ihrem Mäppchen gefragt, und wir waren
+          weg von der Party. Ben hätte sagen können: ‚Dass beim Quiz auch Nichttänzer mitmachen, finde ich gut. Geht dazu
+          noch Musik in den Pausen?‘“

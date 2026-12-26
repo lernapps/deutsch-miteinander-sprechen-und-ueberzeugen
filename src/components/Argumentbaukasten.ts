@@ -153,6 +153,7 @@ const PRUEF_FEHLER = [
   "begruendung-stoerer",
   "begruendung-beispiel",
   "beispiel-fremd",
+  "beispiel-anderes",
   "beispiel-stoerer",
 ];
 
@@ -205,6 +206,9 @@ export function generate(seed: number, props: Props): Task {
       belegt.begruendung = waehle(stoerer, next);
     } else if (art === "begruendung-beispiel") {
       belegt.begruendung = gBsp;
+    } else if (art === "beispiel-anderes") {
+      fehler = "beispiel";
+      belegt.beispiel = zBsp;
     } else if (art === "beispiel-fremd") {
       fehler = "beispiel";
       belegt.beispiel = gBsp;

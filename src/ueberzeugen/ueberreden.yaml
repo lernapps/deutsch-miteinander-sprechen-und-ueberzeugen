@@ -1,17 +1,21 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Überzeugen oder überreden
-description: Überzeugen und Überreden unterscheiden und ein Anliegen mit Gründen vortragen.
+description: An Janas Bitte merken, welche Sätze Gründe sind, und ein Anliegen ohne Druck vortragen.
 competencies: [ueberzeugen-ueberreden]
 scope: |
   Überzeugen heißt: Ich nenne Gründe, der andere prüft sie und stimmt aus Einsicht zu. Überreden heißt: Ich dränge den
-  anderen, ohne einen Grund zu nennen, zum Beispiel mit Drohung, Schmeichelei, Versprechen, „alle machen das“ oder
-  einer bloßen Behauptung. Überredung passt in keinen Platz eines Arguments. Die Waage zeigt, was für und was gegen
+  anderen, ohne einen Grund zur Sache zu nennen, zum Beispiel mit Drohung, Schmeichelei, Versprechen, „alle machen das“
+  oder einer bloßen Behauptung. Überredung passt in keinen Platz eines Arguments. Die Waage zeigt, was für und was gegen
   einen Vorschlag spricht. Ein Anliegen überzeugend vortragen heißt: sagen, was ich möchte, eine Begründung, ein
-  Beispiel, ohne Druck.
+  Beispiel, ohne Druck, und einen Einwand des anderen ernst nehmen.
 blocks:
+  - type: text
+    text: |
+      Du kannst ein Argument bauen. Aber nicht jeder Satz, der Zustimmung will, ist eins. Wenn du den Unterschied merkst,
+      lässt du dich nicht so leicht zu etwas drängen, und deine eigenen Bitten klingen ehrlicher.
   - type: section
     id: einstieg
-    title: Gleicher Wunsch, zwei Wege
+    title: Jana will länger aufbleiben
     blocks:
       - type: single-choice
         id: ue-start
@@ -33,11 +37,12 @@ blocks:
     blocks:
       - type: text
         text: |
-          Du weißt schon: Ein Argument hat These, Begründung und Beispiel. Damit kannst du **überzeugen**. Wer dagegen
-          **überredet**, will, dass der andere nachgibt, ohne nachzudenken.
+          Nur „Am Samstag kann ich ausschlafen“ sagt etwas über die Sache: An dem Tag ist keine Schule. Die Eltern können prüfen, ob das stimmt
+          und ob es reicht. Damit **überzeugt** Jana. Die Drohung und die Schmeichelei wollen, dass die Eltern nachgeben, ohne
+          nachzudenken. Das ist **Überredung**, und sie kommt in mehreren Arten:
       - type: definition
         term: Überredung
-        explanation: Ein Satz, der zum Zustimmen drängt, aber keinen Grund nennt.
+        explanation: "Ein Satz, der zum Zustimmen bringen soll, aber keinen Grund zur Sache nennt: Er drängt oder behauptet nur."
       - type: table
         caption: Fünf Arten der Überredung
         header: [Art, So klingt sie]
@@ -50,18 +55,15 @@ blocks:
           - [Behauptung ohne Grund, "Das ist einfach das Beste."]
       - type: text
         text: |
-          Die **Waage** hilft beim Entscheiden. In die eine Schale kommen die Gründe dafür (**Pro**), in die andere die Gründe dagegen
-          (**Contra**). „Ein Garten macht Arbeit“ ist zum Beispiel Contra. Wo mehr liegt, dahin neigt sie sich. Zählen allein reicht aber nicht: Ein wichtiger Grund kann schwerer wiegen als zwei kleine. In der Übung zählt jeder Grund gleich.
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: |
-              Frag bei jedem Satz: **Nennt er einen Grund, oder macht er nur Druck?** Auch ein netter Satz kann nur Druck
-              sein.
+          Janas Eltern denken vielleicht: Dann ist sie am Samstag trotzdem müde. Bei einer Entscheidung gibt es
+          meist auch solche Gründe dagegen. Die **Waage** hält beide Seiten: Gründe dafür heißen
+          **Pro**, Gründe dagegen **Contra**. Wer überzeugen will, nimmt auch die Contra-Seite ernst und antwortet darauf.
+          Ein wichtiger Grund kann schwerer wiegen als zwei kleine; in der Übung zählt aber jeder gleich.
+
+          **Merke: Frag bei jedem Satz: Sagt er etwas über die Sache, oder drängt er nur oder behauptet bloß?**
   - type: section
     id: uebung
-    title: Übungen
+    title: Trennen und wiegen
     blocks:
       - type: vue-component
         id: ue-sortieren
@@ -94,7 +96,7 @@ blocks:
         id: ue-art
         text: Welche Art der Überredung ist das?
         pairs:
-          - left: "„Du leihst mir das Buch, weil ich dir sonst nie wieder helfe.“"
+          - left: "„Ich sag’s ganz lieb: Leih mir das Buch, sonst lade ich dich nicht ein.“"
             right: Drohung
           - left: "„So gut wie du erklärt das sonst niemand, also mach meine Aufgabe.“"
             right: Schmeichelei
@@ -104,7 +106,7 @@ blocks:
             right: Alle machen das
           - left: "„Das muss so sein, das sieht man doch.“"
             right: Behauptung ohne Grund
-        explanation: "Auch ein Satz mit „weil“ kann eine Drohung sein. Frag, ob er zur Sache etwas sagt."
+        explanation: "Auch ein Satz, der lieb klingt, kann eine Drohung sein. Frag, ob er zur Sache etwas sagt."
       - type: vue-component
         id: ue-waage
         component: Argumentbaukasten
@@ -123,8 +125,8 @@ blocks:
         id: ue-brief
         text: |
           Jonas schreibt an seine Eltern: „Ich möchte im Verein Fußball spielen. Alle aus meiner Klasse dürfen das auch. Ich
-          bewege mich dann zweimal in der Woche. Ihr seid doch die besten Eltern, sagt Ja. Neulich war ich nach dem
-          Probetraining so müde, dass ich sofort einschlief.“ Welche Sätze überreden nur?
+          bewege mich dann zweimal in der Woche. Ihr seid doch die besten Eltern, sagt Ja. Beim Probetraining bin ich neulich
+          so viel gerannt wie sonst die ganze Woche nicht.“ Welche Sätze überreden nur?
         options:
           - text: "Alle aus meiner Klasse dürfen das auch."
             correct: true
@@ -135,9 +137,9 @@ blocks:
           - text: "Ihr seid doch die besten Eltern, sagt Ja."
             correct: true
             info: Das ist Schmeichelei.
-          - text: "Neulich war ich nach dem Probetraining so müde, dass ich sofort einschlief."
+          - text: "Beim Probetraining bin ich neulich so viel gerannt wie sonst die ganze Woche nicht."
             correct: false
-            info: Das ist ein Beispiel. Es zeigt, dass Jonas sich beim Training auspowert.
+            info: Das ist ein Beispiel. Es zeigt, wie viel Bewegung das Training bringt.
         explanation: In einem Text kann beides stecken. Nimm die Überredung heraus, dann bleiben Gründe übrig.
       - type: vue-component
         id: ue-stecken
@@ -169,18 +171,46 @@ blocks:
           rejected:
             - seed: 1
               answer: { "slot": "these" }
+      - type: single-choice
+        id: ue-einwand
+        text: "Du möchtest mit ins Zeltlager. Dein Vater sagt: „Du hast doch noch nie woanders geschlafen.“ Welche Antwort nimmt seine Sorge ernst?"
+        options:
+          - text: "Stimmt. Darum probiere ich es vorher eine Nacht bei Oma."
+            correct: true
+            info: Die Antwort greift die Sorge auf und zeigt, was man dagegen tun kann.
+          - text: "Im Zeltlager lernt man, zusammen etwas aufzubauen."
+            correct: false
+            info: Das ist ein guter Grund dafür, auf die Sorge antwortet er aber nicht.
+          - text: "Wenn du mich nicht lässt, bin ich wirklich sehr traurig."
+            correct: false
+            info: Das drängt. Die Sorge bleibt, wie sie war.
+        explanation: Auf einen Gegengrund, also Contra, antwortet man zur Sache.
+  - type: section
+    id: selbst
+    title: Pauls Nachricht
+    blocks:
       - type: open-task
-        id: ue-anliegen
-        task: "Du möchtest mit der Klasse einen Ausflug in den Zoo oder ins Museum machen. Überzeuge deine Lehrerin in drei bis vier Sätzen, ohne sie zu überreden."
+        id: ue-paul
+        task: |
+          Paul hat eine Nachricht an seine Mutter getippt und fragt dich vorher um Rat (ausgedacht): „Mama, ich will mit
+          ins Zeltlager. Wenn ich nicht darf, räume ich nie mehr auf. Im Zelt lernt man, zusammen etwas aufzubauen. Alle
+          aus meiner Straße dürfen so was. Du bist doch die coolste Mama.“
+
+          Du weißt: Beim Projekttag hat Paul mit Ben ein Zelt aufgestellt, allein hätte er es nicht geschafft. Und Mama macht sich Sorgen: „Und wenn es die ganze Woche regnet?“
+
+          Schreib die Nachricht für Paul neu und gib seinem Grund ein Beispiel. Sag ihm außerdem in einem Satz, warum du die Drohung gestrichen hast.
         points:
-          - text: Ich sage klar, was ich möchte.
+          - text: Die Drohung „nie mehr aufräumen“, die Schmeichelei „coolste Mama“ und „alle aus meiner Straße“ stehen nicht mehr drin.
             source: /ueberzeugen/ueberreden/#regel
-          - text: Ich nenne mindestens eine Begründung und ein Beispiel.
+          - text: Pauls Grund, dass man beim Zelten lernt, zusammen etwas aufzubauen, hat jetzt ein Beispiel.
+            source: /meinung/begruenden/#regel
+          - text: Die Nachricht antwortet auf Mamas Sorge vor Regen, etwa mit Regenjacke, dichtem Zelt oder einem festen Raum.
             source: /ueberzeugen/ueberreden/#regel
-          - text: Kein Satz droht, schmeichelt, verspricht oder beruft sich auf „alle“.
+          - text: "Mein Satz an Paul sagt: Eine Drohung nennt keinen Grund, warum das Zeltlager gut wäre."
             source: /ueberzeugen/ueberreden/#regel
-          - text: Ich habe die Sätze höflich und vollständig formuliert.
-            kind: form
         solution: |
-          „Ich würde gern mit der Klasse ins Naturkundemuseum gehen. Dort sieht man, was wir in Bio gerade lernen. Als ich
-          letztes Jahr vor dem Dinosaurierskelett stand, habe ich erst verstanden, wie groß ein Oberschenkelknochen sein kann.“
+          „Mama, ich möchte gern mit ins Zeltlager, weil man dort lernt, zusammen etwas aufzubauen. Beim Projekttag habe
+          ich mit Ben ein Zelt aufgestellt, und allein hätte ich es nicht geschafft. Zum Regen: Ich nehme die Regenjacke
+          und eine Plane mit. Können wir vorher nachfragen, ob es bei Regen einen festen Raum gibt?“
+
+          „Paul, deine Drohung sagt Mama nicht, warum das Zeltlager gut ist. Sie ärgert sie nur.“

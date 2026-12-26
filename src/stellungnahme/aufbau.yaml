@@ -1,19 +1,72 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: So ist sie gebaut
-description: Die Teile einer Stellungnahme und die vier Stationen des Schreibfahrplans.
+description: An zwei Zetteln an die Schulleitung merken, was eine Stellungnahme braucht, und sie planen.
 competencies: [schriftlich-stellung-nehmen]
 scope: |
-  Eine Stellungnahme hat eine Einleitung mit der Streitfrage, die eigene Meinung, zwei oder drei Argumente mit
-  Begründung und Beispiel und einen Schluss, der zusammenfasst oder einen Wunsch nennt. Verbindungswörter wie
-  „außerdem“, „ein weiterer Grund ist“ und „deshalb“ verbinden die Teile. Der Schreibfahrplan hat vier Stationen: Ziel
-  und Adressat, Plan, Schreiben, Überarbeiten.
+  Eine Stellungnahme ist so geschrieben, dass jemand, der nicht dabei war, nichts nachfragen muss: eine Einleitung mit
+  der Streitfrage, die eigene Meinung, zwei oder drei Argumente mit Begründung und Beispiel und einen Schluss, der
+  zusammenfasst oder einen Wunsch nennt. Verbindungswörter wie „außerdem“, „ein weiterer Grund ist“ und „deshalb“
+  verbinden die Teile. Der Schreibfahrplan hat vier Stationen: Ziel und Adressat, Plan, Schreiben, Überarbeiten.
+  Überredung gehört nicht hinein.
 blocks:
+  - type: text
+    text: |
+      Bisher saßen alle, die mitreden, zusammen und konnten nachfragen. Manchmal entscheidet aber jemand, der nicht
+      dabei ist, zum Beispiel die Schulleitung über den Schulhof. Dann schreibst du eine Stellungnahme (das ist hier die Schreibform,
+      also die Art des Textes), und zwar so, dass niemand nachfragen muss.
   - type: section
     id: einstieg
-    title: Vier Stationen
+    title: Zwei Zettel im Briefkasten
+    blocks:
+      - type: example
+        title: An die Schulleitung (ausgedacht)
+        blocks:
+          - type: text
+            text: |
+              **Zettel A:** „Bank!!! Unbedingt. Gestern kalter Boden. Ihr wisst schon.“
+
+              **Zettel B:** „Sollen wir auf dem Schulhof eine Bank bekommen? Ich finde ja. Auf einer Bank kann man sich
+              ausruhen. Gestern saß ich nach dem Sport auf dem kalten Boden. Außerdem
+              kann man dort in Ruhe reden. Am Dienstag standen Mira und ich die ganze Pause neben den Fahrrädern, um etwas zu
+              besprechen. Darum wünsche ich mir eine Bank vor den Sommerferien.“
+      - type: multiple-choice
+        id: sa-fund
+        text: "Was muss die Schulleiterin bei Zettel A raten?"
+        options:
+          - text: Worum es eigentlich geht, nämlich eine Bank für den Schulhof.
+            correct: true
+            info: "„Bank!!!“ kann vieles sein: eine Bank, wo und für wen?"
+          - text: Warum der kalte Boden für eine Bank spricht.
+            correct: true
+            info: "Der Zettel nennt nur den Boden. Dass man sich nicht ausruhen kann, steht nicht da."
+          - text: Ob der Person die Sache wichtig ist.
+            correct: false
+            info: Das zeigen die Ausrufezeichen und „Unbedingt“ deutlich. Es ist aber noch kein Grund.
+          - text: Ob der Boden gestern kalt war.
+            correct: false
+            info: Das steht auf dem Zettel.
+        explanation: Zettel B beantwortet der Reihe nach, was eine Leserin sich fragt.
+  - type: section
+    id: regel
+    title: Die Fragen der Leserin
     blocks:
       - type: text
-        text: "Eine Stellungnahme ist deine Meinung zum Nachlesen. Du kennst schon Meinung, Begründung und Beispiel. Jetzt kommt das Schreiben dazu: erst klären, wer liest (1), dann Stichwörter sammeln (2), dann Sätze schreiben (3), zuletzt prüfen und bessern (4)."
+        text: |
+          Zettel B geht der Reihe nach durch, was die Schulleiterin wissen will. „Worum geht es?“ beantwortet die
+          **Einleitung** mit der Streitfrage, also der Frage, über die entschieden wird. „Was willst du?“ beantwortet deine **Meinung**. „Warum?“ beantworten zwei
+          oder drei **Argumente**, jedes mit Begründung und Beispiel. „Und was nun?“ beantwortet der **Schluss**, der
+          zusammenfasst oder einen Wunsch nennt. Wörter wie „außerdem“, „ein weiterer Grund ist“, „zum Beispiel“, „weil“
+          und „deshalb“ zeigen, wie die Sätze zusammenhängen. Überredung hat dort keinen Platz.
+
+          So ein Text entsteht nicht in einem Rutsch. Der Schreibfahrplan hat vier Stationen. Zuerst klärst du **Ziel und
+          Adressat**: Was willst du erreichen, und wer liest? Beim **Plan** sammelst du Argumente mit Beispielen und
+          notierst deine Meinung in Stichwörtern. Beim **Schreiben** machst du daraus Sätze, verbindest sie und endest mit
+          dem Schluss. Beim **Überarbeiten** prüfst du und besserst aus.
+
+          **Merke: Schreib so, dass jemand, der nicht dabei war, nichts nachfragen muss.**
+      - type: definition
+        term: Stellungnahme
+        explanation: Ein Text, in dem du zu einer Frage deine Meinung sagst und sie mit Argumenten stützt.
       - type: vue-component
         id: sa-fahrplan
         component: SchreibfahrplanAnzeige
@@ -38,49 +91,31 @@ blocks:
           Auftrag: Die Klasse darf wünschen, was auf den Schulhof kommt. Adressat: die Schulleitung.
           Stationen: 1 Ziel und Adressat, 2 Plan, 3 Schreiben, 4 Überarbeiten.
   - type: section
-    id: regel
-    title: Die Teile
-    blocks:
-      - type: table
-        caption: So baust du deinen Text
-        header: [Teil, Was steht da?]
-        rowHeaders: true
-        rows:
-          - [Einleitung, Worum geht es? Die Streitfrage.]
-          - [Meinung, Was findest du?]
-          - [Argumente, "Zwei oder drei, je mit Begründung und Beispiel."]
-          - [Schluss, Zusammenfassung oder Wunsch.]
-      - type: note
-        title: Wörter, die verbinden
-        blocks:
-          - type: text
-            text: "Außerdem, ein weiterer Grund ist, zum Beispiel, weil, deshalb."
-  - type: section
     id: uebung
-    title: Übungen
+    title: Teile zuordnen und bauen
     blocks:
       - type: matching
         id: sa-teile
         text: Zu welchem Teil gehört der Satz?
         pairs:
-          - left: "Sollen wir auf dem Schulhof eine Bank bekommen?"
+          - left: "Darf unsere Klasse im Schulgarten einen Laubhaufen für Igel anlegen?"
             right: Einleitung
-          - left: "Ich finde, wir brauchen eine."
+          - left: "Ich halte das für eine gute Idee."
             right: Meinung
-          - left: "Auf einer Bank kann man sich ausruhen. Gestern saß ich nach dem Sport auf dem kalten Boden."
+          - left: "Igel finden dort Schutz. Bei Noor im Garten schläft jeden Winter einer unter dem Laub."
             right: Argument
-          - left: "Deshalb wünsche ich mir eine Bank vor den Sommerferien."
+          - left: "Darum bitten wir Sie um eine Ecke dafür."
             right: Schluss
         explanation: Die Frage öffnet, die Meinung folgt, die Argumente stützen, der Schluss rundet ab.
       - type: ordering
         id: sa-reihenfolge
         text: Bring die Sätze in die richtige Reihenfolge.
         items:
-          - Sollte unsere Klasse eine Lesezeit am Morgen bekommen?
+          - Soll unsere Klasse die Lesezeit am Morgen behalten?
           - Ich bin dafür.
-          - "Ein Grund ist, dass man ruhig in den Unterricht startet. Als wir Montag lasen, war es danach still."
+          - "Ein Grund ist, dass man ruhig in den Unterricht startet. Als wir am Montag lasen, war es danach still."
           - "Außerdem kommt man jeden Tag ein Stück weiter. Mira hat so in zwei Wochen ihren Krimi geschafft."
-          - Deshalb wünsche ich mir zehn Minuten Lesen am Morgen.
+          - Deshalb wünsche ich mir, dass die zehn Minuten Lesen bleiben.
         explanation: Streitfrage, Meinung, Argument, noch ein Argument, Schluss mit Wunsch.
       - type: vue-component
         id: sa-zuordnen
@@ -141,19 +176,34 @@ blocks:
           rejected:
             - seed: 1
               answer: { "these": "these-pro", "begruendung": "sofa-pro1-e", "beispiel": "sofa-pro1-b" }
+  - type: section
+    id: selbst
+    title: Planen für den Kletterbaum
+    blocks:
       - type: open-task
         id: sa-plan
         task: |
-          Plane eine Stellungnahme an die Schulleitung: Soll auf dem Schulhof ein Kletterbaum stehen? Notiere in Stichwörtern Meinung, zwei
-          Argumente mit Beispiel und einen Schluss.
+          Die Klasse darf sich etwas für den Schulhof wünschen, und du bist für einen Kletterbaum. In der Klassenumfrage
+          (ausgedacht) stand:
+
+          „Gestern konnten nach dem Toben in der Pause alle in Mathe besser zuhören.“ · „Wer dagegen ist, darf nicht mehr mitspielen.“ · „An der Kletterwand im Park
+          warten wir aufeinander und helfen uns.“ · „Alle anderen Schulen haben einen.“ · „Wer sich bewegt, kann danach besser aufpassen.“ · „Ein
+          Baum braucht weichen Boden darunter.“
+
+          Plane deinen Brief an die Schulleitung in Stichwörtern: Streitfrage, Meinung, zwei Argumente, Schluss. Streich,
+          was Überredung ist, und sag warum.
         points:
-          - text: Meine Meinung ist eindeutig.
+          - text: "Zuerst stehen die Streitfrage (Kletterbaum auf dem Schulhof?) und meine Meinung dafür, am Ende ein Wunsch, etwa nach weichem Boden."
             source: /stellungnahme/aufbau/#regel
-          - text: Jedes Argument hat eine Begründung und ein Beispiel.
+          - text: "Ein Argument ist Bewegung: Wer sich bewegt, kann besser aufpassen, wie gestern nach dem Toben in Mathe."
             source: /stellungnahme/aufbau/#regel
-          - text: Mein Schluss nennt einen Wunsch oder fasst zusammen.
+          - text: "Ein zweites hat auch Begründung und Beispiel, etwa: Beim Klettern übt man, sich zu helfen, wie an der Kletterwand im Park."
             source: /stellungnahme/aufbau/#regel
+          - text: "Gestrichen sind „darf nicht mehr mitspielen“ (Drohung) und „alle anderen Schulen“ (alle machen das), beides nennt keinen Grund zur Sache."
+            source: /ueberzeugen/ueberreden/#regel
         solution: |
-          Meinung: dafür. Argument 1: Bewegung in der Pause, Beispiel: gestern nach Mathe saßen alle steif auf der Mauer.
-          Argument 2: gemeinsames Spielen, Beispiel: an der Kletterwand im Park warten wir aufeinander und helfen uns.
-          Schluss: Wunsch nach einem Baum mit weichem Boden darunter.
+          Streitfrage: Soll der Schulhof einen Kletterbaum bekommen? Meinung: dafür.
+          Argument 1: Wer sich bewegt, kann besser aufpassen; Beispiel: gestern nach dem Toben in Mathe.
+          Argument 2: Beim Klettern übt man, sich zu helfen; Beispiel: an der Kletterwand im Park warten wir aufeinander.
+          Schluss: Wunsch nach einem Kletterbaum mit weichem Boden.
+          Gestrichen: „darf nicht mehr mitspielen“ (Drohung) und „alle anderen Schulen“ (kein Grund zur Sache).

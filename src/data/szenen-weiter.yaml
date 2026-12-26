@@ -29,14 +29,14 @@
     - "Ich sehe, dein Referat ist wichtig. Dann telefoniere ich eben gar nicht mit Oma."
     - "Wir teilen genau: Jeder bekommt das Tablet für zehn Minuten, ohne Ausnahme."
   gruende:
-    - "Er geht auf beide Anliegen ein."
+    - "Er fragt erst, was Mats braucht, und sagt dann, was Sina braucht."
     - "Er klingt nett und ohne Vorwurf."
     - "Er sorgt dafür, dass beide nicht mehr diskutieren."
 - id: gruppe
   frage: "Gruppenarbeit: Lea hat allein weitergemacht. Was sagt Jon jetzt am besten?"
   hinweis: "Frag: Klärt der Satz, was passiert ist, oder verteilt er Schuld?"
   zeilen:
-    - { wer: Jon, text: "Du hast das Plakat einfach ohne uns fertig gemacht." }
+    - { wer: Jon, text: "Du hast am Plakat einfach ohne uns weitergemacht." }
     - { wer: Lea, text: "Ihr habt ja nichts getan." }
     - { wer: Jon, text: "Ich war am Dienstag krank." }
     - { wer: Lea, text: "Das wusste ich nicht. Ich hatte Angst, wir schaffen es nicht." }
@@ -61,6 +61,6 @@
     - "Lass uns knobeln. Wer gewinnt, bekommt heute das ganze Feld."
     - "Dann spielt ihr eben, und wir üben gar nicht mehr für das Turnier."
   gruende:
-    - "Er gibt beiden Gruppen Zeit auf dem Feld."
-    - "Er klingt fair und höflich."
+    - "Jede Gruppe bekommt eine Zeit, in der sie üben kann."
+    - "Er überlässt die Entscheidung dem Zufall."
     - "Er sorgt dafür, dass beide Gruppen sofort Ruhe geben."
