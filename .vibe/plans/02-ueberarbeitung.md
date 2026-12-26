@@ -185,12 +185,12 @@ Material, inhaltlicher Checkliste und Musterlösung. Keine Skizzen nötig.
 
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+commit; Plan bestätigt, Vorschau-PR 3 offen; Veröffentlichen (Merge) liegt beim Orchestrator.
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+0 (nur die Orchestrator-Session).
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, content guide, messages or answers, and your choice. "None" if none. -->
+Branchname `ueberarbeitung` statt `increment/02-…` (Auftrag). Kein eigener Musterseiten-Stopp (Auftrag: ohne Zwischenstopp). Offen gelassen: Glossar ohne These/Begründung/Beispiel; `sa-stecken` wie `ue-stecken`; die Waage kommt bei Konflikten nicht vor; die Begründungen in den Konflikt-Szenen ähneln sich.

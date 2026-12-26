@@ -25,14 +25,14 @@ blocks:
         title: An die Schulleitung (ausgedacht)
         blocks:
           - type: text
-            text: "„Ey, ich finde, wir brauchen neue Fahrradständer. Weil sonst liegen die Räder rum. Und so.“"
+            text: "„Ey, ich finde, wir brauchen neue Fahrradständer. Sonst liegen die Räder rum. Und so.“"
       - type: multiple-choice
         id: sn-pruefen
         text: Welche Fragen der Checkliste erfüllt Jons Text noch nicht?
         options:
           - text: Passt die Sprache zu dem, der den Text liest?
             correct: true
-            info: "„Ey“, „weil sonst liegen“ und „und so“ passen nicht zu einem Brief an die Schulleitung."
+            info: "„Ey“, „Sonst liegen die Räder rum“ und „und so“ passen nicht zu einem Brief an die Schulleitung."
           - text: Fasst der Schluss zusammen oder nennt er einen Wunsch?
             correct: true
             info: "„Und so“ sagt weder das eine noch das andere."
@@ -41,10 +41,10 @@ blocks:
             info: Jon sagt im ersten Satz, was er will, nämlich neue Ständer.
           - text: Hat jedes Argument eine Begründung und ein Beispiel?
             correct: true
-            info: Er gibt nur eine Begründung. Ein Beispiel fehlt.
+            info: "Er nennt nur, was sonst passiert. Ein Beispiel fehlt."
           - text: Verbinden Wörter die Teile?
             correct: true
-            info: "Nach „Und so“ bricht der Text ab. Außer „weil“ verbindet nichts die Teile."
+            info: "Nach „Und so“ bricht der Text ab. Kein Wort wie „weil“ oder „deshalb“ zeigt, wie die Sätze zusammenhängen."
         explanation: Prüf Frage für Frage. Eine Stellungnahme ist erst fertig, wenn jede erfüllt ist.
   - type: section
     id: regel
@@ -208,6 +208,7 @@ blocks:
           Zeit, und wer Hilfe braucht, bekommt sie.“
 
           Für die Übungsgruppen ginge auch: „… Ich bin dafür, weil manche allein nicht weiterkommen. Emil hat zum Beispiel
-          erst in einer Übungsgruppe das Bruchrechnen verstanden. Außerdem fragt man in einer kleinen Gruppe leichter nach.
-          Das Kind traut sich das im Moment nicht. Dass dann die Lesezeit wegfällt, ist schade. Darum wünsche ich mir,
+          erst in einer Übungsgruppe das Bruchrechnen verstanden. Außerdem fragt man in einer kleinen
+          Gruppe leichter nach. Bei uns sagt zum Beispiel ein Kind, dass es sich vor allen beim Lesen nicht zu fragen traut.
+          Dass dann die Lesezeit wegfällt, ist schade. Darum wünsche ich mir,
           dass wir freitags eine Lesestunde behalten.“

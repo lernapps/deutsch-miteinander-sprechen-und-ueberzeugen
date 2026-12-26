@@ -10,7 +10,7 @@
     - { wer: Ida, text: "Ich finde, ein Aquarium wäre toll, weil man dabei ruhig wird." }
     - { wer: Ben, text: "Stimmt. Und wer füttert die Fische in den Ferien? Das sollten wir klären, weil –" }
     - { wer: Mira, text: "Ich finde, wir nehmen Guppys, die sind bunt!" }
-    - { wer: Ida, text: "Guppys sind wirklich schön." }
+    - { wer: Ida, text: "Meine Tante könnte die Fische in den Ferien füttern." }
 - id: ausflug
   frage: "Die Klasse plant den Wandertag: Wo wird eine Gesprächsregel verletzt?"
   zeile: 2

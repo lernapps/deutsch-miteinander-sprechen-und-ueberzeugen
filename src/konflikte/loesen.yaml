@@ -91,12 +91,12 @@ blocks:
         explanation: Hinter einem Vorwurf steckt meist ein Anliegen. Erst wer es hört, findet eine Lösung.
       - type: ordering
         id: kf-schritte
-        text: Ordne die Schritte, mit denen Lea und Jon den Streit klären.
+        text: Ordne die Schritte, mit denen Noor und Ben den Streit klären.
         items:
           - Beide warten einen Moment, bis sie ruhig sind.
-          - Lea und Jon schildern nacheinander, was passiert ist.
+          - Noor und Ben schildern nacheinander, was passiert ist.
           - Sie sagen, was sie brauchen.
-          - Sie sammeln Vorschläge für die Pause.
+          - Sie sammeln Vorschläge für das Buch.
           - Sie wählen einen Vorschlag, dem beide zustimmen.
         explanation: Erst Ruhe, dann Sicht, Anliegen, Vorschläge und Wahl.
       - type: vue-component

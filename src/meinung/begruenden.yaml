@@ -152,7 +152,7 @@ blocks:
         points:
           - text: Mein Beispiel erzählt von Bienen an Blumen, nicht nur davon, dass Blumen schön sind.
             source: /meinung/begruenden/#regel
-          - text: Es erzählt etwas, das passiert ist, mit Ort oder Zeit.
+          - text: Es erzählt einen Fall, erlebt oder möglich, mit Ort oder Zeit.
             source: /meinung/begruenden/#regel
         solution: "Zum Beispiel: „Im Juni saßen auf unserem Balkon den ganzen Nachmittag Bienen auf dem Lavendel.“"
   - type: section
