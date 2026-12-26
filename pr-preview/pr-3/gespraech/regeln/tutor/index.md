@@ -60,7 +60,7 @@ Emil: „Burg ist doch Babykram.“
 
 Mira: „Habt ihr gesehen? Ich habe neue Turnschuhe!“
 
-(Kurz ist es still. Leni überlegt noch.)
+(Kurz ist es still. Noor holt gerade Luft.)
 
 Jon: „Zoo!“
 
@@ -123,7 +123,7 @@ Manchmal passen zwei Regeln zu einem Fehler. Dann zählt jede von beiden.
   - Nr. 3: Gespräch über das Sportfest: Wo wird eine Gesprächsregel verletzt? - Herr Aziz: „Wer möchte beim Sackhüpfen mitmachen?“ - Tim: „Ich würde gern, aber ich hüpfe noch nicht so gut.“ - Aylin: „Wir können zusammen üben.“ - Paul: „Haha, Tim hüpft wie ein nasser Sack!“ Welche Regel wird verletzt? - Andere ausreden lassen - Sich melden und warten - Beim Thema bleiben - An das Gesagte anknüpfen - Niemanden auslachen - Freundlich bleiben → Lösung: Paul: „Haha, Tim hüpft wie ein nasser Sack!“ (Niemanden auslachen)
   - Nr. 4: Partnerarbeit: Wo wird eine Gesprächsregel verletzt? - Emil: „Das ist die dümmste Idee, die ich je gehört habe.“ - Sina: „Dann sag, wie du es machen würdest.“ - Emil: „Ich würde das Plakat zuerst gliedern.“ - Sina: „Gut, dann fangen wir damit an.“ Welche Regel wird verletzt? - Andere ausreden lassen - Sich melden und warten - Beim Thema bleiben - An das Gesagte anknüpfen - Niemanden auslachen - Freundlich bleiben → Lösung: Emil: „Das ist die dümmste Idee, die ich je gehört habe.“ (Freundlich bleiben)
   - Nr. 5: Klassengespräch: Wo wird eine Gesprächsregel verletzt? - Frau Kern: „Was wünscht ihr euch für den Pausenhof? Erst Ida.“ - Ida: „Ich wünsche mir eine Bank im Schatten.“ - Ben: „Tore! Wir brauchen Tore!“ - Frau Kern: „Ida, wo soll die Bank stehen?“ Welche Regel wird verletzt? - Andere ausreden lassen - Sich melden und warten - Beim Thema bleiben - An das Gesagte anknüpfen - Niemanden auslachen - Freundlich bleiben → Lösung: Ben: „Tore! Wir brauchen Tore!“ (Sich melden und warten)
-  - Nr. 6: Klassenrat: Wo wird eine Gesprächsregel verletzt? - Ida: „Ich finde, ein Aquarium wäre toll, weil man dabei ruhig wird.“ - Ben: „Stimmt. Und wer füttert die Fische in den Ferien? Das sollten wir klären, weil –“ - Mira: „Ich finde, wir nehmen Guppys, die sind bunt!“ - Ida: „Guppys sind wirklich schön.“ Welche Regel wird verletzt? - Andere ausreden lassen - Sich melden und warten - Beim Thema bleiben - An das Gesagte anknüpfen - Niemanden auslachen - Freundlich bleiben → Lösung: Mira: „Ich finde, wir nehmen Guppys, die sind bunt!“ (Andere ausreden lassen)
+  - Nr. 6: Klassenrat: Wo wird eine Gesprächsregel verletzt? - Ida: „Ich finde, ein Aquarium wäre toll, weil man dabei ruhig wird.“ - Ben: „Stimmt. Und wer füttert die Fische in den Ferien? Das sollten wir klären, weil –“ - Mira: „Ich finde, wir nehmen Guppys, die sind bunt!“ - Ida: „Meine Tante könnte die Fische in den Ferien füttern.“ Welche Regel wird verletzt? - Andere ausreden lassen - Sich melden und warten - Beim Thema bleiben - An das Gesagte anknüpfen - Niemanden auslachen - Freundlich bleiben → Lösung: Mira: „Ich finde, wir nehmen Guppys, die sind bunt!“ (Andere ausreden lassen)
 
 ### Aufgabe gr-warum
 

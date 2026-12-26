@@ -123,9 +123,9 @@ was er braucht, ihr sammelt Vorschläge und wählt einen, dem beide zustimmen.
 
 ### Aufgabe kf-schritte
 
-- Aufgabe: Ordne die Schritte, mit denen Lea und Jon den Streit klären.
+- Aufgabe: Ordne die Schritte, mit denen Noor und Ben den Streit klären.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Beide warten einen Moment, bis sie ruhig sind., 2. Lea und Jon schildern nacheinander, was passiert ist., 3. Sie sagen, was sie brauchen., 4. Sie sammeln Vorschläge für die Pause., 5. Sie wählen einen Vorschlag, dem beide zustimmen.
+- Lösung: 1. Beide warten einen Moment, bis sie ruhig sind., 2. Noor und Ben schildern nacheinander, was passiert ist., 3. Sie sagen, was sie brauchen., 4. Sie sammeln Vorschläge für das Buch., 5. Sie wählen einen Vorschlag, dem beide zustimmen.
 - Erklärung: Erst Ruhe, dann Sicht, Anliegen, Vorschläge und Wahl.
 - Link: [../?via=tutor#kf-schritte](../?via=tutor#kf-schritte)
 
