@@ -37,9 +37,9 @@ blocks:
     blocks:
       - type: text
         text: |
-          Nur der erste Satz sagt etwas über die Sache: Morgen ist keine Schule. Die Eltern können prüfen, ob das stimmt
-          und ob es reicht. Damit **überzeugt** Jana. Die beiden anderen Sätze bringen die Eltern dazu nachzugeben, ohne
-          dass sie nachdenken müssen. Das ist **Überredung**, und sie kommt in mehreren Arten:
+          Nur „Am Samstag kann ich ausschlafen“ sagt etwas über die Sache: An dem Tag ist keine Schule. Die Eltern können prüfen, ob das stimmt
+          und ob es reicht. Damit **überzeugt** Jana. Die Drohung und die Schmeichelei wollen dass die Eltern nachgeben, ohne
+          nachzudenken. Das ist **Überredung**, und sie kommt in mehreren Arten:
       - type: definition
         term: Überredung
         explanation: Ein Satz, der zum Zustimmen drängt, aber keinen Grund zur Sache nennt.
@@ -181,9 +181,9 @@ blocks:
           ins Zeltlager. Wenn ich nicht darf, räume ich nie mehr auf. Im Zelt lernt man, zusammen etwas aufzubauen. Alle
           aus meiner Klasse fahren mit. Du bist doch die coolste Mama.“
 
-          Er weiß auch, was Mama Sorgen macht: „Und wenn es die ganze Woche regnet?“
+          Du weißt: Beim Projekttag hat Paul mit Ben ein Zelt aufgestellt, allein hätte er es nicht geschafft. Und Mama macht sich Sorgen: „Und wenn es die ganze Woche regnet?“
 
-          Schreib die Nachricht für Paul neu und gib seinem Grund ein Beispiel (denk dir eins aus). Sag ihm außerdem in einem Satz, warum du die Drohung gestrichen hast.
+          Schreib die Nachricht für Paul neu und gib seinem Grund ein Beispiel. Sag ihm außerdem in einem Satz, warum du die Drohung gestrichen hast.
         points:
           - text: Die Drohung „nie mehr aufräumen“, die Schmeichelei „coolste Mama“ und „alle fahren mit“ stehen nicht mehr drin.
             source: /ueberzeugen/ueberreden/#regel
@@ -194,8 +194,8 @@ blocks:
           - text: "Mein Satz an Paul sagt: Eine Drohung nennt keinen Grund, warum das Zeltlager gut wäre."
             source: /ueberzeugen/ueberreden/#regel
         solution: |
-          „Mama, ich möchte gern mit ins Zeltlager, weil man dort lernt, zusammen etwas aufzubauen. Beim Projekttag haben
-          wir zu zweit ein Zelt aufgestellt, und allein hätte ich es nicht geschafft. Zum Regen: Ich nehme die Regenjacke
+          „Mama, ich möchte gern mit ins Zeltlager, weil man dort lernt, zusammen etwas aufzubauen. Beim Projekttag habe
+          ich mit Ben ein Zelt aufgestellt, und allein hätte ich es nicht geschafft. Zum Regen: Ich nehme die Regenjacke
           und eine Plane mit. Können wir vorher nachfragen, ob es bei Regen einen festen Raum gibt?“
 
           „Paul, deine Drohung sagt Mama nicht, warum das Zeltlager gut ist. Sie ärgert sie nur.“

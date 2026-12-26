@@ -38,7 +38,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Nur bei der ersten Antwort kann Ben nachdenken: Wird man beim Fische-Beobachten wirklich ruhig? Die Antwort sagt
+          Bei „Weil man Fische beobachten und dabei ruhig werden kann“ kann Ben nachdenken: Stimmt das? Die Antwort sagt
           etwas über das Aquarium, das stimmen oder nicht stimmen kann. Das ist eine **Begründung**. „Es gehört einfach
           hin“ wiederholt nur, was Leo will. Dass sein Onkel eins hat, sagt nichts darüber, was die Klasse davon hätte.
 
@@ -56,7 +56,7 @@ blocks:
         explanation: These, Begründung und Beispiel, die zusammenpassen.
   - type: section
     id: uebung
-    title: Bauen und prüfen
+    title: Der Argumentationsbaukasten
     blocks:
       - type: vue-component
         id: mb-sortieren
@@ -147,7 +147,7 @@ blocks:
               answer: { "slot": "these" }
       - type: open-task
         id: mb-beispiel
-        task: "Jemand sagt: „Wir sollten im Schulgarten mehr Blumen säen, weil dann Bienen Futter finden.“ Jemand anderes zweifelt: „Kommen denn wirklich Bienen?“ Schreib ein Beispiel dazu, das den Zweifel ausräumt."
+        task: "Jemand sagt: „Wir sollten im Schulgarten mehr Blumen säen, weil dann Bienen Futter finden.“ Jemand anderes zweifelt: „Kommen denn wirklich Bienen?“ Schreib ein Beispiel dazu, das den Zweifel ausräumt: etwas, das du erlebt hast, oder ein Fall, wie er passiert sein könnte."
         points:
           - text: Mein Beispiel erzählt von Bienen an Blumen, nicht nur davon, dass Blumen schön sind.
             source: /meinung/begruenden/#regel

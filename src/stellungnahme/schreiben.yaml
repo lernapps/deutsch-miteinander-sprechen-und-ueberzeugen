@@ -49,7 +49,7 @@ blocks:
           das der Person so ins Gesicht sagen?
 
           Die Leserin hat auch eigene Gedanken. Vielleicht denkt sie: „Dafür ist kein Geld da.“ Ein guter Text greift
-          diesen **Gegengrund** auf und antwortet: „Ich weiß, dass Ständer Geld kosten. Aber schon zwei Bügel würden
+          diesen **Gegengrund** (auf der Waage: Contra) auf und antwortet: „Ich weiß, dass Ständer Geld kosten. Aber schon zwei Bügel würden
           reichen.“ So zeigt er, dass er nachgedacht hat.
 
           **Merke: Prüf deinen Text Frage für Frage mit den Augen dessen, der ihn liest.**
@@ -148,12 +148,12 @@ blocks:
         explanation: "Prüf den ganzen Text Frage für Frage."
       - type: single-choice
         id: sn-gegen
-        text: "Du willst eine Kletterwand. Die Schulleiterin meint, sie sei zu gefährlich. Welcher Satz antwortet darauf?"
+        text: "Du willst den Kletterbaum. Die Schulleiterin meint, er sei zu gefährlich. Welcher Satz antwortet darauf?"
         options:
-          - text: "Gefährlich wird es nur ohne Matte, darum wünschen wir uns eine dicke Matte darunter."
+          - text: "Ein weicher Boden darunter fängt auf, wenn jemand abrutscht."
             correct: true
             info: Der Satz nimmt die Sorge auf und zeigt, wie man ihr begegnen kann.
-          - text: "Klettern macht großen Spaß, und in der Pause ist uns sonst oft langweilig."
+          - text: "Beim Klettern übt man Mut und Geschick, und das braucht man oft."
             correct: false
             info: Das ist ein neuer Grund dafür. Auf die Gefahr antwortet er nicht.
           - text: "Wer das gefährlich findet, hat bestimmt noch nie richtig geklettert."
@@ -179,7 +179,7 @@ blocks:
               ihren Krimi geschafft. Ein Kind sagt, es komme beim Lesen schwer mit und traue sich nicht nachzufragen.
         task: |
 
-          Schreib Frau Lindner deine Stellungnahme, für die Lesezeit oder für die Übungsgruppen. Prüf sie dann mit der
+          Schreib Frau Lindner deine Stellungnahme mit zwei Argumenten, für die Lesezeit oder für die Übungsgruppen. Prüf sie dann mit der
           Checkliste und verbessere sie.
         points:
           - text: Am Anfang steht klar, ob ich für die Lesezeit oder für die Übungsgruppen bin.

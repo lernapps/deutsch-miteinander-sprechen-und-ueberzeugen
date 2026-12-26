@@ -38,8 +38,8 @@ blocks:
     blocks:
       - type: text
         text: |
-          Die beiden ersten Sätze sagen, wie Ben ist: unzuverlässig, einer, der sich alles nimmt. Darauf kann Ben sich
-          nur wehren. Der dritte sagt, was bei Noor los ist, nämlich dass sie heute lesen wollte. Damit kann Ben etwas
+          „Du nimmst dir einfach, was du willst“ und „Jeder weiß, dass du unzuverlässig bist“ sagen, wie Ben ist. Darauf
+          kann Ben sich nur wehren. „Ich habe mein Buch gesucht“ sagt, was bei Noor los ist, nämlich dass sie heute lesen wollte. Damit kann Ben etwas
           tun. So ein Satz heißt **Ich-Botschaft**. Vorsicht: „Ich finde, du bist geizig“ und auch „Ich bin sauer, weil
           du so geizig bist“ beginnen mit „Ich“, urteilen aber wieder über den anderen.
 
@@ -78,13 +78,13 @@ blocks:
         id: kf-anliegen
         text: "Streit in der kurzen Pause: Vorher hatten alle zwei Stunden Mathe, und morgen ist ein Test. Was möchte, wer so spricht?"
         pairs:
-          - left: "„Immer dieses Geschrei!“"
+          - left: "Lea hält sich die Ohren zu, vor ihr liegt das Matheheft: „Immer dieses Geschrei!“"
             right: Ich möchte in Ruhe noch einmal lernen.
-          - left: "„Du willst uns alles verbieten!“"
+          - left: "Jon steht mit dem Ball an der Tür: „Du willst uns alles verbieten!“"
             right: Ich möchte mich nach dem langen Sitzen bewegen.
-          - left: "„So geht das nicht weiter.“"
+          - left: "Die Klassensprecherin schaut vom Matheheft zum Ball: „So geht das nicht weiter.“"
             right: Ich möchte, dass jeder seine Pause nutzen kann.
-          - left: "„Nie fragt mich jemand!“"
+          - left: "Noor hört, wie die anderen über die Pause bestimmen: „Nie fragt mich jemand!“"
             right: Ich möchte mitentscheiden.
         explanation: Hinter einem Vorwurf steckt meist ein Anliegen. Erst wer es hört, findet eine Lösung.
       - type: ordering
@@ -123,7 +123,7 @@ blocks:
           Stell deinen Turm doch woanders hin!“ Am Fenster steht noch ein freier Tisch. Dort zieht es: Ein hoher
           Papierturm würde umkippen.
 
-          Du sollst schlichten. Schreib: das Anliegen von Mira und von Tim, eine Ich-Botschaft, die Mira sagen kann, eine
+          Du sollst den Streit schlichten, also beiden helfen, sich zu einigen. Schreib: das Anliegen von Mira und von Tim, eine Ich-Botschaft, die Mira sagen kann, eine
           Lösung für beide und einen Satz, warum Losen um den Tisch keine gute Lösung wäre.
         points:
           - text: "Miras Anliegen: Ihr Turm soll stehen bleiben. Tims Anliegen: Er will rechtzeitig fertig werden und Platz zum Schneiden haben."

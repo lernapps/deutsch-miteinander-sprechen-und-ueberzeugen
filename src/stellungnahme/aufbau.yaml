@@ -11,8 +11,9 @@ scope: |
 blocks:
   - type: text
     text: |
-      Beim Streit und im Klassenrat kann jeder nachfragen. Die Schulleitung sitzt aber nicht dabei. Willst du, dass sie
-      euren Wunsch versteht, musst du so schreiben, dass sie nichts nachfragen muss.
+      Bisher saßen alle, die mitreden, zusammen und konnten nachfragen. Manchmal entscheidet aber jemand, der nicht
+      dabei ist, zum Beispiel die Schulleitung über den Schulhof. Dann schreibst du eine Stellungnahme, und zwar so, dass
+      niemand nachfragen muss.
   - type: section
     id: einstieg
     title: Zwei Zettel im Briefkasten
@@ -52,14 +53,20 @@ blocks:
       - type: text
         text: |
           Zettel B geht der Reihe nach durch, was die Schulleiterin wissen will. „Worum geht es?“ beantwortet die
-          **Einleitung** mit der Streitfrage. „Was willst du?“ beantwortet deine **Meinung**. „Warum?“ beantworten zwei
+          **Einleitung** mit der Streitfrage, also der Frage, über die entschieden wird. „Was willst du?“ beantwortet deine **Meinung**. „Warum?“ beantworten zwei
           oder drei **Argumente**, jedes mit Begründung und Beispiel. „Und was nun?“ beantwortet der **Schluss**, der
           zusammenfasst oder einen Wunsch nennt. Wörter wie „außerdem“, „ein weiterer Grund ist“, „zum Beispiel“, „weil“
           und „deshalb“ zeigen, wie die Sätze zusammenhängen. Überredung hat dort keinen Platz.
 
-          So ein Text entsteht nicht in einem Rutsch. Der Schreibfahrplan hat vier Stationen.
+          So ein Text entsteht nicht in einem Rutsch. Der Schreibfahrplan hat vier Stationen. Zuerst klärst du **Ziel und
+          Adressat**: Was willst du erreichen, und wer liest? Beim **Plan** sammelst du Argumente mit Beispielen und
+          notierst deine Meinung in Stichwörtern. Beim **Schreiben** machst du daraus Sätze, verbindest sie und endest mit
+          dem Schluss. Beim **Überarbeiten** prüfst du und besserst aus. Die Schreibform ist die Art des Textes.
 
           **Merke: Schreib so, dass jemand, der nicht dabei war, nichts nachfragen muss.**
+      - type: definition
+        term: Stellungnahme
+        explanation: Ein Text, in dem du zu einer Frage deine Meinung sagst und sie mit Argumenten stützt.
       - type: vue-component
         id: sa-fahrplan
         component: SchreibfahrplanAnzeige
@@ -104,11 +111,11 @@ blocks:
         id: sa-reihenfolge
         text: Bring die Sätze in die richtige Reihenfolge.
         items:
-          - Sollte unsere Klasse eine Lesezeit am Morgen bekommen?
+          - Soll unsere Klasse die Lesezeit am Morgen behalten?
           - Ich bin dafür.
           - "Ein Grund ist, dass man ruhig in den Unterricht startet. Als wir am Montag lasen, war es danach still."
           - "Außerdem kommt man jeden Tag ein Stück weiter. Mira hat so in zwei Wochen ihren Krimi geschafft."
-          - Deshalb wünsche ich mir zehn Minuten Lesen am Morgen.
+          - Deshalb wünsche ich mir, dass die zehn Minuten Lesen bleiben.
         explanation: Streitfrage, Meinung, Argument, noch ein Argument, Schluss mit Wunsch.
       - type: vue-component
         id: sa-zuordnen
@@ -179,8 +186,8 @@ blocks:
           Die Klasse darf sich etwas für den Schulhof wünschen, und du bist für einen Kletterbaum. In der Klassenumfrage
           (ausgedacht) stand:
 
-          „Nach dem Toben in der Pause sind alle wacher.“ · „Wer dagegen ist, darf nicht mehr mitspielen.“ · „An der Kletterwand im Park
-          warten wir aufeinander und helfen uns.“ · „Alle anderen Schulen haben einen.“ · „Bewegung macht wach.“ · „Ein
+          „Gestern konnten nach dem Toben in der Pause alle in Mathe besser zuhören.“ · „Wer dagegen ist, darf nicht mehr mitspielen.“ · „An der Kletterwand im Park
+          warten wir aufeinander und helfen uns.“ · „Alle anderen Schulen haben einen.“ · „Wer sich bewegt, kann danach besser aufpassen.“ · „Ein
           Baum braucht weichen Boden darunter.“
 
           Plane deinen Brief an die Schulleitung in Stichwörtern: Streitfrage, Meinung, zwei Argumente, Schluss. Streich,
@@ -188,7 +195,7 @@ blocks:
         points:
           - text: "Die Streitfrage (Kletterbaum auf dem Schulhof?) und meine Meinung dafür stehen zuerst."
             source: /stellungnahme/aufbau/#regel
-          - text: "Ein Argument ist Bewegung: Bewegung macht wach, und nach dem Toben in der Pause sind alle wacher."
+          - text: "Ein Argument ist Bewegung: Wer sich bewegt, kann besser aufpassen, wie gestern nach dem Toben in Mathe."
             source: /stellungnahme/aufbau/#regel
           - text: "Ein zweites hat auch Begründung und Beispiel, etwa: Beim Klettern übt man, sich zu helfen, wie an der Kletterwand im Park."
             source: /stellungnahme/aufbau/#regel
@@ -198,7 +205,7 @@ blocks:
             source: /stellungnahme/aufbau/#regel
         solution: |
           Streitfrage: Soll der Schulhof einen Kletterbaum bekommen? Meinung: dafür.
-          Argument 1: Bewegung macht wach; Beispiel: nach dem Toben in der Pause sind alle wacher.
+          Argument 1: Wer sich bewegt, kann besser aufpassen; Beispiel: gestern nach dem Toben in Mathe.
           Argument 2: Beim Klettern übt man, sich zu helfen; Beispiel: an der Kletterwand im Park warten wir aufeinander.
           Schluss: Wunsch nach einem Kletterbaum mit weichem Boden.
           Gestrichen: „darf nicht mehr mitspielen“ (Drohung) und „alle anderen Schulen“ (kein Grund zur Sache).

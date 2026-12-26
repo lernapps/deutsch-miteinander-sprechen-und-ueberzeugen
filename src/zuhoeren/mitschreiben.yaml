@@ -36,7 +36,7 @@ blocks:
       - type: text
         text: |
           Die lange Notiz hat alles, aber während du sie schreibst, verpasst du den nächsten Satz. „Museum, bald, früh“
-          ist kurz, hilft dir aber nicht. Gut ist die erste Notiz: Sie hat genau das, was du zum Handeln brauchst, und
+          ist kurz, hilft dir aber nicht. Gut ist „Fr, 8 Uhr, Bahnhof → Museum“: Diese Notiz hat genau das, was du zum Handeln brauchst, und
           zwar in wenigen Zeichen. Schreib Stichwörter statt Sätze, kürze ab (Fr, z. B., ca.) und setz Pfeile (→ für
           „führt zu“). Die **W-Fragen** zeigen dir, ob etwas fehlt:
       - type: table
@@ -57,7 +57,7 @@ blocks:
     title: Mitschreiben üben
     blocks:
       - type: text
-        text: Lies Zeile für Zeile und notiere Stichwörter. Dann verbirg den Text und beantworte die Fragen mit deinen Notizen.
+        text: Lies den Text einmal und notiere dabei Stichwörter. Dann verbirg ihn und beantworte die Fragen nur mit deinen Notizen.
       - type: vue-component
         id: ms-text
         component: Hoertext
@@ -73,17 +73,6 @@ blocks:
             verborgen: Der Text ist verborgen. Ergänze jetzt deine Notizen.
         nojs: |
           Guten Morgen! Am Dienstag macht unsere Klasse einen Ausflug in den Tierpark. Wir treffen uns um Viertel vor neun am Haupteingang der Schule. Der Bus fährt genau um neun. Bringt eine Trinkflasche und feste Schuhe mit. Geld für Eis ist nicht nötig, das Eis gibt es von der Klassenkasse. Wir sind um halb drei zurück, weil die Führung bei den Wölfen erst mittags beginnt.
-      - type: open-task
-        id: ms-notiz
-        task: Schreib den Text über den Ausflug in Stichwörtern mit.
-        points:
-          - text: "Wann und wo: Dienstag, 8:45 am Haupteingang der Schule, Bus um 9:00 in den Tierpark."
-            source: /zuhoeren/mitschreiben/#regel
-          - text: "Mitbringen: Trinkflasche und feste Schuhe, Geld für Eis ist nicht nötig."
-            source: /zuhoeren/mitschreiben/#regel
-          - text: "Zurück um 14:30, und Nebensachen wie „Guten Morgen“ stehen nicht da."
-            source: /zuhoeren/mitschreiben/#regel
-        solution: "Di Tierpark · 8:45 Haupteingang, Bus 9:00 · Flasche, feste Schuhe · kein Geld nötig · zurück 14:30 (Wölfe erst mittags)"
       - type: single-choice
         id: ms-zeit
         text: "Wann musst du am Haupteingang sein?"
@@ -154,6 +143,17 @@ blocks:
             correct: false
             info: "Das musst du zu Hause noch wissen."
         explanation: "Frag bei jeder Angabe: Brauche ich sie später?"
+      - type: open-task
+        id: ms-notiz
+        task: Schreib den Text über den Ausflug in Stichwörtern mit.
+        points:
+          - text: "Wann und wo: Dienstag, 8:45 am Haupteingang der Schule, Bus um 9:00 in den Tierpark."
+            source: /zuhoeren/mitschreiben/#regel
+          - text: "Mitbringen: Trinkflasche und feste Schuhe, Geld für Eis ist nicht nötig."
+            source: /zuhoeren/mitschreiben/#regel
+          - text: "Zurück um 14:30, und Nebensachen wie „Guten Morgen“ stehen nicht da."
+            source: /zuhoeren/mitschreiben/#regel
+        solution: "Di Tierpark · 8:45 Haupteingang, Bus 9:00 · Flasche, feste Schuhe · kein Geld nötig · zurück 14:30 (Wölfe erst mittags)"
   - type: section
     id: selbst
     title: Sina ist krank
