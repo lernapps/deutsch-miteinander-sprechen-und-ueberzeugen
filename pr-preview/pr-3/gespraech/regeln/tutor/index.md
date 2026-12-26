@@ -60,6 +60,8 @@ Emil: „Burg ist doch Babykram.“
 
 Mira: „Habt ihr gesehen? Ich habe neue Turnschuhe!“
 
+(Kurz ist es still. Leni überlegt noch.)
+
 Jon: „Zoo!“
 
 - Aufgabe `gr-verloren` (unten)
@@ -76,6 +78,8 @@ sehen ist toll, aber im Zoo sieht man Tiere aus der Nähe.“
 Emil nennt die Burg Babykram. Wer so abgestempelt wird, sagt beim nächsten Mal lieber nichts. Darum gilt
 **freundlich bleiben**, damit ihr über die Sache streitet und nicht über den Ton. Besonders gilt **niemanden
 auslachen**: Das ist die verletzendste Art, unfreundlich zu sein.
+
+Manchmal passen zwei Regeln zu einem Fehler. Dann zählt jede von beiden.
 
 **Merke: Frag bei jedem Fehler im Gespräch, was dabei verloren geht. Die passende Regel rettet genau das.**
 
@@ -114,12 +118,12 @@ auslachen**: Das ist die verletzendste Art, unfreundlich zu sein.
   - F2: Die richtige Stelle gefunden, aber die Regel verwechselt, zum Beispiel „Melden“ statt „Ausreden lassen“.
 - Link zu Nummer n: `../?gr-szene=n&via=tutor#gr-szene`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Die Klasse wählt ein Lied: Wo wird eine Gesprächsregel verletzt? - Mats: „Ich bin für das Lied vom Meer, weil es leicht zu singen ist.“ - Gesa: „Ich will das Lied vom Zirkus.“ - Lehrerin Roth: „Was sagst du zu Mats' Grund?“ - Gesa: „Das Zirkuslied ist auch leicht, und es hat eine lustige Strophe.“ Welche Regel wird verletzt? - Andere ausreden lassen - Sich melden und warten - Beim Thema bleiben - An das Gesagte anknüpfen - Niemanden auslachen - Freundlich bleiben → Lösung: Gesa: „Ich will das Lied vom Zirkus.“ (An das Gesagte anknüpfen)
+  - Nr. 1: Die Klasse wählt ein Lied: Wo wird eine Gesprächsregel verletzt? - Mats: „Ich bin für das Lied vom Meer, weil es leicht zu singen ist.“ - Gesa: „Ich will das Lied vom Zirkus.“ - Frau Roth: „Wer möchte noch etwas sagen?“ - Gesa: „Das Zirkuslied ist auch leicht, und es hat eine lustige Strophe.“ Welche Regel wird verletzt? - Andere ausreden lassen - Sich melden und warten - Beim Thema bleiben - An das Gesagte anknüpfen - Niemanden auslachen - Freundlich bleiben → Lösung: Gesa: „Ich will das Lied vom Zirkus.“ (An das Gesagte anknüpfen)
   - Nr. 2: Die Klasse plant den Wandertag: Wo wird eine Gesprächsregel verletzt? - Jon: „Ich schlage vor, wir wandern zur Burg.“ - Lea: „Übrigens, hast du mein neues Fahrrad gesehen? Es ist grün.“ - Noor: „Zur Burg sind es sechs Kilometer. Schaffen wir das?“ - Jon: „Wenn wir um acht losgehen, sind wir mittags da.“ Welche Regel wird verletzt? - Andere ausreden lassen - Sich melden und warten - Beim Thema bleiben - An das Gesagte anknüpfen - Niemanden auslachen - Freundlich bleiben → Lösung: Lea: „Übrigens, hast du mein neues Fahrrad gesehen? Es ist grün.“ (Beim Thema bleiben)
-  - Nr. 3: Gespräch über das Sportfest: Wo wird eine Gesprächsregel verletzt? - Lehrer Aziz: „Wer möchte beim Sackhüpfen mitmachen?“ - Tim: „Ich würde gern, aber ich hüpfe noch nicht so gut.“ - Aylin: „Wir können zusammen üben.“ - Paul: „Haha, Tim hüpft wie ein nasser Sack!“ Welche Regel wird verletzt? - Andere ausreden lassen - Sich melden und warten - Beim Thema bleiben - An das Gesagte anknüpfen - Niemanden auslachen - Freundlich bleiben → Lösung: Paul: „Haha, Tim hüpft wie ein nasser Sack!“ (Niemanden auslachen)
+  - Nr. 3: Gespräch über das Sportfest: Wo wird eine Gesprächsregel verletzt? - Herr Aziz: „Wer möchte beim Sackhüpfen mitmachen?“ - Tim: „Ich würde gern, aber ich hüpfe noch nicht so gut.“ - Aylin: „Wir können zusammen üben.“ - Paul: „Haha, Tim hüpft wie ein nasser Sack!“ Welche Regel wird verletzt? - Andere ausreden lassen - Sich melden und warten - Beim Thema bleiben - An das Gesagte anknüpfen - Niemanden auslachen - Freundlich bleiben → Lösung: Paul: „Haha, Tim hüpft wie ein nasser Sack!“ (Niemanden auslachen)
   - Nr. 4: Partnerarbeit: Wo wird eine Gesprächsregel verletzt? - Emil: „Das ist die dümmste Idee, die ich je gehört habe.“ - Sina: „Dann sag, wie du es machen würdest.“ - Emil: „Ich würde das Plakat zuerst gliedern.“ - Sina: „Gut, dann fangen wir damit an.“ Welche Regel wird verletzt? - Andere ausreden lassen - Sich melden und warten - Beim Thema bleiben - An das Gesagte anknüpfen - Niemanden auslachen - Freundlich bleiben → Lösung: Emil: „Das ist die dümmste Idee, die ich je gehört habe.“ (Freundlich bleiben)
-  - Nr. 5: Klassengespräch: Wo wird eine Gesprächsregel verletzt? - Frau Kern: „Was wünscht ihr euch für den Pausenhof? Erst Ida.“ - Ida: „Ich wünsche mir eine Bank im Schatten.“ - Ben: „TORE! Wir brauchen Tore! Ich rufe das jetzt, sonst komme ich nie dran!“ - Frau Kern: „Ben, du kommst gleich dran.“ Welche Regel wird verletzt? - Andere ausreden lassen - Sich melden und warten - Beim Thema bleiben - An das Gesagte anknüpfen - Niemanden auslachen - Freundlich bleiben → Lösung: Ben: „TORE! Wir brauchen Tore! Ich rufe das jetzt, sonst komme ich nie dran!“ (Sich melden und warten)
-  - Nr. 6: Klassenrat: Wo wird eine Gesprächsregel verletzt? - Ida: „Ich finde, ein Aquarium wäre toll, weil man dabei ruhig wird.“ - Ben: „Stimmt. Und wer füttert die Fische in den Ferien? Das sollten wir klären, weil –“ - Mira: „Ich finde, wir nehmen Guppys, die sind bunt!“ - Frau Kern: „Halt, Ben war noch nicht fertig.“ Welche Regel wird verletzt? - Andere ausreden lassen - Sich melden und warten - Beim Thema bleiben - An das Gesagte anknüpfen - Niemanden auslachen - Freundlich bleiben → Lösung: Mira: „Ich finde, wir nehmen Guppys, die sind bunt!“ (Andere ausreden lassen)
+  - Nr. 5: Klassengespräch: Wo wird eine Gesprächsregel verletzt? - Frau Kern: „Was wünscht ihr euch für den Pausenhof? Erst Ida.“ - Ida: „Ich wünsche mir eine Bank im Schatten.“ - Ben: „Tore! Wir brauchen Tore!“ - Frau Kern: „Ida, wo soll die Bank stehen?“ Welche Regel wird verletzt? - Andere ausreden lassen - Sich melden und warten - Beim Thema bleiben - An das Gesagte anknüpfen - Niemanden auslachen - Freundlich bleiben → Lösung: Ben: „Tore! Wir brauchen Tore!“ (Sich melden und warten)
+  - Nr. 6: Klassenrat: Wo wird eine Gesprächsregel verletzt? - Ida: „Ich finde, ein Aquarium wäre toll, weil man dabei ruhig wird.“ - Ben: „Stimmt. Und wer füttert die Fische in den Ferien? Das sollten wir klären, weil –“ - Mira: „Ich finde, wir nehmen Guppys, die sind bunt!“ - Ida: „Guppys sind wirklich schön.“ Welche Regel wird verletzt? - Andere ausreden lassen - Sich melden und warten - Beim Thema bleiben - An das Gesagte anknüpfen - Niemanden auslachen - Freundlich bleiben → Lösung: Mira: „Ich finde, wir nehmen Guppys, die sind bunt!“ (Andere ausreden lassen)
 
 ### Aufgabe gr-warum
 
@@ -139,7 +143,7 @@ auslachen**: Das ist die verletzendste Art, unfreundlich zu sein.
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Ich war gestern beim Zahnarzt, der hatte auch Comics. – Das greift ein Wort auf, führt aber vom Vorschlag weg.
-  - ✓ Neue Comics locken. Aber wann haben wir dafür Zeit? – Er nimmt Sinas Grund auf und bringt eine neue Frage zum Thema.
+  - ✓ Neue Comics locken. Aber wann haben wir dafür Zeit? – Die Antwort nimmt Sinas Grund auf und bringt eine neue Frage zum Thema.
   - ✗ Die Bücherei ist doch immer offen, ich finde das gut. – Der Satz lobt nur und antwortet nicht auf Sinas Grund.
 - Lösung: Neue Comics locken. Aber wann haben wir dafür Zeit?
 - Erklärung: Anknüpfen heißt, den Gedanken des anderen aufzunehmen und weiterzuführen.
@@ -147,7 +151,7 @@ auslachen**: Das ist die verletzendste Art, unfreundlich zu sein.
 
 ### Aufgabe gr-brief
 
-- Aufgabe: Ayla war krank und fragt dich: „Warum steht für die Klassenparty wieder nichts fest?“ So lief das Gespräch (ausgedacht): Herr Aziz: „Was wünscht ihr euch für die Klassenparty?“ Sina: „Ich fände ein Quiz gut, weil da auch mitmachen kann, wer nicht tanzt. Man könnte –“ Ben: „MUSIK! Wir brauchen Musik!“ Mats: „Quiz ist was für Streber.“ Gesa: „Übrigens, wer hat mein Mäppchen?“ Schreib Ayla in vier oder fünf Sätzen: drei Stellen, an denen etwas schiefging, und was dadurch jeweils verloren ging. Schreib dazu, was Ben hätte sagen können, um an Sina anzuknüpfen.
+- Aufgabe: Ayla war krank und fragt dich: „Warum steht für die Klassenparty wieder nichts fest?“ So lief das Gespräch (ausgedacht): Herr Aziz: „Was wünscht ihr euch für die Klassenparty?“ Sina: „Ich fände ein Quiz gut, weil da auch mitmachen kann, wer nicht tanzt. Man könnte –“ Ben: „MUSIK! Wir brauchen Musik!“ Mats: „Quiz ist was für Streber.“ Emil: „Moment. Sina, meinst du ein Quiz mit zwei Mannschaften?“ Gesa: „Übrigens, wer hat mein Mäppchen?“ Schreib Ayla in vier oder fünf Sätzen: drei Stellen, an denen etwas schiefging, und was dadurch jeweils verloren ging. Schreib dazu, was Ben hätte sagen können, um an Sina anzuknüpfen.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Ben ruft in Sinas Satz hinein: Was man beim Quiz machen könnte, bleibt ungesagt. Quelle: [/gespraech/regeln/#regel](../../../gespraech/regeln/#regel)

@@ -46,7 +46,7 @@ An zwei Notizen merken, was aufgeschrieben gehört, und beim Zuhören Stichwört
 Nachfragen hilft, solange ihr redet. Am Nachmittag ist aber oft die Hälfte weg: Wann war Treffpunkt? Was sollte
 mit? Wer mitschreibt, muss zu Hause nicht raten und niemanden anrufen.
 
-### Wer steht richtig da?
+### Welche Notiz hilft?
 
 - Aufgabe `ms-start` (unten)
 
@@ -55,7 +55,7 @@ mit? Wer mitschreibt, muss zu Hause nicht raten und niemanden anrufen.
 Die lange Notiz hat alles, aber während du sie schreibst, verpasst du den nächsten Satz. „Museum, bald, früh“
 ist kurz, hilft dir aber nicht. Gut ist „Fr, 8 Uhr, Bahnhof → Museum“: Diese Notiz hat genau das, was du zum Handeln brauchst, und
 zwar in wenigen Zeichen. Schreib Stichwörter statt Sätze, kürze ab (Fr, z. B., ca.) und setz Pfeile (→ für
-„führt zu“). Die **W-Fragen** zeigen dir, ob etwas fehlt:
+„dann“ oder „führt zu“). Die **W-Fragen** zeigen dir, ob etwas fehlt:
 
 Die Ansage „Am Freitag fährt unsere Klasse ins Museum, weil wir in Bio die Dinos durchnehmen. Treffpunkt ist um acht Uhr am Bahnhof.“:
 - Frage | Notiz
@@ -79,11 +79,9 @@ Interaktiv: Guten Morgen! Am Dienstag macht unsere Klasse einen Ausflug in den T
 
 - Aufgabe `ms-luecke` (unten)
 
-- Aufgabe `ms-kurz` (unten)
-
 - Aufgabe `ms-weg` (unten)
 
-- Aufgabe `ms-notiz` (unten)
+- Aufgabe `ms-kurz` (unten)
 
 ### Sina ist krank
 
@@ -141,6 +139,18 @@ Interaktiv: Also, hört mal kurz zu, es geht um unser Sportfest. Es ist am 12. J
 - Erklärung: Prüfe deine Notizen mit den W-Fragen, bevor du sie weglegst.
 - Link: [../?via=tutor#ms-luecke](../?via=tutor#ms-luecke)
 
+### Aufgabe ms-weg
+
+- Aufgabe: Was aus der Ansage zum Tierpark brauchst du nicht in deiner Notiz?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Dass die Führung erst mittags beginnt – Du musst nur wissen, wann ihr zurück seid. Der Grund dafür ändert nichts für dich.
+  - ✗ Treffen um Viertel vor neun – Ohne die Zeit verpasst du den Bus.
+  - ✗ Trinkflasche mitbringen – Das musst du zu Hause noch wissen.
+- Lösung: Dass die Führung erst mittags beginnt
+- Erklärung: Frag bei jeder Angabe: Brauche ich sie später?
+- Link: [../?via=tutor#ms-weg](../?via=tutor#ms-weg)
+
 ### Aufgabe ms-kurz
 
 - Aufgabe: Die Lehrerin sagt: „Am Ende des Monats müssen alle das Buch gelesen und eine Frage dazu mitgebracht haben.“ Welche Notiz ist die beste?
@@ -153,37 +163,13 @@ Interaktiv: Also, hört mal kurz zu, es geht um unser Sportfest. Es ist am 12. J
 - Erklärung: Stichwörter, Zeichen wie + und der Termin reichen.
 - Link: [../?via=tutor#ms-kurz](../?via=tutor#ms-kurz)
 
-### Aufgabe ms-weg
-
-- Aufgabe: Was aus dem ersten Text gehört nicht in deine Notiz?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Guten Morgen! – Ein Gruß sagt nichts, was du später brauchst.
-  - ✗ Treffen um Viertel vor neun – Ohne die Zeit verpasst du den Bus.
-  - ✗ Trinkflasche mitbringen – Das musst du zu Hause noch wissen.
-- Lösung: Guten Morgen!
-- Erklärung: Frag bei jeder Angabe: Brauche ich sie später?
-- Link: [../?via=tutor#ms-weg](../?via=tutor#ms-weg)
-
-### Aufgabe ms-notiz
-
-- Aufgabe: Schreib den Text über den Ausflug in Stichwörtern mit.
-- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
-- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Wann und wo: Dienstag, 8:45 am Haupteingang der Schule, Bus um 9:00 in den Tierpark. Quelle: [/zuhoeren/mitschreiben/#regel](../../../zuhoeren/mitschreiben/#regel)
-  - P2 (Inhalt) Mitbringen: Trinkflasche und feste Schuhe, Geld für Eis ist nicht nötig. Quelle: [/zuhoeren/mitschreiben/#regel](../../../zuhoeren/mitschreiben/#regel)
-  - P3 (Inhalt) Zurück um 14:30, und Nebensachen wie „Guten Morgen“ stehen nicht da. Quelle: [/zuhoeren/mitschreiben/#regel](../../../zuhoeren/mitschreiben/#regel)
-- Musterantwort: Di Tierpark · 8:45 Haupteingang, Bus 9:00 · Flasche, feste Schuhe · kein Geld nötig · zurück 14:30 (Wölfe erst mittags)
-- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
-- Link: [../?via=tutor#ms-notiz](../?via=tutor#ms-notiz)
-
 ### Aufgabe ms-eigene
 
 - Aufgabe: Sina ist krank und fragt dich: „Was war mit dem Sportfest? Schreib mir nur, was ich wissen muss.“ Schreib ihr eine kurze Nachricht in Stichwörtern.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Wann und wo: am 12. Juni um 8:30 auf der Wiese hinter der Halle. Quelle: [/zuhoeren/mitschreiben/#regel](../../../zuhoeren/mitschreiben/#regel)
-  - P2 (Inhalt) Mitbringen: Turnschuhe und Sonnencreme, und die Klasse braucht zwei Seile, weil die Halle keine hat. Quelle: [/zuhoeren/mitschreiben/#regel](../../../zuhoeren/mitschreiben/#regel)
+  - P2 (Inhalt) Mitbringen: Turnschuhe und Sonnencreme, dazu zwei Seile für die Klasse (der Grund darf fehlen). Quelle: [/zuhoeren/mitschreiben/#regel](../../../zuhoeren/mitschreiben/#regel)
   - P3 (Inhalt) Die Bedingung: Bei Regen ist das Fest in der Halle. Quelle: [/zuhoeren/mitschreiben/#regel](../../../zuhoeren/mitschreiben/#regel)
   - P4 (Inhalt) Dass es letztes Jahr heiß war, steht nicht drin, Sina muss deswegen nichts tun. Quelle: [/zuhoeren/mitschreiben/#regel](../../../zuhoeren/mitschreiben/#regel)
 - Musterantwort: Sportfest 12.6., 8:30, Wiese hinter Halle · mitbringen: Turnschuhe, Sonnencreme · Klasse: 2 Seile (Halle hat keine) · Regen → Halle

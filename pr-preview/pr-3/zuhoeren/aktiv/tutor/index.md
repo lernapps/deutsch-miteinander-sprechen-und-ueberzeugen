@@ -93,10 +93,10 @@ an, nickst und lässt sie ausreden. Ein „Mhm“ ohne Inhalt beweist noch nicht
 - Aufgabe: Ben konnte Ida helfen, Tim nicht. Woran liegt das?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Ben hat zuerst nachgesprochen, was Ida wirklich gesagt hat. – So hat er den echten Grund, die Schuhe, behalten, und Ida hätte ihn verbessern können.
+  - ✓ Ben hat zuerst mit eigenen Worten wiederholt, was Ida gesagt hat. – So hat er den echten Grund, die Schuhe, behalten, und Ida hätte ihn verbessern können.
   - ✗ Ben hat freundlicher und mit weniger Vorwurf gesprochen. – Freundlich war Tim auch. Er hat aber etwas ganz anderes verstanden.
   - ✗ Ben kennt Ida länger und weiß mehr über ihre Sachen. – Davon steht nirgends etwas. Ben nutzt nur, was Ida gerade gesagt hat.
-- Lösung: Ben hat zuerst nachgesprochen, was Ida wirklich gesagt hat.
+- Lösung: Ben hat zuerst mit eigenen Worten wiederholt, was Ida gesagt hat.
 - Erklärung: Wer das Gehörte wiedergibt, zeigt, was er verstanden hat, und kann Fehler sofort entdecken.
 - Link: [../?via=tutor#az-fund](../?via=tutor#az-fund)
 
