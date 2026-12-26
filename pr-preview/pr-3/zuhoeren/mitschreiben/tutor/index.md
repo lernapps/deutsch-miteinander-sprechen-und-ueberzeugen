@@ -53,7 +53,7 @@ mit? Wer mitschreibt, muss zu Hause nicht raten und niemanden anrufen.
 ### Was in die Notiz gehört
 
 Die lange Notiz hat alles, aber während du sie schreibst, verpasst du den nächsten Satz. „Museum, bald, früh“
-ist kurz, hilft dir aber nicht. Gut ist die erste Notiz: Sie hat genau das, was du zum Handeln brauchst, und
+ist kurz, hilft dir aber nicht. Gut ist „Fr, 8 Uhr, Bahnhof → Museum“: Diese Notiz hat genau das, was du zum Handeln brauchst, und
 zwar in wenigen Zeichen. Schreib Stichwörter statt Sätze, kürze ab (Fr, z. B., ca.) und setz Pfeile (→ für
 „führt zu“). Die **W-Fragen** zeigen dir, ob etwas fehlt:
 
@@ -69,11 +69,9 @@ Die Ansage „Am Freitag fährt unsere Klasse ins Museum, weil wir in Bio die Di
 
 ### Mitschreiben üben
 
-Lies Zeile für Zeile und notiere Stichwörter. Dann verbirg den Text und beantworte die Fragen mit deinen Notizen.
+Lies den Text einmal und notiere dabei Stichwörter. Dann verbirg ihn und beantworte die Fragen nur mit deinen Notizen.
 
 Interaktiv: Guten Morgen! Am Dienstag macht unsere Klasse einen Ausflug in den Tierpark. Wir treffen uns um Viertel vor neun am Haupteingang der Schule. Der Bus fährt genau um neun. Bringt eine Trinkflasche und feste Schuhe mit. Geld für Eis ist nicht nötig, das Eis gibt es von der Klassenkasse. Wir sind um halb drei zurück, weil die Führung bei den Wölfen erst mittags beginnt.
-
-- Aufgabe `ms-notiz` (unten)
 
 - Aufgabe `ms-zeit` (unten)
 
@@ -84,6 +82,8 @@ Interaktiv: Guten Morgen! Am Dienstag macht unsere Klasse einen Ausflug in den T
 - Aufgabe `ms-kurz` (unten)
 
 - Aufgabe `ms-weg` (unten)
+
+- Aufgabe `ms-notiz` (unten)
 
 ### Sina ist krank
 
@@ -104,18 +104,6 @@ Interaktiv: Also, hört mal kurz zu, es geht um unser Sportfest. Es ist am 12. J
 - Lösung: Fr, 8 Uhr, Bahnhof → Museum
 - Erklärung: Notiere so wenig wie möglich und so genau wie nötig.
 - Link: [../?via=tutor#ms-start](../?via=tutor#ms-start)
-
-### Aufgabe ms-notiz
-
-- Aufgabe: Schreib den Text über den Ausflug in Stichwörtern mit.
-- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
-- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Wann und wo: Dienstag, 8:45 am Haupteingang der Schule, der Bus fährt um 9:00. Quelle: [/zuhoeren/mitschreiben/#regel](../../../zuhoeren/mitschreiben/#regel)
-  - P2 (Inhalt) Mitbringen: Trinkflasche und feste Schuhe. Quelle: [/zuhoeren/mitschreiben/#regel](../../../zuhoeren/mitschreiben/#regel)
-  - P3 (Inhalt) Nebensachen wie „Guten Morgen“ stehen nicht in meiner Notiz. Quelle: [/zuhoeren/mitschreiben/#regel](../../../zuhoeren/mitschreiben/#regel)
-- Musterantwort: Di Tierpark · 8:45 Haupteingang, Bus 9:00 · Flasche, feste Schuhe · kein Geld nötig · zurück 14:30 (Wölfe erst mittags)
-- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
-- Link: [../?via=tutor#ms-notiz](../?via=tutor#ms-notiz)
 
 ### Aufgabe ms-zeit
 
@@ -176,6 +164,18 @@ Interaktiv: Also, hört mal kurz zu, es geht um unser Sportfest. Es ist am 12. J
 - Lösung: Guten Morgen!
 - Erklärung: Frag bei jeder Angabe: Brauche ich sie später?
 - Link: [../?via=tutor#ms-weg](../?via=tutor#ms-weg)
+
+### Aufgabe ms-notiz
+
+- Aufgabe: Schreib den Text über den Ausflug in Stichwörtern mit.
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Wann und wo: Dienstag, 8:45 am Haupteingang der Schule, Bus um 9:00 in den Tierpark. Quelle: [/zuhoeren/mitschreiben/#regel](../../../zuhoeren/mitschreiben/#regel)
+  - P2 (Inhalt) Mitbringen: Trinkflasche und feste Schuhe, Geld für Eis ist nicht nötig. Quelle: [/zuhoeren/mitschreiben/#regel](../../../zuhoeren/mitschreiben/#regel)
+  - P3 (Inhalt) Zurück um 14:30, und Nebensachen wie „Guten Morgen“ stehen nicht da. Quelle: [/zuhoeren/mitschreiben/#regel](../../../zuhoeren/mitschreiben/#regel)
+- Musterantwort: Di Tierpark · 8:45 Haupteingang, Bus 9:00 · Flasche, feste Schuhe · kein Geld nötig · zurück 14:30 (Wölfe erst mittags)
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#ms-notiz](../?via=tutor#ms-notiz)
 
 ### Aufgabe ms-eigene
 

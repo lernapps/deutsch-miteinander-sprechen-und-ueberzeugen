@@ -61,7 +61,7 @@ Freundin schreibst du „Voll blöd!“, an die Schulleitung „Ich halte das f�
 das der Person so ins Gesicht sagen?
 
 Die Leserin hat auch eigene Gedanken. Vielleicht denkt sie: „Dafür ist kein Geld da.“ Ein guter Text greift
-diesen **Gegengrund** auf und antwortet: „Ich weiß, dass Ständer Geld kosten. Aber schon zwei Bügel würden
+diesen **Gegengrund** (auf der Waage: Contra) auf und antwortet: „Ich weiß, dass Ständer Geld kosten. Aber schon zwei Bügel würden
 reichen.“ So zeigt er, dass er nachgedacht hat.
 
 **Merke: Prüf deinen Text Frage für Frage mit den Augen dessen, der ihn liest.**
@@ -75,6 +75,8 @@ Interaktiv: Checkliste: Steht meine Meinung klar am Anfang? Hat jedes Argument e
 - Aufgabe `sn-begruendung` (unten)
 
 - Aufgabe `sn-schluss` (unten)
+
+Lea schreibt an ihren Klassenlehrer: „Sollen wir eine Pflanzecke bekommen? Pflanzen machen den Raum gemütlich. Als meine Tante welche aufstellte, saß ich gern bei ihr. Man lernt, sich zu kümmern. Ich bin dafür. Ich wünsche mir eine Ecke am Fenster.“
 
 - Aufgabe `sn-ganz` (unten)
 
@@ -145,28 +147,28 @@ Interaktiv: Checkliste: Steht meine Meinung klar am Anfang? Hat jedes Argument e
 
 ### Aufgabe sn-gegen
 
-- Aufgabe: Du willst eine Kletterwand. Die Schulleiterin meint, sie sei zu gefährlich. Welcher Satz antwortet darauf?
+- Aufgabe: Du willst den Kletterbaum. Die Schulleiterin meint, er sei zu gefährlich. Welcher Satz antwortet darauf?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Gefährlich wird es nur ohne Matte, darum wünschen wir uns eine dicke Matte darunter. – Der Satz nimmt die Sorge auf und zeigt, wie man ihr begegnen kann.
-  - ✗ Klettern macht großen Spaß, und in der Pause ist uns sonst oft langweilig. – Das ist ein neuer Grund dafür. Auf die Gefahr antwortet er nicht.
+  - ✓ Ein weicher Boden darunter fängt auf, wenn jemand abrutscht. – Der Satz nimmt die Sorge auf und zeigt, wie man ihr begegnen kann.
+  - ✗ Beim Klettern übt man Mut und Geschick, und das braucht man oft. – Das ist ein neuer Grund dafür. Auf die Gefahr antwortet er nicht.
   - ✗ Wer das gefährlich findet, hat bestimmt noch nie richtig geklettert. – Das wertet die Leserin ab, statt auf ihre Sorge zu antworten.
-- Lösung: Gefährlich wird es nur ohne Matte, darum wünschen wir uns eine dicke Matte darunter.
+- Lösung: Ein weicher Boden darunter fängt auf, wenn jemand abrutscht.
 - Erklärung: Auf einen Gegengrund antwortet man zur Sache.
 - Link: [../?via=tutor#sn-gegen](../?via=tutor#sn-gegen)
 
 ### Aufgabe sn-text
 
-- Aufgabe: Schreib Frau Lindner deine Stellungnahme, für die Lesezeit oder für die Übungsgruppen. Prüf sie dann mit der Checkliste und verbessere sie.
+- Aufgabe: Schreib Frau Lindner deine Stellungnahme mit zwei Argumenten, für die Lesezeit oder für die Übungsgruppen. Prüf sie dann mit der Checkliste und verbessere sie.
 - Material:
 
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Am Anfang steht klar, ob ich für die Lesezeit oder für die Übungsgruppen bin. Quelle: [/stellungnahme/aufbau/#regel](../../../stellungnahme/aufbau/#regel)
-  - P2 (Inhalt) Mindestens ein Argument hat Begründung und Beispiel, etwa Ruhe im Unterricht mit Mathe, oder Hilfe für Kinder wie Paul. Quelle: [/meinung/begruenden/#regel](../../../meinung/begruenden/#regel)
+  - P2 (Inhalt) Zwei Argumente haben Begründung und Beispiel und sind mit Wörtern wie „außerdem“ verbunden, etwa Ruhe (Mathe) und Weiterkommen (Miras Krimi), oder Hilfe und sich trauen (das Kind in eurer Klasse). Quelle: [/meinung/begruenden/#regel](../../../meinung/begruenden/#regel)
   - P3 (Inhalt) Ich greife den Grund der anderen Seite auf und antworte darauf: bei „für die Lesezeit“ die Kinder, die nicht mitkommen, sonst den Verlust der Lesezeit. Quelle: [/stellungnahme/schreiben/#regel](../../../stellungnahme/schreiben/#regel)
   - P4 (Inhalt) Mein Schluss nennt einen Wunsch oder fasst zusammen, zum Beispiel einen Vorschlag, der beides ermöglicht. Quelle: [/stellungnahme/aufbau/#regel](../../../stellungnahme/aufbau/#regel)
   - P5 (Form) Meine Sprache ist höflich und passt zu einer Schulleiterin.
-- Musterantwort: „Liebe Frau Lindner, sollen wir die Lesezeit streichen? Ich bin dagegen. Ein Grund ist, dass wir dann ruhig in den Unterricht starten. Nach der Lesezeit ist es zum Beispiel in Mathe leise. Ich verstehe, dass manche Kinder Hilfe brauchen, auch beim Lesen. Könnten sie deshalb während der Lesezeit in einer kleinen Gruppe mit jemandem lesen? Dann behalten alle die Zeit, und wer Hilfe braucht, bekommt sie.“ Für die Übungsgruppen ginge auch: „… Ich bin dafür, weil manche allein nicht weiterkommen. Paul traut sich zum Beispiel beim Lesen nicht nachzufragen. Dass dann die Lesezeit wegfällt, ist schade. Darum wünsche ich mir, dass wir freitags eine Lesestunde behalten.“
+- Musterantwort: „Liebe Frau Lindner, sollen wir die Lesezeit streichen? Ich bin dagegen. Ein Grund ist, dass wir dann ruhig in den Unterricht starten. Nach der Lesezeit ist es zum Beispiel in Mathe leise. Außerdem kommt man jeden Tag ein Stück weiter. Mira hat so in zwei Wochen ihren Krimi geschafft. Ich verstehe, dass manche Kinder Hilfe brauchen. Könnten sie deshalb während der Lesezeit in einer kleinen Gruppe mit jemandem lesen? Dann behalten alle die Zeit, und wer Hilfe braucht, bekommt sie.“ Für die Übungsgruppen ginge auch: „… Ich bin dafür, weil manche allein nicht weiterkommen. In unserer Klasse kommt zum Beispiel ein Kind beim Lesen schwer mit. Außerdem fragt man in einer kleinen Gruppe leichter nach. Das Kind traut sich das im Moment nicht. Dass dann die Lesezeit wegfällt, ist schade. Darum wünsche ich mir, dass wir freitags eine Lesestunde behalten.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#sn-text](../?via=tutor#sn-text)
