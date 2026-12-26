@@ -36,7 +36,7 @@
   frage: "Gruppenarbeit: Lea hat allein weitergemacht. Was sagt Jon jetzt am besten?"
   hinweis: "Frag: Klärt der Satz, was passiert ist, oder verteilt er Schuld?"
   zeilen:
-    - { wer: Jon, text: "Du hast das Plakat einfach ohne uns fertig gemacht." }
+    - { wer: Jon, text: "Du hast am Plakat einfach ohne uns weitergemacht." }
     - { wer: Lea, text: "Ihr habt ja nichts getan." }
     - { wer: Jon, text: "Ich war am Dienstag krank." }
     - { wer: Lea, text: "Das wusste ich nicht. Ich hatte Angst, wir schaffen es nicht." }
@@ -62,5 +62,5 @@
     - "Dann spielt ihr eben, und wir üben gar nicht mehr für das Turnier."
   gruende:
     - "Jede Gruppe bekommt eine Zeit, in der sie üben kann."
-    - "Er behandelt beide Gruppen gleich und ist darum fair."
+    - "Er überlässt die Entscheidung dem Zufall."
     - "Er sorgt dafür, dass beide Gruppen sofort Ruhe geben."

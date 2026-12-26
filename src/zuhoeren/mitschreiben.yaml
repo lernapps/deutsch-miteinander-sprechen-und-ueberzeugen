@@ -13,7 +13,7 @@ blocks:
       mit? Wer mitschreibt, muss zu Hause nicht raten und niemanden anrufen.
   - type: section
     id: einstieg
-    title: Wer steht richtig da?
+    title: Welche Notiz hilft?
     blocks:
       - type: single-choice
         id: ms-start
@@ -38,7 +38,7 @@ blocks:
           Die lange Notiz hat alles, aber während du sie schreibst, verpasst du den nächsten Satz. „Museum, bald, früh“
           ist kurz, hilft dir aber nicht. Gut ist „Fr, 8 Uhr, Bahnhof → Museum“: Diese Notiz hat genau das, was du zum Handeln brauchst, und
           zwar in wenigen Zeichen. Schreib Stichwörter statt Sätze, kürze ab (Fr, z. B., ca.) und setz Pfeile (→ für
-          „führt zu“). Die **W-Fragen** zeigen dir, ob etwas fehlt:
+          „dann“ oder „führt zu“). Die **W-Fragen** zeigen dir, ob etwas fehlt:
       - type: table
         caption: Die Ansage „Am Freitag fährt unsere Klasse ins Museum, weil wir in Bio die Dinos durchnehmen. Treffpunkt ist um acht Uhr am Bahnhof.“
         header: [Frage, Notiz]
@@ -116,6 +116,20 @@ blocks:
             info: "Ohne Uhrzeit und Ort verpasst Jon den Bus."
         explanation: Prüfe deine Notizen mit den W-Fragen, bevor du sie weglegst.
       - type: single-choice
+        id: ms-weg
+        text: "Was aus der Ansage zum Tierpark brauchst du nicht in deiner Notiz?"
+        options:
+          - text: "Dass die Führung erst mittags beginnt"
+            correct: true
+            info: "Du musst nur wissen, wann ihr zurück seid. Der Grund dafür ändert nichts für dich."
+          - text: "Treffen um Viertel vor neun"
+            correct: false
+            info: "Ohne die Zeit verpasst du den Bus."
+          - text: "Trinkflasche mitbringen"
+            correct: false
+            info: "Das musst du zu Hause noch wissen."
+        explanation: "Frag bei jeder Angabe: Brauche ich sie später?"
+      - type: single-choice
         id: ms-kurz
         text: "Die Lehrerin sagt: „Am Ende des Monats müssen alle das Buch gelesen und eine Frage dazu mitgebracht haben.“ Welche Notiz ist die beste?"
         options:
@@ -129,31 +143,6 @@ blocks:
             correct: true
             info: Wann, was und wie viele Fragen stehen da.
         explanation: Stichwörter, Zeichen wie + und der Termin reichen.
-      - type: single-choice
-        id: ms-weg
-        text: "Was aus dem ersten Text gehört nicht in deine Notiz?"
-        options:
-          - text: "Guten Morgen!"
-            correct: true
-            info: "Ein Gruß sagt nichts, was du später brauchst."
-          - text: "Treffen um Viertel vor neun"
-            correct: false
-            info: "Ohne die Zeit verpasst du den Bus."
-          - text: "Trinkflasche mitbringen"
-            correct: false
-            info: "Das musst du zu Hause noch wissen."
-        explanation: "Frag bei jeder Angabe: Brauche ich sie später?"
-      - type: open-task
-        id: ms-notiz
-        task: Schreib den Text über den Ausflug in Stichwörtern mit.
-        points:
-          - text: "Wann und wo: Dienstag, 8:45 am Haupteingang der Schule, Bus um 9:00 in den Tierpark."
-            source: /zuhoeren/mitschreiben/#regel
-          - text: "Mitbringen: Trinkflasche und feste Schuhe, Geld für Eis ist nicht nötig."
-            source: /zuhoeren/mitschreiben/#regel
-          - text: "Zurück um 14:30, und Nebensachen wie „Guten Morgen“ stehen nicht da."
-            source: /zuhoeren/mitschreiben/#regel
-        solution: "Di Tierpark · 8:45 Haupteingang, Bus 9:00 · Flasche, feste Schuhe · kein Geld nötig · zurück 14:30 (Wölfe erst mittags)"
   - type: section
     id: selbst
     title: Sina ist krank
@@ -185,7 +174,7 @@ blocks:
         points:
           - text: "Wann und wo: am 12. Juni um 8:30 auf der Wiese hinter der Halle."
             source: /zuhoeren/mitschreiben/#regel
-          - text: "Mitbringen: Turnschuhe und Sonnencreme, und die Klasse braucht zwei Seile, weil die Halle keine hat."
+          - text: "Mitbringen: Turnschuhe und Sonnencreme, dazu zwei Seile für die Klasse (der Grund darf fehlen)."
             source: /zuhoeren/mitschreiben/#regel
           - text: "Die Bedingung: Bei Regen ist das Fest in der Halle."
             source: /zuhoeren/mitschreiben/#regel

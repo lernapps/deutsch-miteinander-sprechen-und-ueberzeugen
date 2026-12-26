@@ -4,7 +4,7 @@
   aufgabeSteckenContra: "Frage: „{frage}“ Du bist dagegen. Tippe einen Baustein an, dann ein Feld. Ein volles Feld leerst du durch Antippen. Bausteine bleiben übrig, und es gibt mehr als eine Lösung."
   aufgabeWaage: "Frage: „{frage}“ Leg jeden Grund auf die Waage: Spricht er dafür (Pro) oder dagegen (Contra)?"
   aufgabePruefen: "Ein Teil dieses Arguments passt nicht zu den anderen. Welcher?"
-  aufgabeSortieren: "Frage: „{frage}“ Was ist jeder Satz? Jede Art kommt zweimal vor."
+  aufgabeSortieren: "Frage: „{frage}“ Was ist jeder Satz?"
   vorrat: Bausteine
   argument: Dein Argument
   leer: "(leer)"
@@ -33,7 +33,7 @@
   falschPaar: "Feld {slot}: „{text}“ erzählt von etwas anderem als deine Begründung. Frag: Sieht man daran, dass genau diese Begründung stimmt?"
   falschWaage: "Lies noch einmal: „{text}“ Frag: Macht dieser Grund Lust, dafür zu stimmen, oder dagegen?"
   falschPruefen: "Prüf der Reihe nach: Ist die These eine Meinung? Passt die Begründung zu ihr und antwortet auf „Warum?“ Erst danach: Zeigt das Beispiel genau diese Begründung?"
-  falschSortierenDruck: "Schau dir „{text}“ noch einmal an. Frag: Nennt der Satz einen Grund, oder macht er nur Druck?"
+  falschSortierenDruck: "Schau dir „{text}“ noch einmal an. Frag: Nennt der Satz einen Grund, oder drängt er nur oder behauptet bloß?"
   falschSortieren: "Schau dir „{text}“ noch einmal an. These: Was meine ich? Begründung: Warum? Beispiel: etwas Erlebtes, an dem man sieht, dass die Begründung stimmt."
   drohung: Der Satz droht. Er sagt nicht, warum.
   schmeichelei: Der Satz schmeichelt. Er sagt nicht, warum.

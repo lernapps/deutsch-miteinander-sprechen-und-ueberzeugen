@@ -31,6 +31,8 @@ blocks:
 
               Mira: „Habt ihr gesehen? Ich habe neue Turnschuhe!“
 
+              (Kurz ist es still. Leni überlegt noch.)
+
               Jon: „Zoo!“
       - type: multiple-choice
         id: gr-verloren
@@ -65,6 +67,8 @@ blocks:
           Emil nennt die Burg Babykram. Wer so abgestempelt wird, sagt beim nächsten Mal lieber nichts. Darum gilt
           **freundlich bleiben**, damit ihr über die Sache streitet und nicht über den Ton. Besonders gilt **niemanden
           auslachen**: Das ist die verletzendste Art, unfreundlich zu sein.
+
+          Manchmal passen zwei Regeln zu einem Fehler. Dann zählt jede von beiden.
 
           **Merke: Frag bei jedem Fehler im Gespräch, was dabei verloren geht. Die passende Regel rettet genau das.**
   - type: section
@@ -109,7 +113,7 @@ blocks:
             info: Das greift ein Wort auf, führt aber vom Vorschlag weg.
           - text: "Neue Comics locken. Aber wann haben wir dafür Zeit?"
             correct: true
-            info: Er nimmt Sinas Grund auf und bringt eine neue Frage zum Thema.
+            info: Die Antwort nimmt Sinas Grund auf und bringt eine neue Frage zum Thema.
           - text: "Die Bücherei ist doch immer offen, ich finde das gut."
             correct: false
             info: Der Satz lobt nur und antwortet nicht auf Sinas Grund.
@@ -128,6 +132,7 @@ blocks:
           Sina: „Ich fände ein Quiz gut, weil da auch mitmachen kann, wer nicht tanzt. Man könnte –“
           Ben: „MUSIK! Wir brauchen Musik!“
           Mats: „Quiz ist was für Streber.“
+          Emil: „Moment. Sina, meinst du ein Quiz mit zwei Mannschaften?“
           Gesa: „Übrigens, wer hat mein Mäppchen?“
 
           Schreib Ayla in vier oder fünf Sätzen: drei Stellen, an denen etwas schiefging, und was dadurch jeweils

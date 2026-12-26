@@ -31,7 +31,7 @@ blocks:
         id: az-fund
         text: "Ben konnte Ida helfen, Tim nicht. Woran liegt das?"
         options:
-          - text: Ben hat zuerst nachgesprochen, was Ida wirklich gesagt hat.
+          - text: Ben hat zuerst mit eigenen Worten wiederholt, was Ida gesagt hat.
             correct: true
             info: "So hat er den echten Grund, die Schuhe, behalten, und Ida hätte ihn verbessern können."
           - text: Ben hat freundlicher und mit weniger Vorwurf gesprochen.

@@ -16,11 +16,16 @@ blocks:
     id: einstieg
     title: Jons Brief
     blocks:
+      - type: text
+        text: |
+          Vor dem Abgeben prüfst du eine Stellungnahme mit fünf Fragen: Steht meine Meinung klar am Anfang? Hat jedes
+          Argument eine Begründung und ein Beispiel? Verbinden Wörter die Teile? Fasst der Schluss zusammen oder nennt er
+          einen Wunsch? Passt die Sprache zu dem, der den Text liest?
       - type: example
         title: An die Schulleitung (ausgedacht)
         blocks:
           - type: text
-            text: "„Ey, Fahrradständer sind voll wichtig. Weil sonst liegen die Räder rum. Und so.“"
+            text: "„Ey, ich finde, wir brauchen neue Fahrradständer. Weil sonst liegen die Räder rum. Und so.“"
       - type: multiple-choice
         id: sn-pruefen
         text: Welche Fragen der Checkliste erfüllt Jons Text noch nicht?
@@ -33,10 +38,13 @@ blocks:
             info: "„Und so“ sagt weder das eine noch das andere."
           - text: Steht meine Meinung klar am Anfang?
             correct: false
-            info: Jon sagt im ersten Satz, dass er Ständer wichtig findet.
-          - text: Hat jedes Argument ein Beispiel?
+            info: Jon sagt im ersten Satz, was er will, nämlich neue Ständer.
+          - text: Hat jedes Argument eine Begründung und ein Beispiel?
             correct: true
             info: Er gibt nur eine Begründung. Ein Beispiel fehlt.
+          - text: Verbinden Wörter die Teile?
+            correct: true
+            info: "Nach „Und so“ bricht der Text ab. Außer „weil“ verbindet nichts die Teile."
         explanation: Prüf Frage für Frage. Eine Stellungnahme ist erst fertig, wenn jede erfüllt ist.
   - type: section
     id: regel
@@ -71,7 +79,7 @@ blocks:
               - { nr: 2, name: Plan, frage: "Welche Argumente brauche ich, und in welcher Reihenfolge?" }
               - { nr: 3, name: Schreiben, frage: "Wie sage ich meinen Plan in Sätzen?" }
               - { nr: 4, name: Überarbeiten, frage: "Erfüllt mein Text jede Frage der Checkliste?" }
-          station: 3
+          station: 4
           checkliste:
             - Steht meine Meinung klar am Anfang?
             - Hat jedes Argument eine Begründung und ein Beispiel?
@@ -95,17 +103,19 @@ blocks:
             right: Ich würde mich freuen, wenn wir das bekämen.
           - left: Ist doch klar.
             right: Dafür spricht folgender Grund.
+        distractors:
+          - Das ist mir ziemlich egal.
         explanation: Wer etwas erreichen will, schreibt höflich und genau.
       - type: single-choice
         id: sn-begruendung
         text: "Mira schreibt: „Wir brauchen mehr Bänke, weil Bänke gut sind.“ Was rätst du?"
         options:
-          - text: "Den Satz länger machen und dreimal „wirklich“ einbauen."
+          - text: "Ein Beispiel anhängen: „Im Park gibt es auch Bänke.“"
             correct: false
-            info: Lauter oder länger ersetzt keine Begründung.
-          - text: "Das Beispiel zuerst schreiben und die Meinung weglassen."
+            info: Das zeigt nicht, wofür Bänke gut sind, und eine Begründung fehlt weiter.
+          - text: "Das Wort „weil“ durch das Wort „denn“ ersetzen."
             correct: false
-            info: Ohne Meinung weiß niemand, was Mira will.
+            info: Ein anderes Verbindungswort ändert nichts daran, dass kein Grund dasteht.
           - text: "Einen Grund nennen, der zeigt, wofür die Bänke nützen."
             correct: true
             info: "„Weil Bänke gut sind“ wiederholt nur die Meinung."
@@ -172,11 +182,11 @@ blocks:
             text: |
               Die Schulleiterin, Frau Lindner, schreibt an deine Klasse (ausgedacht): „Wir überlegen, die Lesezeit am Morgen
               ab dem nächsten Halbjahr zu streichen. In der Viertelstunde könnten Kinder, die in Mathe oder Deutsch nicht
-              mitkommen, in kleinen Gruppen üben. Beides geht nicht, weil nur diese Zeit frei ist. Bevor wir entscheiden,
+              mitkommen, in kleinen Gruppen üben. Beides zugleich geht bisher nicht. Bevor wir entscheiden,
               möchte ich eure Meinung hören.“
 
               Aus eurer Klasse weißt du: Nach der Lesezeit ist es in Mathe leise. Mira hat in der Lesezeit in zwei Wochen
-              ihren Krimi geschafft. Ein Kind sagt, es komme beim Lesen schwer mit und traue sich nicht nachzufragen.
+              ihren Krimi geschafft. Ein Kind sagt, es komme beim Lesen schwer mit und traue sich nicht nachzufragen. In einer Übungsgruppe hat Emil letztes Jahr das Bruchrechnen verstanden.
         task: |
 
           Schreib Frau Lindner deine Stellungnahme mit zwei Argumenten, für die Lesezeit oder für die Übungsgruppen. Prüf sie dann mit der
@@ -188,10 +198,8 @@ blocks:
             source: /meinung/begruenden/#regel
           - text: "Ich greife den Grund der anderen Seite auf und antworte darauf: bei „für die Lesezeit“ die Kinder, die nicht mitkommen, sonst den Verlust der Lesezeit."
             source: /stellungnahme/schreiben/#regel
-          - text: Mein Schluss nennt einen Wunsch oder fasst zusammen, zum Beispiel einen Vorschlag, der beides ermöglicht.
+          - text: "Mein Schluss nennt höflich einen Wunsch oder fasst zusammen, so wie man an eine Schulleiterin schreibt."
             source: /stellungnahme/aufbau/#regel
-          - text: Meine Sprache ist höflich und passt zu einer Schulleiterin.
-            kind: form
         solution: |
           „Liebe Frau Lindner, sollen wir die Lesezeit streichen? Ich bin dagegen. Ein Grund ist, dass wir dann ruhig in
           den Unterricht starten. Nach der Lesezeit ist es zum Beispiel in Mathe leise. Außerdem kommt man jeden Tag ein
@@ -199,7 +207,7 @@ blocks:
           Könnten sie deshalb während der Lesezeit in einer kleinen Gruppe mit jemandem lesen? Dann behalten alle die
           Zeit, und wer Hilfe braucht, bekommt sie.“
 
-          Für die Übungsgruppen ginge auch: „… Ich bin dafür, weil manche allein nicht weiterkommen. In unserer Klasse
-          kommt zum Beispiel ein Kind beim Lesen schwer mit. Außerdem fragt man in einer kleinen Gruppe leichter nach.
+          Für die Übungsgruppen ginge auch: „… Ich bin dafür, weil manche allein nicht weiterkommen. Emil hat zum Beispiel
+          erst in einer Übungsgruppe das Bruchrechnen verstanden. Außerdem fragt man in einer kleinen Gruppe leichter nach.
           Das Kind traut sich das im Moment nicht. Dass dann die Lesezeit wegfällt, ist schade. Darum wünsche ich mir,
           dass wir freitags eine Lesestunde behalten.“

@@ -38,11 +38,11 @@ blocks:
       - type: text
         text: |
           Nur „Am Samstag kann ich ausschlafen“ sagt etwas über die Sache: An dem Tag ist keine Schule. Die Eltern können prüfen, ob das stimmt
-          und ob es reicht. Damit **überzeugt** Jana. Die Drohung und die Schmeichelei wollen dass die Eltern nachgeben, ohne
+          und ob es reicht. Damit **überzeugt** Jana. Die Drohung und die Schmeichelei wollen, dass die Eltern nachgeben, ohne
           nachzudenken. Das ist **Überredung**, und sie kommt in mehreren Arten:
       - type: definition
         term: Überredung
-        explanation: Ein Satz, der zum Zustimmen drängt, aber keinen Grund zur Sache nennt.
+        explanation: "Ein Satz, der zum Zustimmen bringen soll, aber keinen Grund zur Sache nennt: Er drängt oder behauptet nur."
       - type: table
         caption: Fünf Arten der Überredung
         header: [Art, So klingt sie]
@@ -55,11 +55,12 @@ blocks:
           - [Behauptung ohne Grund, "Das ist einfach das Beste."]
       - type: text
         text: |
-          Bei einer Entscheidung gibt es meist auch Gründe dagegen. Die **Waage** hält beide Seiten: Gründe dafür heißen
+          Janas Eltern denken vielleicht: Dann ist sie am Sonntag müde. Bei einer Entscheidung gibt es
+          meist auch solche Gründe dagegen. Die **Waage** hält beide Seiten: Gründe dafür heißen
           **Pro**, Gründe dagegen **Contra**. Wer überzeugen will, nimmt auch die Contra-Seite ernst und antwortet darauf.
           Ein wichtiger Grund kann schwerer wiegen als zwei kleine; in der Übung zählt aber jeder gleich.
 
-          **Merke: Frag bei jedem Satz: Sagt er etwas über die Sache, oder macht er nur Druck?**
+          **Merke: Frag bei jedem Satz: Sagt er etwas über die Sache, oder drängt er nur oder behauptet bloß?**
   - type: section
     id: uebung
     title: Trennen und wiegen
@@ -105,7 +106,7 @@ blocks:
             right: Alle machen das
           - left: "„Das muss so sein, das sieht man doch.“"
             right: Behauptung ohne Grund
-        explanation: "Auch ein Satz mit „weil“ kann eine Drohung sein. Frag, ob er zur Sache etwas sagt."
+        explanation: "Auch ein Satz, der lieb klingt, kann eine Drohung sein. Frag, ob er zur Sache etwas sagt."
       - type: vue-component
         id: ue-waage
         component: Argumentbaukasten
@@ -170,6 +171,20 @@ blocks:
           rejected:
             - seed: 1
               answer: { "slot": "these" }
+      - type: single-choice
+        id: ue-einwand
+        text: "Du möchtest mit ins Zeltlager. Dein Vater sagt: „Du hast doch noch nie woanders geschlafen.“ Welche Antwort nimmt seine Sorge ernst?"
+        options:
+          - text: "Stimmt. Darum probiere ich es vorher eine Nacht bei Oma."
+            correct: true
+            info: Die Antwort greift die Sorge auf und zeigt, was man dagegen tun kann.
+          - text: "Im Zeltlager lernt man, zusammen etwas aufzubauen."
+            correct: false
+            info: Das ist ein guter Grund dafür, auf die Sorge antwortet er aber nicht.
+          - text: "Wenn du mich nicht lässt, bin ich wirklich sehr traurig."
+            correct: false
+            info: Das drängt. Die Sorge bleibt, wie sie war.
+        explanation: Auf einen Gegengrund, also Contra, antwortet man zur Sache.
   - type: section
     id: selbst
     title: Pauls Nachricht
@@ -179,13 +194,13 @@ blocks:
         task: |
           Paul hat eine Nachricht an seine Mutter getippt und fragt dich vorher um Rat (ausgedacht): „Mama, ich will mit
           ins Zeltlager. Wenn ich nicht darf, räume ich nie mehr auf. Im Zelt lernt man, zusammen etwas aufzubauen. Alle
-          aus meiner Klasse fahren mit. Du bist doch die coolste Mama.“
+          aus meiner Straße dürfen so was. Du bist doch die coolste Mama.“
 
           Du weißt: Beim Projekttag hat Paul mit Ben ein Zelt aufgestellt, allein hätte er es nicht geschafft. Und Mama macht sich Sorgen: „Und wenn es die ganze Woche regnet?“
 
           Schreib die Nachricht für Paul neu und gib seinem Grund ein Beispiel. Sag ihm außerdem in einem Satz, warum du die Drohung gestrichen hast.
         points:
-          - text: Die Drohung „nie mehr aufräumen“, die Schmeichelei „coolste Mama“ und „alle fahren mit“ stehen nicht mehr drin.
+          - text: Die Drohung „nie mehr aufräumen“, die Schmeichelei „coolste Mama“ und „alle aus meiner Straße“ stehen nicht mehr drin.
             source: /ueberzeugen/ueberreden/#regel
           - text: Pauls Grund, dass man beim Zelten lernt, zusammen etwas aufzubauen, hat jetzt ein Beispiel.
             source: /meinung/begruenden/#regel

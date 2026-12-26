@@ -12,8 +12,8 @@ blocks:
   - type: text
     text: |
       Bisher saßen alle, die mitreden, zusammen und konnten nachfragen. Manchmal entscheidet aber jemand, der nicht
-      dabei ist, zum Beispiel die Schulleitung über den Schulhof. Dann schreibst du eine Stellungnahme, und zwar so, dass
-      niemand nachfragen muss.
+      dabei ist, zum Beispiel die Schulleitung über den Schulhof. Dann schreibst du eine Stellungnahme (das ist hier die Schreibform,
+      also die Art des Textes), und zwar so, dass niemand nachfragen muss.
   - type: section
     id: einstieg
     title: Zwei Zettel im Briefkasten
@@ -61,7 +61,7 @@ blocks:
           So ein Text entsteht nicht in einem Rutsch. Der Schreibfahrplan hat vier Stationen. Zuerst klärst du **Ziel und
           Adressat**: Was willst du erreichen, und wer liest? Beim **Plan** sammelst du Argumente mit Beispielen und
           notierst deine Meinung in Stichwörtern. Beim **Schreiben** machst du daraus Sätze, verbindest sie und endest mit
-          dem Schluss. Beim **Überarbeiten** prüfst du und besserst aus. Die Schreibform ist die Art des Textes.
+          dem Schluss. Beim **Überarbeiten** prüfst du und besserst aus.
 
           **Merke: Schreib so, dass jemand, der nicht dabei war, nichts nachfragen muss.**
       - type: definition
@@ -98,13 +98,13 @@ blocks:
         id: sa-teile
         text: Zu welchem Teil gehört der Satz?
         pairs:
-          - left: "Sollen wir auf dem Schulhof eine Bank bekommen?"
+          - left: "Darf unsere Klasse im Schulgarten einen Laubhaufen für Igel anlegen?"
             right: Einleitung
-          - left: "Ich finde, wir brauchen eine."
+          - left: "Ich halte das für eine gute Idee."
             right: Meinung
-          - left: "Auf einer Bank kann man sich ausruhen. Gestern saß ich nach dem Sport auf dem kalten Boden."
+          - left: "Igel finden dort Schutz. Bei Noor im Garten schläft jeden Winter einer unter dem Laub."
             right: Argument
-          - left: "Deshalb wünsche ich mir eine Bank vor den Sommerferien."
+          - left: "Darum bitten wir Sie um eine Ecke dafür."
             right: Schluss
         explanation: Die Frage öffnet, die Meinung folgt, die Argumente stützen, der Schluss rundet ab.
       - type: ordering
@@ -193,7 +193,7 @@ blocks:
           Plane deinen Brief an die Schulleitung in Stichwörtern: Streitfrage, Meinung, zwei Argumente, Schluss. Streich,
           was Überredung ist, und sag warum.
         points:
-          - text: "Die Streitfrage (Kletterbaum auf dem Schulhof?) und meine Meinung dafür stehen zuerst."
+          - text: "Zuerst stehen die Streitfrage (Kletterbaum auf dem Schulhof?) und meine Meinung dafür, am Ende ein Wunsch, etwa nach weichem Boden."
             source: /stellungnahme/aufbau/#regel
           - text: "Ein Argument ist Bewegung: Wer sich bewegt, kann besser aufpassen, wie gestern nach dem Toben in Mathe."
             source: /stellungnahme/aufbau/#regel
@@ -201,8 +201,6 @@ blocks:
             source: /stellungnahme/aufbau/#regel
           - text: "Gestrichen sind „darf nicht mehr mitspielen“ (Drohung) und „alle anderen Schulen“ (alle machen das), beides nennt keinen Grund zur Sache."
             source: /ueberzeugen/ueberreden/#regel
-          - text: Mein Schluss nennt einen Wunsch, zum Beispiel einen Kletterbaum mit weichem Boden.
-            source: /stellungnahme/aufbau/#regel
         solution: |
           Streitfrage: Soll der Schulhof einen Kletterbaum bekommen? Meinung: dafür.
           Argument 1: Wer sich bewegt, kann besser aufpassen; Beispiel: gestern nach dem Toben in Mathe.
