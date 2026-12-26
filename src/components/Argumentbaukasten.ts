@@ -4,7 +4,8 @@
 // Aufgabe und Antwort der Kernmodi bleiben.
 //
 // Modi: stecken (ein Argument bauen), waage (Argumente auf Pro und Contra legen), pruefen (den fehlerhaften Slot
-// finden); Erweiterung sortieren (je Baustein den Typ wählen). Alle Texte für Kinder kommen aus den Props.
+// finden); Erweiterungen sortieren (je Baustein den Typ wählen) und `zwei` beim Stecken (zwei Argumente für dieselbe
+// Seite, die Seite ist dann vorgegeben). Alle Texte für Kinder kommen aus den Props.
 
 import { fuellen, mischen, zufall } from "./Zufall.ts";
 
@@ -54,6 +55,10 @@ export interface Texte {
   frageBegruendung: string;
   slotBeispiel: string;
   frageBeispiel: string;
+  aufgabeZweiPro: string;
+  aufgabeZweiContra: string;
+  slotBegruendung2: string;
+  slotBeispiel2: string;
   seiteFuer: string;
   seiteGegen: string;
   waagePro: string;
@@ -90,6 +95,8 @@ export interface Props {
   frage?: string | undefined;
   /** stecken: die Seite vorgeben („Du bist dafür.“). */
   seiteVorgeben?: boolean | undefined;
+  /** stecken: zwei Argumente für die vorgegebene Seite. */
+  zwei?: boolean | undefined;
   /** stecken: ein Störer liegt im Vorrat. */
   mitStoerer?: boolean | undefined;
   /** sortieren: die Typen zur Wahl, durch Komma getrennt. @verbatim */
@@ -97,18 +104,24 @@ export interface Props {
   texte: Texte[];
 }
 
-export type Slot = "these" | "begruendung" | "beispiel";
+export type Slot = "these" | "begruendung" | "beispiel" | "begruendung2" | "beispiel2";
+/** Die Slots eines Arguments. */
 export const SLOTS: readonly Slot[] = ["these", "begruendung", "beispiel"];
+const SLOTS_ZWEI: readonly Slot[] = [...SLOTS, "begruendung2", "beispiel2"];
+/** Die Slots einer Aufgabe. */
+export const slotsVon = (task: { zwei?: boolean }) => (task.zwei === true ? SLOTS_ZWEI : SLOTS);
 
 export interface Task {
   modus: Modus;
   frage: string;
   /** stecken: die vorgegebene Seite; pruefen: die Seite des Arguments. */
   seite?: string;
+  /** stecken: zwei Argumente. */
+  zwei?: boolean;
   /** Die Bausteine der Aufgabe, in der Reihenfolge der Anzeige. */
   karten: Baustein[];
   /** pruefen: die Belegung der Slots. */
-  belegt?: Record<Slot, Baustein>;
+  belegt?: Partial<Record<Slot, Baustein>>;
   /** pruefen: der fehlerhafte Slot. */
   fehler?: Slot;
   /** sortieren: die Typen zur Wahl. */
@@ -195,7 +208,11 @@ export function generate(seed: number, props: Props): Task {
       PRUEF_FEHLER.filter((a) => props.mitStoerer === true || !a.endsWith("stoerer")),
       next,
     );
-    const belegt: Record<Slot, Baustein> = { these: these(f, seite), begruendung: begr, beispiel: bsp };
+    const belegt: Record<"these" | "begruendung" | "beispiel", Baustein> = {
+      these: these(f, seite),
+      begruendung: begr,
+      beispiel: bsp,
+    };
     let fehler: Slot = "begruendung";
     if (art === "these-typ") {
       fehler = "these";
@@ -216,7 +233,8 @@ export function generate(seed: number, props: Props): Task {
       fehler = "beispiel";
       belegt.beispiel = waehle(stoerer, next);
     }
-    return { modus: "pruefen", frage: f.id, seite, karten: SLOTS.map((s) => belegt[s]), belegt, fehler };
+    const karten = [belegt.these, belegt.begruendung, belegt.beispiel];
+    return { modus: "pruefen", frage: f.id, seite, karten, belegt, fehler };
   }
 
   if (props.modus === "sortieren") {
@@ -236,7 +254,8 @@ export function generate(seed: number, props: Props): Task {
   const karten = [these(f, "pro"), these(f, "contra"), begr, bsp, zweite, zBsp, gBegr, gBsp];
   if (props.mitStoerer === true) karten.push(waehle(stoerer, next));
   const task: Task = { modus: "stecken", frage: f.id, karten: mischen(karten, next) };
-  if (props.seiteVorgeben === true) task.seite = seite;
+  if (props.seiteVorgeben === true || props.zwei === true) task.seite = seite;
+  if (props.zwei === true) task.zwei = true;
   return task;
 }
 
@@ -251,25 +270,30 @@ function steckFehler(
   answer: Answer,
 ): { slot: Slot; grund: "typ" | "stoerer" | "seite" | "paar"; b: Baustein } | undefined {
   const t = karte(task, answer["these"]);
-  const b = karte(task, answer["begruendung"]);
-  const e = karte(task, answer["beispiel"]);
+  if (t === undefined || slotsVon(task).some((s) => karte(task, answer[s]) === undefined)) return undefined;
   const falsch = (slot: Slot, x: Baustein, grund: "typ" | "seite" | "paar") => ({
     slot,
     b: x,
     grund: x.typ === "stoerer" ? ("stoerer" as const) : grund,
   });
-  if (t === undefined || b === undefined || e === undefined) return undefined;
   if (t.typ !== "these") return falsch("these", t, "typ");
   if (task.seite !== undefined && t.seite !== task.seite) return falsch("these", t, "seite");
-  if (b.typ !== "begruendung") return falsch("begruendung", b, "typ");
-  if (b.seite !== t.seite) return falsch("begruendung", b, "seite");
-  if (kategorie(e.typ) !== "beispiel") return falsch("beispiel", e, "typ");
-  if (e.argumentId !== b.argumentId) return falsch("beispiel", e, "paar");
+  const paare: [Slot, Slot][] = [["begruendung", "beispiel"]];
+  if (task.zwei === true) paare.push(["begruendung2", "beispiel2"]);
+  for (const [sb, se] of paare) {
+    const b = karte(task, answer[sb]) as Baustein;
+    const e = karte(task, answer[se]) as Baustein;
+    if (b.typ !== "begruendung") return falsch(sb, b, "typ");
+    if (b.seite !== t.seite) return falsch(sb, b, "seite");
+    if (sb === "begruendung2" && b.id === answer["begruendung"]) return falsch(sb, b, "paar");
+    if (kategorie(e.typ) !== "beispiel") return falsch(se, e, "typ");
+    if (e.argumentId !== b.argumentId) return falsch(se, e, "paar");
+  }
   return undefined;
 }
 
 const vollstaendig = (task: Task, answer: Answer): boolean => {
-  if (task.modus === "stecken") return SLOTS.every((s) => karte(task, answer[s]) !== undefined);
+  if (task.modus === "stecken") return slotsVon(task).every((s) => karte(task, answer[s]) !== undefined);
   if (task.modus === "waage") return task.karten.every((b) => answer[b.argumentId] !== undefined);
   if (task.modus === "pruefen") return answer["slot"] !== undefined;
   return task.karten.every((b) => answer[b.id] !== undefined);
@@ -288,9 +312,11 @@ export function solution(task: Task): Answer {
   if (task.modus === "pruefen") return { slot: task.fehler ?? "begruendung" };
   if (task.modus === "sortieren") return Object.fromEntries(task.karten.map((b) => [b.id, kategorie(b.typ)]));
   const seite = task.seite ?? "pro";
-  const begr = task.karten.find((b) => b.typ === "begruendung" && b.seite === seite);
-  const bsp = task.karten.find((b) => kategorie(b.typ) === "beispiel" && b.argumentId === begr?.argumentId);
-  return { these: `these-${seite}`, begruendung: begr?.id ?? "", beispiel: bsp?.id ?? "" };
+  const [begr, begr2] = task.karten.filter((b) => b.typ === "begruendung" && b.seite === seite);
+  const bsp = (x: Baustein | undefined) =>
+    task.karten.find((b) => kategorie(b.typ) === "beispiel" && b.argumentId === x?.argumentId)?.id ?? "";
+  const eins = { these: `these-${seite}`, begruendung: begr?.id ?? "", beispiel: bsp(begr) };
+  return task.zwei === true ? { ...eins, begruendung2: begr2?.id ?? "", beispiel2: bsp(begr2) } : eins;
 }
 
 export function wrong(task: Task): Answer {
@@ -310,9 +336,15 @@ export function wrong(task: Task): Answer {
 }
 
 export const slotName = (t: Texte, s: Slot) =>
-  s === "these" ? t.slotThese : s === "begruendung" ? t.slotBegruendung : t.slotBeispiel;
+  ({
+    these: t.slotThese,
+    begruendung: t.slotBegruendung,
+    beispiel: t.slotBeispiel,
+    begruendung2: t.slotBegruendung2,
+    beispiel2: t.slotBeispiel2,
+  })[s];
 export const slotFrage = (t: Texte, s: Slot) =>
-  s === "these" ? t.frageThese : s === "begruendung" ? t.frageBegruendung : t.frageBeispiel;
+  s === "these" ? t.frageThese : s.startsWith("begruendung") ? t.frageBegruendung : t.frageBeispiel;
 export const typName = (t: Texte, typ: string) =>
   typ === "these"
     ? t.typThese
@@ -380,11 +412,15 @@ export function aufgabenText(task: Task, props: Props): string {
           : `${t.seiteGegen} ${t.aufgabePruefen}`
         : task.modus === "sortieren"
           ? t.aufgabeSortieren
-          : task.seite === "pro"
-            ? t.aufgabeSteckenPro
-            : task.seite === "contra"
-              ? t.aufgabeSteckenContra
-              : t.aufgabeStecken;
+          : task.zwei === true
+            ? task.seite === "pro"
+              ? t.aufgabeZweiPro
+              : t.aufgabeZweiContra
+            : task.seite === "pro"
+              ? t.aufgabeSteckenPro
+              : task.seite === "contra"
+                ? t.aufgabeSteckenContra
+                : t.aufgabeStecken;
   return fuellen(vorlage, { frage });
 }
 
@@ -400,10 +436,10 @@ export function describe(task: Task, props: Props, _lang?: string): { task: stri
   } else if (task.modus === "pruefen") {
     sol = [slotName(t, task.fehler ?? "begruendung")];
   } else {
-    sol = SLOTS.map((s) => `- ${slotName(t, s)}: „${karte(task, loesung[s])?.text ?? ""}“`);
+    sol = slotsVon(task).map((s) => `- ${slotName(t, s)}: „${karte(task, loesung[s])?.text ?? ""}“`);
   }
   const aufgabe =
-    task.modus === "pruefen" ? SLOTS.map((s) => `- ${slotName(t, s)}: „${task.belegt?.[s].text ?? ""}“`) : zeilen;
+    task.modus === "pruefen" ? SLOTS.map((s) => `- ${slotName(t, s)}: „${task.belegt?.[s]?.text ?? ""}“`) : zeilen;
   return { task: [aufgabenText(task, props), "", ...aufgabe].join("\n"), solution: sol.join("\n") };
 }
 

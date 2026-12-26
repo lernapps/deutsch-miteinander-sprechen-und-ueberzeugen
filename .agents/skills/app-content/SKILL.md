@@ -48,7 +48,7 @@ Argumentationsbaukasten. One name per thing; no grade level in any text.
 
 ## Exercise patterns
 
-- `Argumentbaukasten` (K-10, built here first): modes `stecken`, `waage`, `pruefen`, extension `sortieren`; data
+- `Argumentbaukasten` (K-10, built here first): modes `stecken`, `waage`, `pruefen`, extensions `sortieren` and `zwei` (`stecken` with two arguments for a given side, used in `sa-stecken`); data
   `src/data/streitfragen.yaml`.
 - `Gespraechsszene`: tap a bubble, then a rule; data `src/data/szenen-*.yaml`.
 - `Schreibfahrplan`, `SchreibfahrplanAnzeige` (K-01, copied from lernapps/deutsch-maerchen-fabeln-sagen).

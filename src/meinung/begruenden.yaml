@@ -89,6 +89,15 @@ blocks:
                   "these-pro": "these",
                   "sofa-pro1-b": "begruendung",
                 }
+      - type: definition
+        term: These
+        explanation: Deine Meinung in einem Satz.
+      - type: definition
+        term: Begründung
+        explanation: Die Antwort auf „Warum?“, die man prüfen kann.
+      - type: definition
+        term: Beispiel
+        explanation: Ein Fall, an dem man sieht, dass die Begründung stimmt.
       - type: vue-component
         id: mb-stecken
         component: Argumentbaukasten

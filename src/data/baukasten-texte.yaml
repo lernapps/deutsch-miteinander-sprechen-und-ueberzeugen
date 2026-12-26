@@ -5,6 +5,8 @@
   aufgabeWaage: "Frage: „{frage}“ Leg jeden Grund auf die Waage: Spricht er dafür (Pro) oder dagegen (Contra)?"
   aufgabePruefen: "Ein Teil dieses Arguments passt nicht zu den anderen. Welcher?"
   aufgabeSortieren: "Frage: „{frage}“ Was ist jeder Satz?"
+  aufgabeZweiPro: "Frage: „{frage}“ Du bist dafür. Eine Stellungnahme braucht mehr als ein Argument: Steck zwei, jedes mit eigener Begründung und dem Beispiel, das genau dazu passt."
+  aufgabeZweiContra: "Frage: „{frage}“ Du bist dagegen. Eine Stellungnahme braucht mehr als ein Argument: Steck zwei, jedes mit eigener Begründung und dem Beispiel, das genau dazu passt."
   vorrat: Bausteine
   argument: Dein Argument
   leer: "(leer)"
@@ -15,6 +17,8 @@
   frageBegruendung: Warum?
   slotBeispiel: Beispiel
   frageBeispiel: "Woran sieht man, dass das stimmt?"
+  slotBegruendung2: Zweite Begründung
+  slotBeispiel2: Zweites Beispiel
   seiteFuer: "Das Argument soll dafür sein: „{frage}“"
   seiteGegen: "Das Argument soll dagegen sein: „{frage}“"
   waagePro: Pro
